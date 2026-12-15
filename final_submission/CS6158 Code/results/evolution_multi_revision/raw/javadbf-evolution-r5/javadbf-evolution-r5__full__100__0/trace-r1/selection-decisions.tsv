@@ -1,0 +1,16 @@
+specification	location	created	skipped
+Appendable_ThreadSafe	com.linuxense.javadbf.DBFUtils(DBFUtils.java:202)	6	0
+Appendable_ThreadSafe	com.linuxense.javadbf.DBFWriter(DBFWriter.java:139)	1	0
+Appendable_ThreadSafe	com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:44)	3	0
+Appendable_ThreadSafe	com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:63)	3	0
+Collection_UnsafeIterator	com.linuxense.javadbf.DBFWriter(DBFWriter.java:253)	1	0
+Collections_SortBeforeBinarySearch	com.linuxense.javadbf.DBFHeader(DBFHeader.java:111)	1	0
+Iterator_HasNext	com.linuxense.javadbf.DBFWriter(DBFWriter.java:253)	1	0
+OutputStream_ManipulateAfterClose	com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:35)	1	0
+RandomAccessFile_ManipulateAfterClose	com.linuxense.javadbf.DBFWriter(DBFWriter.java:280)	2	0
+StringBuilder_ThreadSafe	com.linuxense.javadbf.DBFUtils(DBFUtils.java:202)	6	0
+StringBuilder_ThreadSafe	com.linuxense.javadbf.DBFWriter(DBFWriter.java:139)	1	0
+StringBuilder_ThreadSafe	com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:44)	3	0
+StringBuilder_ThreadSafe	com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:63)	3	0
+Throwable_InitCauseOnce	com.linuxense.javadbf.DBFWriter(DBFWriter.java:139)	1	0
+__TOTAL__		33	0

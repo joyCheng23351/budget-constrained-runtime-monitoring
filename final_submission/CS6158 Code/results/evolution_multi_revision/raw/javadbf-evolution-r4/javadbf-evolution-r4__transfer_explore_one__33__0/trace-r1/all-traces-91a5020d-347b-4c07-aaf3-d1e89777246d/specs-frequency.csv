@@ -1,0 +1,8 @@
+0 {Appendable_ThreadSafeMonitor=6}
+1 {Closeable_MultipleCloseMonitor=2}
+2 {Closeable_MultipleCloseMonitor=2}
+3 {StringBuilder_ThreadSafeMonitor=6}
+4 {System_NullArrayCopyMonitor=1}
+5 {Closeable_MeaninglessCloseMonitor=1}
+6 {Serializable_NoArgConstructorMonitor=1}
+OK

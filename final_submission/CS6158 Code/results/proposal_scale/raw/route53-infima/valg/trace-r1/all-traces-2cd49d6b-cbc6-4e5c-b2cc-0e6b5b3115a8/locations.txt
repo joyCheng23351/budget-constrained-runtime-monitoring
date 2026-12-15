@@ -1,0 +1,6 @@
+=== LOCATION MAP ===
+1 com.amazonaws.services.route53.infima.SubListIteratorTests(SubListIteratorTests.java:39)
+2 com.amazonaws.services.route53.infima.util.IterableSubListGenerator$SubListIterator(IterableSubListGenerator.java:49)
+3 com.amazonaws.services.route53.infima.util.IterableSubListGenerator$SubListIterator(IterableSubListGenerator.java:55)
+4 com.amazonaws.services.route53.infima.SubListIteratorTests(SubListIteratorTests.java:27)
+5 com.amazonaws.services.route53.infima.SubListIteratorTests(SubListIteratorTests.java:54)

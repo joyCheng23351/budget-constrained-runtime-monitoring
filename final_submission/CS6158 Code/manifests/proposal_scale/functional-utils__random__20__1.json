@@ -1,0 +1,3041 @@
+{
+  "schema_version": 1,
+  "config_id": "functional-utils__random__20__1",
+  "project": "functional-utils",
+  "algorithm": "random",
+  "budget_pct": 20,
+  "trial": 1,
+  "seed": 43,
+  "history_sha256": "300351754f9c3584eed0f821bcf9cdaa6c8f4551ba01524cb39bb4ab9fa9e59c",
+  "proxy_cost": 3483591,
+  "proxy_total": 17722434,
+  "mapping_status": "unverified",
+  "selected_ids": [
+    "00554470d269479e0561f69a1e7ba32623a3d060136538b0f037d6451db7015f",
+    "00b520dc0ecbccc0b9a1b9aae7039c63215f1a04202f557d8e1fa391a885077e",
+    "011ed7cc8470a8ceddda7a4a0556ae27dabb22565d99262b4568d005dc4b020d",
+    "013afc9b2450ea7f569748d3c8c3c6d1ffce4e01283ef17ac791354439b1a5c5",
+    "019f31e14de53f47c697e20aa178312ee7b4e2fa25d35124eacadddb95ac3f6e",
+    "01ba649b823e624557aab487454e4abdf9398dc96b931bdd63634faff482a800",
+    "032d98efb36209450bd9f468ca2c6fedb111cb5c179484f73e93592c6677a4bb",
+    "036fa93729144e1e0a370e18e43c1cc3c65ce7d06853b383607fb987c93f41bc",
+    "03bb86f203756cbb393e74c29e663a029b51f3135227bcc9fc5c55f1b6119556",
+    "045226888c57f312ba0d3b41b1aa3adace8a43947ae354b1ab7f06ba1173b44c",
+    "04aa98ef9c69020e3f18b5e466a012dc51c073b121cb4d9ca56eac77de1ecdb9",
+    "04ce9faeb25b6deda0e3157d03374bfea5980e6ff0e4de06446ebff5e8cf88a0",
+    "04e5404804c3abd0cf6efc87418a80a021e2a8d78327ffebd98d66e6fd803a15",
+    "05868ae26e73744824de2325e980c826480784f94d2125482a519a6cdf160bed",
+    "06572c472b6676eb84b50670e5697e35b04c16811f3d5c8b955bce4daff6acc9",
+    "065a82e2735eab9c9a54b1c956d634358383c04ed8b745e8dcdedc7f1d4a930a",
+    "06a65e4fa45ac34353e1914e5a069ee3fabcd68c737443946075c60cbdc26849",
+    "08a9e14ae399ba3b4f9719144468a9f6a13460e3216913ad8aa0008bd89eb478",
+    "096c3b5a7149982abb1f3508f00935c9523eab9a5049b2036d7305f77255c8ad",
+    "09ccf1a2f8a499591953c893319723c82ef82b15f19893a964fda91790fbe2fa",
+    "0bc7e16a5db516e24fe7c7a83f74b586f02b4124773a3d74f5ebcc20e0d7025e",
+    "0c759ae0a01371f3af7ef348f68f5b01b793796ceaabe0e53e465a61ddaea1d7",
+    "0c81d9ff9fe95161e4baf039dd2adc382301fd57f893ce677f1ccc0d177da749",
+    "0c8cc02f653e75f86eee728c3fbcfff8f4659fee6f316bbfc25d949b0f4722e0",
+    "0cf3034529028802ca50efb044b2e278a1f07a742aad464ec3f7dd2f9d167b9d",
+    "0d62753dd2b4817a9a6947af397271ff89b7c249ae74a38b5ba69f95c1a897dd",
+    "0e1e73e1bccb6dbacdc9e14d790b7f83d724ebaed8ea86d96322258254bd5818",
+    "0f22bb5d1d19cb30926b5653a11ec6a7b229d7870791004a1d19becdd638a1e1",
+    "0f5747e4dad59ae9a31358245bccf207e3c155705362099a2eda6e6a48f9f837",
+    "0f823e7f39f18496084bc6dea16f5a32dbba3522e540edd2032a5bc422aa59d7",
+    "0f94f14a7645df7040cbf96398a87f2497c93884abc346183dc72d9f023b9665",
+    "0fb487d024b3d511f47c4d292572985f703c901cfaa39970853d2fc223c2ab4d",
+    "0fce3d72d96ab94f66bd05fe05f75a74753fdb8f844407b41ef7c7091afe1d92",
+    "1043876f177c18f050342b2d8c38b568f12e76b459fac679c8ba900e7ccdeea3",
+    "104753395fa9011f9534fa2bfcc327e9d5d048b329ada31846bb235d9e4bea5f",
+    "1069e95a3cf792e0a589424501f9a24ecd98768479497cf296d1c2cb6b751eb1",
+    "11db90d76dd2a9b17814853cc8d3f075ae58cb914b6a70f3e6a1d526156a0ba9",
+    "1316ce4041da076df9e85b733082e0c2bc47729fddbebac7a5e197e853263043",
+    "1387f7403bcdcce78c4172713d931a981752d8fb90ece98e07a9e2cf8f87fbc3",
+    "13f06a870b09901d99cf5a4e36983985c36ce55ad13c8f0d00baad31e729c120",
+    "15f6f5d33494b705ebead8006b6628068c49c2028f393d04d4b51050aea01945",
+    "16981e248019e1c57bec0f2a7f2d3bcb730a9a1bc1bc2e289de896d1542998dd",
+    "1711e780565dcc9d9f00216a3af64db983271c09a1950d08ec4d03a94a246bd9",
+    "17b8183d85c7f008839e418274acc72acd6346b9d5eb875de3260d6fcec28bea",
+    "180fc7a863630970a135496165bd061faaf36103a37dd796e5ce3b264048353c",
+    "1824daaa2f1d54b43fde7b1d166ea931af5173fd8f3cef66afd970f3d3a31a09",
+    "1ab04fbfcd6721e3b16e3ff6daceddf7a07fb93058efa4d55c825e237a25df8a",
+    "1ab66da2917bb4d260f319f8039c9756f6f66b6e106636bf9f828a60f747c5cf",
+    "1bf441cb29fea7a1562e4fb2e96f6ce9e5f0b7f18d85dd5f12ba3fe8e8a8afd7",
+    "1c0da1225ffa4e9f009c6a464f2c7daa64ff77673a86fd938a0f7d0a38b9450c",
+    "1d70b1d3d2dbce6ea448e14aa500eae298fc520dcb2c832141bc51707c33935b",
+    "1edb66672bd35ed044c499ca7829711fcdd115e4f48b8b29f0c2575baed1c325",
+    "1f04f3bb81db38a9c43917ce1c1d8b3024faac2f1e2d711f40eb9b97a519ca25",
+    "1f788f91a685d9607912d03b25068d1ee8685b77f067b93fc90776254cf7d5bd",
+    "2064fa10f40f9db65c95cb3bfec0f9af49669b0d2db92543cd09b64a002abc08",
+    "20ac63aceaa8a1c63d88822d73e2d73e353ea60d40b0378ce7566dc52b50f30e",
+    "20b5fb0c82c8843cc62d2e22715b23ac75124b86010a830c0e9fb10ed8bf1c0b",
+    "21627cc47115c3379c3ff37540581663fff681119f4a5b5b028d806915fa145d",
+    "246557089bac3e69ab4a23751e0be03937c8f340c0a87eda18ccb4fb83f023ac",
+    "255c04126fe23b97994fad3b765beeaa718fa89b0bb873f61658902e706c00f7",
+    "26a8ea36b880a36763b43ba4ad78ca1b1adaf3d1b2c6d860334e709b8e1bf90a",
+    "26ece2d9c14889a3a0bd510905f9eaab1b0e12df0e288d030edafcf031c91e03",
+    "2756029f7fb3c378c3c934de6b90fda013ea0cb653144e562397fe89e9312c98",
+    "2986ae74ce39256550f2e61d49f4871dfff53e67d868a9b0b67ed0f19be96a20",
+    "2a9707bed9fa6879b943d277fc1b7b542398059b310eb60495c8e9b2b490b17b",
+    "2adaa2dd3db420bb5d879665d68c99632562f0a4f118023e15ab369cdf476e96",
+    "2c17ab8d2921fd9ac3e9fa6c07b7b4c43dffd2a958d3f3f944cc79bcacae6fcb",
+    "2d9f9d0a8661a6d0eeee7213499b2dad55459c6dfa0249bf74dfeac5baab4788",
+    "2e6a7d2bd59c7d3841034f9d36618d9a7f2edf4fe85fd7625d9f8efa87d4c1a9",
+    "2fc7167b43ba6ddc74fcf463af35f7bb525ad9664b46a8e638260e9052b48fb2",
+    "3041141fdc7fd13948b70795dfc0c254a42946aa489cc1787270408e677748cc",
+    "3162ad7df81d79d5af843895ca90507f3a299c904f70f4f543b5334605809f00",
+    "318cd9fde04513d22d5675a2de25192c37cf79f2a446f09fb662bd1545bd1d51",
+    "32ad1742309cc251b7de9928d78828234e5aabe3d4e1ccb93c0f7735c6308b42",
+    "332ec2c654ffa2b7d2415fd185901ac77d5909c182845c5813f6898fa1ce9da7",
+    "335c4df1bb180c8d0ef3161539e0581e5079c81b445c7514c200be702ec10ddd",
+    "340938e1b821323934442a75a4033205925ff619aab426f42539810e60a2c116",
+    "352f1eaf5514b87d052c86cccd68ebd095efdd0b65ef2371543d4f5c3692f0be",
+    "35795e02be39117d1659f7df6fff0640adcdfbc2ad27e43488d36db3069a1c8b",
+    "36e02efe0f959abc78ff306b4b22055157a4dd67dc3a561250b4e30ff862cdfe",
+    "37634b17f51f8dea60b5f46a3ed7e4688615c0a4e8da87fb25d32ac713dfdec0",
+    "37f2cd158b18fb7a87088e874940c982cf64f422350d9e629a6ad13c9d90b6bd",
+    "3c47d6276b0c444de094e63d4c1ca89b0d82d1b04c97d85540ec0c0f78ca2465",
+    "3cccd9a5a760f09aa1ccbd1df2de6d24e78682610818036cc1b68a120a2bbb6c",
+    "3ce75de752dc324b072f4218c4eaa7c8e6d9fc6ae94a574608394144d8a95573",
+    "3db8955d35c085bcb153236fa8adbf2941b119ca3482a212b884f30386b71b3e",
+    "3e3f823d4da566c2d09728fa39ad93319d2393279a2c8de6f3a759bc9046f883",
+    "3e7185cc8e11f49bf627e4addbb8e2b4b3fd743c3137096fe00eff051bed9328",
+    "3f4ff744a70ef16eacca2cb2b235385452d3ad9dc90b4f9400ca3727a19ab443",
+    "3f92e5812e966b8a3fc31c875b5f88df05dcbaedd7ff6a3020590b9c72d4440f",
+    "4001f16894fba089a92a29de89822828e4b2ce3138179fbb1ce804e67a848cb0",
+    "41092ea123f9f6d94f40aac5092e134f4622500f0bbd85a05a10752354074e0c",
+    "41261a0fd42e3e89adf2ccaf81f26dd209bfe71a957f68d3e0ce722244b1b060",
+    "4208ca48225a35df00fb02c75468b020fe4e4d876f9a2e9ea0923d4329a5d63a",
+    "4240ada5ca5a3b4ee645ea8ac03147f13a49db3f8c5629b0079257387a700c2c",
+    "426a91145608dc1f87efd48deb3f523466d4f1f66d1f4b8b2b01eb372003f745",
+    "4293f1f46648dbe62a17eee2830e65d9658fd0ec861e3acacd03a1b56811af93",
+    "434cd93f35a4b7cfdc39863ebcf84a4188cc6d865b4351ae15bc25a202bf5254",
+    "434ec383fe9bcbccd5638b291b916eb9b76d2fe9eeb416d7e073e1abdaa8f126",
+    "435ef71828797cd6b19de005070be7ae946a5bf8dc70541cd79d77ae01a4e75b",
+    "445b57bf55b567e8640318476fddc8be91b03d71b8bb6078cb99997df1af32e6",
+    "44a32ae97ebb09d94171dfdfbeca50a216ffae7d7f1a89cea9e4e77f6727a425",
+    "44d0d2e502469b995fd1d526a69cddd9f5c3cdb4b170067205187974b7579ca6",
+    "451500746ac2fbf66eb3a3461eaffab105327858e3ee030b2a9d242813237a08",
+    "45e0576440957bdb582550a9b182042452881eaa4ae7d76259da9be83a5ea208",
+    "46f5bbaef1f510cb8c88ea5bce17ff0a2beb42cfd5c0321a07c8fb2ed5d61574",
+    "47b6d1b066e97c56c0381bcf6ae3190f02ce5fb3719d2fca3951adcfa6d15ea0",
+    "48bce8f0f909659f2491bf591456811437dbb57c306836f1d2ae8646fdac7a34",
+    "48f83989962897a2dcad20f0998a46861fd54f2f6719258fe0e1bed67aefb786",
+    "4a1ca3e5d9a5d765e6c726dd6a3429b4c0f6598442b20601791bb9c25be5542d",
+    "4a526aa90880199fd04ad06a53fac596eb5237b364363ea176c9940d56866a39",
+    "4a92bb819a5459ca19e7588c66746c8834296f5d824d42efcdcac29bfe1a42d1",
+    "4ae63c2cbfad7b1d9b798756be6c2bd14475f1796d68db14da5a9a0603a3e0de",
+    "4bcacb78070c8dc535efcda26de4e5360bf4d9f190443ae1327acb375a9f4f48",
+    "4c12e70a8f4606232f3cf4a6fd466483810fddf989aa51ad0fd621757a3d981d",
+    "4cfb1110e280355109bbc4ea79f63dbf95821e15ca730d0831cb5c81673395c8",
+    "4d0d37a08464c989dd1d5067ad6c1c7e5d450ac1e2d169f7177122b9bb843050",
+    "4d75de06526bc6a38677a5a48bc466c42b4bd1b6fb5cf71b27db9c1fc963ac65",
+    "4ec877f5fda871e7603b08abfcada7a6adbed4e3dca211beca0a3825f07b6c5a",
+    "4f3134f95638d3f6d39182a90e81de635d251b85af328cf932267ceb0afe312d",
+    "4f9818f69787fd65c5edfd93ae339a9a903291ab0406ac7eb675e3310afe842c",
+    "51621793e4f5239498db2dc953717b937f43277d274aa664800416300db1cf08",
+    "524223c0875efb8a84f8ee327515c5535f141a04f919eb74ed2d786765b37420",
+    "52b9f25577bc14f34855c61ecfb17da3279fdac4369cb15da7214cc1fdb4be0a",
+    "52e442d532f892705da1497f899a044bae8a3f865e2cfe4d8e13f3aab36cce00",
+    "52f30b30657273ced17adf8f827528d016eca5068980d128de2211322bdb5195",
+    "53c9f0364f6fa5060c0f06555b880404c35eff7b689acb8abe9684476218ac5e",
+    "53d6eb89498ed2ecf0a3b45088452237e8f85cec0343d8fa3a8c98a772784cff",
+    "55a92a5602f678832d65ae6b0ed12bd30337e8787ee03a93cd6a9c97f93e5582",
+    "56b0047fbf976f261adddec5656839a5e151c72e41e6b04617a517003a492e78",
+    "56bbd07e3cc4ceb9a4283683dd5b638fe5c9f6167fa500bd9f0013233b8f173d",
+    "570af08b369b6126d0e9ca017958c3dc2b806bafa804230b50307cbf956b9cf7",
+    "57f3ae68603436b23cd9d4d0cea0b0e20b97d4334ecad3f817fc42e307a0edd5",
+    "58a6bbf1c05b330255110d905863091bc9eba36bc316e8ee532bc7d3dcd460b6",
+    "598a3d0850c38f1f25f07159dccbab3e028adfca2ce625716111a15a2def1406",
+    "59cb0b7146d5101e44ea5d128dbce660b9b071c3f917bece4f9fb13afe3f99ee",
+    "5a1641c95adcef8063c548cdfac4ec7173f72f70cafe4d4fae1a82660304ca1f",
+    "5afe7677074c20ec8c79c68199da41f92fde0867ae12205c4a2f3f1c328070fd",
+    "5b28043c5318d6123fd53bd75634e9b08f0c56a573ec41943eee4c8e8e2d9552",
+    "5bbd2f574b112f8fa95797505cf757e060f8d1ce33fd3ea28596904405eb189a",
+    "5c47d4065798f6634c5fda7f0dd6cc8ac634f78a35cedb476c81f69d367ebf52",
+    "5e1fad1b25144caed8a4a51d41dcda7a78fa41688e11066cf99599946012578d",
+    "5f0de55203ccd6924c6d79c37928f9d20cf8f9acb24e467dfd507c7bd332c025",
+    "605588b01ef59d751d5e4d70cb31b2ba355565cb8c54de6b3497c77e483ef6ef",
+    "61baf5009c00b6bc34923ead6fdc4808a2ae938862a594263673915342219499",
+    "62fced28a72ec1dc753544f5ae88844271b7d99f5f3989981326ece3b39c6fc7",
+    "63363cdf4639758d4de6e5442a35091faf6d267216ca7b1ead289bd37984d45d",
+    "64a9cdda22df56ea7a80f971c247577a5d160ad670858bc80ffc85f3788057de",
+    "64baa91b14c1dfecf9ed115515785acfd07adc6ca6ed92f50a6214fb884aafaf",
+    "64fabc454d90e9ade188b23142f9a776989fe1780145bcbd7bf2bfdd64d03a1d",
+    "6557a770c3fcee57d3a199e872c459c7806b82b10c9a6e06e11f37a98cd89d63",
+    "65630d8a47e783ce18ffd6666ba7860d6a2a3369bb214c154ce7767bf8d12c74",
+    "6624d0cc603fd61d04fc5d7ebc95927f64e8236e3bc528cb2321dddcaa394a12",
+    "6641d2cb348cf6adba3d16c238363acc80da8465b3568159c6f2724e20d6ec6a",
+    "665099084a690ba53902fb05823905813478b7a5e54a274765345a302894725f",
+    "6671dddd27004c704d8c8a7796663c4a7a45de4325f5b4affd00fc3c9342439c",
+    "69b717b6ffed93488b49ba207f6cce73f06dcce66567b52af4af187d5aa877ea",
+    "6b6793542ae4c48cd8c9a022a93cd711162ece44c367bd5c42cd7f161882d8f1",
+    "6bc118c1dbaabf3400c440a7293794c4cd71a488c71aab37a353977a5d1d6bc2",
+    "6d09f9e2daf08e28faa8633985c29e2d3106a30da71f98358080e43ca52304f2",
+    "6e04181ea7af1486ab92f8bbac42bcf2410d154dfdcdcd701e3eed73e6f55c46",
+    "6e6e4c6d0bb2c302fb3fd484a5ce47899d3ef22fefabecab69b4c27058610518",
+    "6f06edaad3b968d2567ec4c08347425455ab50f03c85e86d5144446cfdac301f",
+    "7061c298e096dffffbb13d5fdc8ef49dfe9783740c2aa56ccc25e5edb5943558",
+    "70637ad414a50bdaa7c90e46038773af15c6d9a23344e79c6c2674874ec87664",
+    "70773a7f717a6376a9672dcdf806c8d0e72cb3dbb4e3d2a0cf62d32b9df90e77",
+    "7247943eddcd9cd5feef0d54afa033bfa193e330e95c263a854bd1f393910db3",
+    "730fa0341eadcbd45cc326742f586aa6946e5c75f5a32b25604b189990289284",
+    "764608bfb3af83cffacb1cd0eae41c696d42158b981df87e968e9116fe0e8f9e",
+    "769fc171d8af30aa540ae09396694fea9768669d793c7931ec955ff562d231fc",
+    "76c6e5f87e29914d27784d1c516b9af556749132286036fafc9ceff4729126c0",
+    "7700348f6193d614bc34db7073f1609e44bbec91d78c43f615b07cd008a484ef",
+    "773e0ece491b94a78eb2592fa6197138af395db2ed1a6a8db7107d2cb3474da6",
+    "77b0102f9d9aea1cdebda24d5c2d8e8bf92fd86a37a39db806b79195b9e47e93",
+    "78316dae2c085951d3754f951bd97e0b8893116437ed22fb53ec21f1c693f8e0",
+    "78cfe2e5319cae4a9e6060a9ee5839f1a2610ef177f3ccb2046284286113dbb0",
+    "78da24dd127976084c4fb148b6b56d4a1896bfbe729732cb5aa84994f6675e85",
+    "790988aad0687b98a2e4e7d00827984a55bd2c8c537e2c69e6672f8bbdce650e",
+    "79edc1fbaa5540082e8b6f55d8f22bb9447afdcd93e64f661a94b90fb41059cd",
+    "7a3d130019f24a2aa5f1cacd8c8fa31257d16047a587d00106c40cea04151c98",
+    "7a66d2ea40abec51a2ed146390f49145591332f262cfc3c197e6a65048f8aa75",
+    "7a70740caff2b0f02503cb66fae31b56fb82e024cad5e6ddd477fd7d1b90e430",
+    "7c3b4f5f296f8672cb42c8ebe3958a5d3953d666c839cdf9994bc5bdb30dd886",
+    "7cb4ad518d736c8146adf40de744a1548abb6f4a6a9eb8efcdfe2f9ef449ea4f",
+    "7cfb7739503a9d9ea694bd0dc975d2242f9d2f33fc701bcacc8c9c840768c4fd",
+    "7d1ab853d0334b8bb7139941af20c335bea32691aad5869fb43826a4f206b993",
+    "7d612b3d3a3cae2849dd338f990893726e99fecb03f3aacf2a97ff0a1aae4543",
+    "7ebf3d8be3edff87d3a5ce50c22cc37e3f81b749a957e074ff3f9dffef121fab",
+    "7effec2af18e1ddfeceae01e97ade978b3192311e81fea6ae6dffa4890ad55ea",
+    "7f6770e50bd22ec87b517dba21506ec82442d85e4b9e24bab839164eb5ee0fed",
+    "7f6aba565b42631379646d9ce16da29e1361a039615b5e1b7edfd598fbb237dc",
+    "7fc1af1ad778f12872f1af7105e46d295eb5d620c7f2770958a608127ba4b544",
+    "808af174ae281484bc107b44b6449340eaad2c04a0bf43e255621ce314efbeb4",
+    "81b7c22e2e2dbce3d4d32040006bf65990e1aef1049f3a5670a8be7e80db045c",
+    "81d4ac7a7eee495c20651f0a73de1f61c5d84e0632bad4d34212b79b0e4a0bd7",
+    "8464a0d65b4ec87928633ba9fdc74b9b54443a0dcf1da10795e432c6057b152c",
+    "861039b7d2aab04f10dfaec540afb847ed2883b24d16ca30748f139596827b05",
+    "8679ff464d17ddc5711029a0890711b972b44b3c4a5550898e0b09ea225cd795",
+    "869c86401a85681c21d43a64ce92afffded05c5bac8db9424fe20426ddc7db9e",
+    "87ac99e30ba66a30644dcfc635d4f2f782458b9153ba0911954512efb6dbefaf",
+    "88db2595f58b1b4fe92768afbb3a36d4677092a89277be95aa47540dfd60644b",
+    "890a33e2db93b278393269b8ef2a78c68de36931039cc0a0645598c32dde6b81",
+    "8977c5e3669eb4d4d40d173969bc34d46e427b9c1f9d81df391dc3d559fef410",
+    "89f65a6a87105d1b82de9fb8784a2aa35fe19ed73045016c32d4950026cb098c",
+    "8fb9f44fda8fd17c191170823c5991717d9700ac00fec09d4ae04bdc1d4bc424",
+    "8fed20c4207a452d649dd0dbdbfc1569ca692836c6b45f07da569bc610779a46",
+    "905586115f6e0bbaef9241f18eb0b55961618cb287c1d8f2f2c132f27bf38f4e",
+    "90ddb514b08516c6c0c06695481e466fcc2031b0c0ee2dc546fc1fe2768546bb",
+    "9145d2872d0a132d3b6c65f830aa012486ee46eaa989c38e8d9bca8adc3f2984",
+    "915ae72b9fc3e98e0cd66236f50439a83f9979a056b194b0a3848582a9d0f19e",
+    "92687445ac34b4b1524955886d55bc142cdbf3e0bdf6927bac172e23862eb91c",
+    "9276bedd3e028a48c3ee0c43439b1837b462ca17ef50d5a4680a7340c5998def",
+    "927ae2f37ce0cf2855b32309fb38ffe6bf49cb0f759db2fa2231f3a88f9de5fa",
+    "935f5d4d0064a41a54ad20cc34b6cceb1aeff3e6953843dd6a4d5ac7da2f1801",
+    "93e4e22202135d5a815bc7900907ccc92142aaa5d810472f2ff1ea2fd61d26e5",
+    "94152b8ecac6f9bc56af266af9240c66d749fac09497df103d766ea4ef591deb",
+    "954103ec34c7e6d4c88a77190530c3c6c0f7846b612ceb1a6741d7ab593248a2",
+    "9578068f2911a46412c811dab26cb71d93ac1dfe0c882e0fcbf43fa1cdf9f12b",
+    "957f60863195827e4ecd3034bb9d499575b648490822c9051fe3241ca51dd17b",
+    "95931a528c89913d0e323130341501d089465008ac739cbfa20694333838c8d5",
+    "95eb355f9cf4950127c54dccd21e856144ba45f53f7035a8bdb212dbc9d01b86",
+    "962fd4c365b3965fcd421f414bfaca0f327dd8f660e560803fcd7dfbe8677071",
+    "96957139b494b9fdd18d3f7e55e5757559ab8300336a2a4a6a56289c8800cfb7",
+    "97e8eac06607dfac80346dddedebf849ba3fb1dc98760fe2f3ab780568ad4cc5",
+    "9934d695a24374e3d2533bb242fcda62b20a56e9533727c03ce4e91dab890612",
+    "9a636efb283ea4f68ba5153a8273d79e4191ee983ff59ed13553c690e788e418",
+    "9ae68a323ac4697cc21fc06e216d90a63723a2b1649173ea606e8ad1d3b6bb44",
+    "9b0b7591b8c9138fbf3ba243671f5de1d86ede231c2d5b8f88d6caaab66f73ad",
+    "9b7d3713f39674a2e874a0fbfbf358f5965bd0313e13822344b7d58c7c9b80c9",
+    "9c446dddf74d3094a416171b308f39073e548bb563836839fe6da28e3197a020",
+    "9ccb820986357a6e33c81d52677acd77766427fc9f50630abd1996386127fe6d",
+    "9d8ed94ed16fc8bf76076b64a0f1355c07f85d45de1e32c219e1aeeb1ad613f6",
+    "9e02f1c08767b99ae55058d2ed16aea02c61c6591e4d6ba8184ebc79f22dffbb",
+    "9e2a9e3c224d5453a5210804178977dd988b8a1552c08b6fa9def99d1a27e718",
+    "9e377616b58a57432e6aa75188b2ab7f65a5ec334ef1711e3a8340d390c743b7",
+    "9ee3beeb7a9e9f9aa62f88c9f0b44ee7de3ae114e805d434aaea1a2afd284b4d",
+    "9fa092d255844821303024491e551bb469612d69ddc57a0e969fcace0fd28add",
+    "a00aa6ce6bec6fd9c7c826870acb7bc59a6d4a4b07903c55028928eb64a7062a",
+    "a1439f519f9940e167c29a30cc779c5bd5ad48dac5a02fe4e47b7935aac832e6",
+    "a1672391e1422344bf21c5e550623d6a25e197c3bd8f61985765e1d417c3a702",
+    "a1c4757de7567137824d2fb9ab5a52d6a889e2df0d409e22806dd2de9f4c3bb5",
+    "a1e02d722037d5c0d17294702d42e9fd3072a4b1fe5f0ca39c20ed2307f17ab3",
+    "a2a1f6ad371fb938d946b201f1d543e908d45c98d06963115fb99e1b490669fa",
+    "a2f86465af2c9271b259ac672a52711c085733c4f906e971774590db34caac44",
+    "a3c9bc0a137b0e83ed3e34f99186ea7256eddf29fe2171c7c1b19e45740b3548",
+    "a53eec3e48abde6d242de7cb0b88db93eab4678777acb5f09acd2c763c3a4653",
+    "a5df296768a78e0dba01b01156ace62aca8e58beaee72f31c0f899100c234c37",
+    "a614730f2b1e601cc2de2821b46c93c1f4fc0b31aa97680d8874ccfe93796500",
+    "a6d93d6ecb36e9099cae3a606c2795052f1af4e4dbcfb44663e1547b1d869c52",
+    "a71e625fc49ef7635a899b00bd46bd3d3eb4df0e89b7820ba0cdeb05cbcc84da",
+    "a98900acf93e57633a43c9880bac10c74ad279f30d7233870b6c9122bec4f9fa",
+    "a9cd7788b323e1cf146fdc8b7416c60e73e49163ba8bb2ff7c2f91c7350769df",
+    "a9f79e1679d8e52c94241c3538f6c3d05b87cdcad040df96f853b7e6143addc8",
+    "aa206cb634d976c4397aa302c6f57e45f7b84aa4f8b51baef77614dbb15de8cf",
+    "aa30a758f8fdba5bd1a7824b3f457d980a79e8c45f41a1b6d79a224966b96bdf",
+    "aa5e0d26dc33ec4ec034110d2b16d2fe17541ad9066092f245947a52061a405c",
+    "aa92e48be356121011ef1b9c17336a5ab0eadb26f6b36cbb53bbf9e12798e760",
+    "ab834362200e5422b0cba24d5172e647b91e6ead9b54f0a9d0a98a98fd26b8a3",
+    "ab96dda66706c314a94fb77ae74f45b8f13b7d811bfec24b11542b81acf3e57e",
+    "ac6920b6da3df0074b3164ae88d46e8b2d92af1e7722f76c96765586f5d4cf6e",
+    "ad2079a69815ddb4b68407b634a480faf9af1e88278cd10a5c733862b99c9f8b",
+    "b0445aebd9b0b0fb4d29707abfbdaf68df3b389f4018d2801aa35ffd53ab4f5c",
+    "b08f445ebab0233c3d8cd9fa58f5031dd18b93ae49b2462af6a84f81f938c95e",
+    "b0c541b1beee37ce752ba4430638d075987dd1f9f55e4b590aee68a926394924",
+    "b0d59da91a4e9c4360c2e58e7745266fa70ea7d2eaf1b306a867385e33250ccf",
+    "b0f00694e63a11aee404188e9945a3e4707ddb94243ef3731666d53ce09e019d",
+    "b1468bea6bc36b6b94f4db47a6b589c6b1c29863bf87c868488f7a82eb4af8d9",
+    "b16b5058add40430e31ff83621033efb44bbe4fc85857524ae5fccaf297b8b89",
+    "b19c6724dc1ad15d09cfe58016d1008b62998e5b7de9c663b5b6e103621128fb",
+    "b3ffcd3e63722b17a1d9390157e7edda209fa00df24a49494ecd801e3b19a227",
+    "b402ee9c6ce8be06b5cc0a2e521bd3f68776559a5c6fa8915908cea5588fbd2c",
+    "b45cfa2728b72de11a6b28373141e27c96defef407d569eae8d016c5fec3648e",
+    "b499bc0f50da05a11e4a5f80f082ceab6f52daf18ab54cdecb19f88952bdec75",
+    "b5f2d9a3156015f5556f4747994bc70338be7c7b7e91356d1d54e8e543d7da23",
+    "b7dd39d447a77d6ed3d0184e293e2c56473999419254d3d43f7113a2d83e8776",
+    "b80f5955c05d2331c3a9256b74717513e4bbfd8f40fc0bf096490b69d5ce9ebb",
+    "b9bde635f2cf9e895589ae644107a5987a08b85b566d50a823eb61a471b1b25e",
+    "b9cd261fa26b3851a5efa00225cf082dfc43bcb6ee188793ed437c04199c1100",
+    "bbd70aae63daa90153deb15099db8225423d9792a3bde1408e10f8aa6b696c55",
+    "bc6f1da419f9bce3cb4732b1bcb496817748a24e1657e7f8942406fdad156886",
+    "bcc6b14b3803dcba15a27da691d061a398cb6ebfac6c3c9123f45e9be6747c13",
+    "bda216076abb6d3c28caadf18ed4b7153f0e8e3f2a27b517b0ed1fe4d3eeb4e1",
+    "bdb9b63ac884255f3ed6a78b566aff793ab5843ececdf5957c4af0b731a3aa1e",
+    "bef6db6881cc9bb3626830de5058f86dc3ae50abdcaeca6776d04b348cba7191",
+    "bfad82bd34f32bb5e250552010c9e8c52258dce25485ead59d0bf86f8560b2c4",
+    "bfecb7067b9f675d5b110dea3ee168a4ea3996bc9f2e4dd3a55b4dc02e0f4d4d",
+    "c01e8ced51ac485e4eea19b75c44d08a2e42e883197968fbdcdfa48e10f039f0",
+    "c08ba243897fe4475d56c2a909b4305894a07f0572c4f80947a0759ec814b8d0",
+    "c141119a2c54a0b38fe16ce9505135940d69df6e604727a46ce9b86819ea27fc",
+    "c15d5a7f972ba0b0af0a4de69df799bc46f75d8847d90412544be9f90790da6d",
+    "c1b9c29dabffbbe3052f7c29fac223f77e2175fd6f4dba98da165815d7855221",
+    "c295426feafa1bba769fa090691102446ef806ceda282ce41424bdfbd3868938",
+    "c330e01785a26c3063421f954d216e263e7537ff49f8b2fa26dd2a597cd86562",
+    "c35310a47e195bd7920e3bae2381c9bc97d1ffe11cce8da57760f3df2279c7cd",
+    "c37561f2a07edb3086b77b91305d13776e87d3ca7d2a6ef4e923d6b68aad92e3",
+    "c3da4f1b1b84140d7c57cb95ce19ae2955e0f221982316f0dcdc7bd0a387588c",
+    "c3e99dd0748b21ee6cfdccd96ad4afa274d627cdf4584b085be14e332ee5f95d",
+    "c497f07621f0594eb4e1aa7101cb2c2666d564a2890e58a0143c7f5f149fa3ec",
+    "c4bb88bba0f4f8d6fa677a9ebffae5e50391e9267afa4467f56277e9ae74feab",
+    "c60e888486f90b5901dd2077c4c8378459984d81117559ee7834a766e4025316",
+    "c63d41926271e449a20116de352591ab7f704b9955bbae141d945a21f3d770d1",
+    "c85b84f4fc04b62d30448b8ab32eec19be01b2b383c9340ce6d3478ae560cbd9",
+    "c8d48cc3dbf1e826afbc496568fafdf3622d8b3df03fb5c8f82fc167f82ee762",
+    "ca763db0546fb398fb591ce6769aee8ed72f15cee8ee2c3c66f89de977651808",
+    "ca8663f30280cf6fc01f146e5dd87ab050151b3b104a2d7360cc5bb3dee49437",
+    "cad51c596f622bbfd2e012c705509d6174d16bbd5b9442764a3b416b5d6e0b57",
+    "caf94e099a74ad99b11737a0aa227ea0744e7cc58838290e7ea7635831d2283b",
+    "cb19f5acc4f1b398fa7ed6035e029d12f3145b57d9fef539b497b50b05ca1f44",
+    "cb1bc94e221f149cd8fa2b8ed5c5ec40b6d922c1109bb3b2fef451e8c410af61",
+    "cd7e78857d41f66995d2d63555b6d33227cdaa7d8e7c90ad155a77d27643a3f9",
+    "cef129fb900e4814bf696c5ee7bddc1df9193d0da331e53131349b8c44cc3013",
+    "cfe5381d4fd3d04438da56e9a4d0892e3674b19e77f7f497429ec07d99f0843c",
+    "d0d8361e2adde40135a8ad931b759f061517bdfa8af61d36635d192a56bb6aee",
+    "d2a3ba40343a19e87755482e57083605e1d6c6017a28045b32bdd6ca3380a370",
+    "d2b5b1c7bee8f9dd991aff832899c680df5440ac686c99ac4f88d8ff4e79cd35",
+    "d2ecd1b8e38661b3a50844791f0a90212b93502fda70d6372ee903fcbcf15778",
+    "d3cf9a3fd6790473574cff05263f857bee701f97dbef51619bd868afde04550e",
+    "d439450f03cf45e67e0c4615033b8f81bf54ae804f9c1eae43cec9ad3bbb6771",
+    "d77e0649e1b45641a2c6eb77f43661b18da30b38dbd00d8c117d104012afcc63",
+    "d86f572e254cd467c555293f2036b37d7d5023d1c5a330da6a3c0e01f00d4e62",
+    "d88eff9ce982c38353a5dc0a8a1ad7b06fd59cd56bf1e61b7cec70ca888ec1a4",
+    "d89c7186824b4c69824a7d9f6c376597aaac1fad6165961d559e8c9b316db8a4",
+    "d92ea73a89d85b8bd6926742dd58e0768df8ddbaacd5317efa9a50fae988d99a",
+    "d97676763344b5925b57d833151341fd99b1db28745bd6c5ff08c0dccd926e43",
+    "dbb76b0fcb2158b57beb23ffd62d220f8adf74445b61b6af931656e9fd2d7ad7",
+    "dc236d336098fefefe9ef88b9b62dc89501cf52418fdc8f19ccdf44ff3a166f3",
+    "dd05316543259d5656c995c8a0d46e8b6aa2e4f3af96b93516b70b4d3cb22402",
+    "dd09337292e3a6b2b5bcd349ec0843a5c4a299f1cc65602a814b83a5c519b051",
+    "dd6aa4bc78b4c0844246858c6b1c237ac1f7b0480eb88bdadd158da6c23273b3",
+    "de93aa20697927ee7f0cc5bea82603a35ede8aab8fa97fbe14899a86d777e6a7",
+    "e0ed65d667a09fdda361ba33cd40496597d9773afc1fe3a01ab3038196a98d04",
+    "e1359c79f25bdb4a5946e26b3b681d722016f190f197c7077f08584c7c504375",
+    "e13798570a8349c5d046027fd55298a19d204f51e9961f4efe630051efff2a19",
+    "e206c7e490b72dd8f1935f963b38e19bdd40a4ff6309db639ad1a98eadd048fc",
+    "e26fb279d83f1b1bea7a2e08677a6a7231b9b25b02fde7faef2f56246a4d21fc",
+    "e2f5e9ed6f96bde8a9ae9e6ddf6e25bda74f360b18e6fc4e4b1e03290c7b0581",
+    "e3c6334b24ce9186f806aa251e234174006e7c36c379b9fd418f1ea93844738e",
+    "e581c8f01f7d7b7e17307e76ce6baf88a594f426b8737ae96b0675c7562acb6b",
+    "e6aa4d663cdd921ad5295125068f1274c513a031659986d51d3beef560c59860",
+    "e6e298b0bde6913408677609ce9f227684adc10f1250a59a8264dfbc0f79b8db",
+    "e7929a1d7060a4c105014078856911e0375a9a4e69aedf46e2590a65ce6dcba2",
+    "e7d2ce91e1190a91f83d3e002f2a8eeb002ced06ecea0584d4dc8d070f9be103",
+    "e7f7cc397ace61910600bcdcb285839c91ed5971c718c171f057c8aaa1d5efff",
+    "e80412c3403849ad657376c6cadd7efb3d882eee1642e42bea46b325cdef66bc",
+    "e881d43eefea4d7ec3147a55334ba57a8ccdfb0fc9801bc7db29566d240fa86a",
+    "e9841fe9cda555216d7ef3f1624e6af1342d4b3abc16c2e0f0e42837d5dbad3d",
+    "e9d7f4423d1812cac609fbe76ae682a96607f05fd02123c162f44aa827b68d99",
+    "e9e05d9c251c4ea1a900b049b817392dec5e872cda2ea7421285e87bb20352e3",
+    "ea8111c644207e341c7285a5df91bf77b94422493470866486698a2871eb369a",
+    "eb95c2dbac780c0f0fbfb5dedaa61d55817fdf9f31f2779fcb40cd2751b44541",
+    "eb9cf6f3293d1bc7e827d4490c517e6e481dad6e3e7a4ee8260e7a00c451ee27",
+    "ed2f53c3ec61244aff9adeecc44d5b983ab26019f77bd9d24b005beb3163d7ee",
+    "ed88295cfdb43f1e1c55dcc4a2635dcf437a59a0ee02e8d72d26d407a758a2f0",
+    "ef036e870004fad6ee53fe1deb1a6ec3c11581a54656b088ce0711c4532e3c3c",
+    "f0bf578efb80322162febfc5dbf321ed32c184f7e4d3759ffd5c4c198299c7a5",
+    "f108f005e3c8f4b6098ba97a68582adac20e7f709221e815affc76e481d6cd69",
+    "f12384eeff7a659f88ea0033aedefe2f29fb1113ac0246255510a986fa0c05d7",
+    "f19ecfc3372a5fedb204bf7f733856c25ed8bc45ec96febd682fb038e769dfb2",
+    "f4365f397862b2541217bf72e66b4554e82eadd9cf5256106e677dbcff4e5f41",
+    "f4c4d8a1686303db1e5556a02dcfa57b08c9afb171601f29079a1919618f9d3e",
+    "f5e279b70b3b20556e4455598802136d1e84083aef6c08601ccdab3851edbe96",
+    "f5f8cf62cf1ed8b64697ed53576418a250a43083b24ad138628b8d32a9a71c5e",
+    "f6082202d60efe2916440e284fde7733da91f9d61b416b739571fd73538d7b55",
+    "f638c9d46093263101862886a1ad8ec4edd93860021dc891acf16c0947d83fbb",
+    "f68d58d7d53b5a055253558bcdead3cf19eb6fda0aa0f0c101f0e6f9eb32bb3b",
+    "f7f542757b791e5467af22933feee3f5338b77ba5fc0483ba2d9b9456686edbf",
+    "f8734d9f3f05d014971c9e5ad4065ab47df568288ad5e336cbffa3efac223704",
+    "f88c3b675d1adf42da7b48a7550f1f070a10f8399590a7df072e758caef2a85f",
+    "fa44854f22202454376e8881dd778707ed8d77d84c9447a795d7f4a7322662fe",
+    "fb010b2b107337e1d81be60f946a0e93dc2d92cf935586b5a91eddeea2ab5c75",
+    "fbe9fd267b51225aed75392add42344643e46ad9250242bb194503c6f3671d1e",
+    "fbeb1cbcf1ee3ff76039aaf5d115c290576a0b12fe68801627b335d7138ef666",
+    "fc5e4c1f1d5b765d75270f914398c9a5dd4f3d1af8130e3342fbfef05c142a4d",
+    "fd05444e26163342bc8d553e15b0f999a97acac577d65eaaf1840aad8ed188fd",
+    "fe12af19240367f74993c53b985f30431c3a4052b0a6901b9a5f70fde4e1947f",
+    "fe996bac1e215ccda614832815ba6da79d8b520cbbdee5b11dfa0fc1ee5d7288",
+    "ff6e27163d707925487b00838707891be8620cb40489dd42eae30eccedb3c151",
+    "ffc138c5500d3b9bf398fa07ad64e30f837c95ed1c59e016b6e0ae7620278d1b"
+  ],
+  "selected_candidates": [
+    {
+      "id": "00554470d269479e0561f69a1e7ba32623a3d060136538b0f037d6451db7015f",
+      "location": "fi.solita.utils.functional.Iterables$FilteringIterable$1(Iterables.java:490)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "54",
+      "cost": 36
+    },
+    {
+      "id": "00b520dc0ecbccc0b9a1b9aae7039c63215f1a04202f557d8e1fa391a885077e",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:32)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "13",
+      "cost": 24
+    },
+    {
+      "id": "011ed7cc8470a8ceddda7a4a0556ae27dabb22565d99262b4568d005dc4b020d",
+      "location": "fi.solita.utils.functional.FunctionalTest$1(FunctionalTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "3",
+      "cost": 1
+    },
+    {
+      "id": "013afc9b2450ea7f569748d3c8c3c6d1ffce4e01283ef17ac791354439b1a5c5",
+      "location": "fi.solita.utils.functional.Match(Match.java:236)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "37",
+      "cost": 14
+    },
+    {
+      "id": "019f31e14de53f47c697e20aa178312ee7b4e2fa25d35124eacadddb95ac3f6e",
+      "location": "fi.solita.utils.functional.Match(Match.java:85)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "120",
+      "cost": 56
+    },
+    {
+      "id": "01ba649b823e624557aab487454e4abdf9398dc96b931bdd63634faff482a800",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:371)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "60",
+      "cost": 2
+    },
+    {
+      "id": "032d98efb36209450bd9f468ca2c6fedb111cb5c179484f73e93592c6677a4bb",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:33)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "14",
+      "cost": 30
+    },
+    {
+      "id": "036fa93729144e1e0a370e18e43c1cc3c65ce7d06853b383607fb987c93f41bc",
+      "location": "fi.solita.utils.functional.Match(Match.java:207)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "14",
+      "cost": 21
+    },
+    {
+      "id": "03bb86f203756cbb393e74c29e663a029b51f3135227bcc9fc5c55f1b6119556",
+      "location": "fi.solita.utils.functional.Pair(Pair.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "3|4|15|19|74|122",
+      "cost": 6
+    },
+    {
+      "id": "045226888c57f312ba0d3b41b1aa3adace8a43947ae354b1ab7f06ba1173b44c",
+      "location": "fi.solita.utils.functional.Iterables$3(Iterables.java:68)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "58",
+      "cost": 14
+    },
+    {
+      "id": "04aa98ef9c69020e3f18b5e466a012dc51c073b121cb4d9ca56eac77de1ecdb9",
+      "location": "fi.solita.utils.functional.Iterables$2(Iterables.java:62)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "55",
+      "cost": 34
+    },
+    {
+      "id": "04ce9faeb25b6deda0e3157d03374bfea5980e6ff0e4de06446ebff5e8cf88a0",
+      "location": "fi.solita.utils.functional.Monoids$LongSum(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "166",
+      "cost": 1
+    },
+    {
+      "id": "04e5404804c3abd0cf6efc87418a80a021e2a8d78327ffebd98d66e6fd803a15",
+      "location": "fi.solita.utils.functional.Transformers$8$1(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "36|39|76",
+      "cost": 3
+    },
+    {
+      "id": "05868ae26e73744824de2325e980c826480784f94d2125482a519a6cdf160bed",
+      "location": "fi.solita.utils.functional.Iterables$SortingIterable(Iterables.java:809)",
+      "spec": "Collection_UnsynchronizedAddAllMonitor",
+      "assumed_location_id": "125",
+      "cost": 60
+    },
+    {
+      "id": "06572c472b6676eb84b50670e5697e35b04c16811f3d5c8b955bce4daff6acc9",
+      "location": "fi.solita.utils.functional.Function2$2(Function2.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "123|155",
+      "cost": 3
+    },
+    {
+      "id": "065a82e2735eab9c9a54b1c956d634358383c04ed8b745e8dcdedc7f1d4a930a",
+      "location": "fi.solita.utils.functional.Transformers$12(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "37|40|77",
+      "cost": 3
+    },
+    {
+      "id": "06a65e4fa45ac34353e1914e5a069ee3fabcd68c737443946075c60cbdc26849",
+      "location": "fi.solita.utils.functional.Iterables$FilteringIterable$1(Iterables.java:490)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "54",
+      "cost": 38
+    },
+    {
+      "id": "08a9e14ae399ba3b4f9719144468a9f6a13460e3216913ad8aa0008bd89eb478",
+      "location": "fi.solita.utils.functional.Transformers$22(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "46|49|86",
+      "cost": 3
+    },
+    {
+      "id": "096c3b5a7149982abb1f3508f00935c9523eab9a5049b2036d7305f77255c8ad",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:638)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "42",
+      "cost": 10
+    },
+    {
+      "id": "09ccf1a2f8a499591953c893319723c82ef82b15f19893a964fda91790fbe2fa",
+      "location": "fi.solita.utils.functional.FunctionalC$1(FunctionalC.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "3|6|17|29",
+      "cost": 5
+    },
+    {
+      "id": "0bc7e16a5db516e24fe7c7a83f74b586f02b4124773a3d74f5ebcc20e0d7025e",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:61)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "130",
+      "cost": 90
+    },
+    {
+      "id": "0c759ae0a01371f3af7ef348f68f5b01b793796ceaabe0e53e465a61ddaea1d7",
+      "location": "fi.solita.utils.functional.Predicates$3(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "49|108",
+      "cost": 2
+    },
+    {
+      "id": "0c81d9ff9fe95161e4baf039dd2adc382301fd57f893ce677f1ccc0d177da749",
+      "location": "fi.solita.utils.functional.FunctionalImpl$6$1(FunctionalImpl.java:271)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "132|144",
+      "cost": 76
+    },
+    {
+      "id": "0c8cc02f653e75f86eee728c3fbcfff8f4659fee6f316bbfc25d949b0f4722e0",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:945)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "202",
+      "cost": 1
+    },
+    {
+      "id": "0cf3034529028802ca50efb044b2e278a1f07a742aad464ec3f7dd2f9d167b9d",
+      "location": "fi.solita.utils.functional.Monoids$DoubleSum(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "170",
+      "cost": 1
+    },
+    {
+      "id": "0d62753dd2b4817a9a6947af397271ff89b7c249ae74a38b5ba69f95c1a897dd",
+      "location": "fi.solita.utils.functional.Function3(Function3.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "2",
+      "cost": 2
+    },
+    {
+      "id": "0e1e73e1bccb6dbacdc9e14d790b7f83d724ebaed8ea86d96322258254bd5818",
+      "location": "fi.solita.utils.functional.SemiGroups$Endo(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "183",
+      "cost": 1
+    },
+    {
+      "id": "0f22bb5d1d19cb30926b5653a11ec6a7b229d7870791004a1d19becdd638a1e1",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable$1(Iterables.java:358)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "52|118|153",
+      "cost": 253
+    },
+    {
+      "id": "0f5747e4dad59ae9a31358245bccf207e3c155705362099a2eda6e6a48f9f837",
+      "location": "fi.solita.utils.functional.SemiGroups$Last(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "190",
+      "cost": 1
+    },
+    {
+      "id": "0f823e7f39f18496084bc6dea16f5a32dbba3522e540edd2032a5bc422aa59d7",
+      "location": "fi.solita.utils.functional.FunctionalTest$5(FunctionalTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "5",
+      "cost": 1
+    },
+    {
+      "id": "0f94f14a7645df7040cbf96398a87f2497c93884abc346183dc72d9f023b9665",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:911)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "12|20|26|29|39",
+      "cost": 1649
+    },
+    {
+      "id": "0fb487d024b3d511f47c4d292572985f703c901cfaa39970853d2fc223c2ab4d",
+      "location": "fi.solita.utils.functional.Function2(Function2.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "8|9|11|21|22|23|25",
+      "cost": 7
+    },
+    {
+      "id": "0fce3d72d96ab94f66bd05fe05f75a74753fdb8f844407b41ef7c7091afe1d92",
+      "location": "fi.solita.utils.functional.Match(Match.java:85)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "120",
+      "cost": 48
+    },
+    {
+      "id": "1043876f177c18f050342b2d8c38b568f12e76b459fac679c8ba900e7ccdeea3",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:635)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "40",
+      "cost": 7
+    },
+    {
+      "id": "104753395fa9011f9534fa2bfcc327e9d5d048b329ada31846bb235d9e4bea5f",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:635)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "40",
+      "cost": 7
+    },
+    {
+      "id": "1069e95a3cf792e0a589424501f9a24ecd98768479497cf296d1c2cb6b751eb1",
+      "location": "fi.solita.utils.functional.Function3$13(Function3.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "8",
+      "cost": 1
+    },
+    {
+      "id": "11db90d76dd2a9b17814853cc8d3f075ae58cb914b6a70f3e6a1d526156a0ba9",
+      "location": "fi.solita.utils.functional.Iterables$5(Iterables.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "10|11|18|24|37",
+      "cost": 5
+    },
+    {
+      "id": "1316ce4041da076df9e85b733082e0c2bc47729fddbebac7a5e197e853263043",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:51)",
+      "spec": "Collections_ComparableMonitor",
+      "assumed_location_id": "104",
+      "cost": 1
+    },
+    {
+      "id": "1387f7403bcdcce78c4172713d931a981752d8fb90ece98e07a9e2cf8f87fbc3",
+      "location": "fi.solita.utils.functional.Transformers$40(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "60|63|100",
+      "cost": 3
+    },
+    {
+      "id": "13f06a870b09901d99cf5a4e36983985c36ce55ad13c8f0d00baad31e729c120",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:636)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "41",
+      "cost": 7
+    },
+    {
+      "id": "15f6f5d33494b705ebead8006b6628068c49c2028f393d04d4b51050aea01945",
+      "location": "fi.solita.utils.functional.Match(Match.java:58)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "158",
+      "cost": 12
+    },
+    {
+      "id": "16981e248019e1c57bec0f2a7f2d3bcb730a9a1bc1bc2e289de896d1542998dd",
+      "location": "fi.solita.utils.functional.Tuple(Tuple.java:934)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "34|136|219",
+      "cost": 56
+    },
+    {
+      "id": "1711e780565dcc9d9f00216a3af64db983271c09a1950d08ec4d03a94a246bd9",
+      "location": "fi.solita.utils.functional.SemiGroups$DoubleProduct(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "171",
+      "cost": 1
+    },
+    {
+      "id": "17b8183d85c7f008839e418274acc72acd6346b9d5eb875de3260d6fcec28bea",
+      "location": "fi.solita.utils.functional.Transformers$60(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "76|79|116",
+      "cost": 3
+    },
+    {
+      "id": "180fc7a863630970a135496165bd061faaf36103a37dd796e5ce3b264048353c",
+      "location": "fi.solita.utils.functional.Match(Match.java:163)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "161",
+      "cost": 8
+    },
+    {
+      "id": "1824daaa2f1d54b43fde7b1d166ea931af5173fd8f3cef66afd970f3d3a31a09",
+      "location": "fi.solita.utils.functional.Tuple5(Tuple5.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "16",
+      "cost": 1
+    },
+    {
+      "id": "1ab04fbfcd6721e3b16e3ff6daceddf7a07fb93058efa4d55c825e237a25df8a",
+      "location": "fi.solita.utils.functional.Iterables$FilteringIterable$1(Iterables.java:489)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "53",
+      "cost": 57
+    },
+    {
+      "id": "1ab66da2917bb4d260f319f8039c9756f6f66b6e106636bf9f828a60f747c5cf",
+      "location": "fi.solita.utils.functional.Tuple4(Tuple4.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "2|199",
+      "cost": 2
+    },
+    {
+      "id": "1bf441cb29fea7a1562e4fb2e96f6ce9e5f0b7f18d85dd5f12ba3fe8e8a8afd7",
+      "location": "fi.solita.utils.functional.Monoids$1(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "196",
+      "cost": 1
+    },
+    {
+      "id": "1c0da1225ffa4e9f009c6a464f2c7daa64ff77673a86fd938a0f7d0a38b9450c",
+      "location": "fi.solita.utils.functional.Iterables$TakingIterable$1(Iterables.java:878)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "128|129|220",
+      "cost": 246976
+    },
+    {
+      "id": "1d70b1d3d2dbce6ea448e14aa500eae298fc520dcb2c832141bc51707c33935b",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:769)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "145",
+      "cost": 10
+    },
+    {
+      "id": "1edb66672bd35ed044c499ca7829711fcdd115e4f48b8b29f0c2575baed1c325",
+      "location": "fi.solita.utils.functional.Predicate(Predicate.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "5|8|19|20|22",
+      "cost": 6
+    },
+    {
+      "id": "1f04f3bb81db38a9c43917ce1c1d8b3024faac2f1e2d711f40eb9b97a519ca25",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:676)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "118|146",
+      "cost": 363
+    },
+    {
+      "id": "1f788f91a685d9607912d03b25068d1ee8685b77f067b93fc90776254cf7d5bd",
+      "location": "fi.solita.utils.functional.Iterables$ZippingIterable$1(Iterables.java:278)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "33|66",
+      "cost": 163
+    },
+    {
+      "id": "2064fa10f40f9db65c95cb3bfec0f9af49669b0d2db92543cd09b64a002abc08",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:41)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "15",
+      "cost": 90
+    },
+    {
+      "id": "20ac63aceaa8a1c63d88822d73e2d73e353ea60d40b0378ce7566dc52b50f30e",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:33)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "14",
+      "cost": 66
+    },
+    {
+      "id": "20b5fb0c82c8843cc62d2e22715b23ac75124b86010a830c0e9fb10ed8bf1c0b",
+      "location": "fi.solita.utils.functional.Transformer(Transformer.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "2|5|6|13|16",
+      "cost": 7
+    },
+    {
+      "id": "21627cc47115c3379c3ff37540581663fff681119f4a5b5b028d806915fa145d",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:231)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "21",
+      "cost": 25
+    },
+    {
+      "id": "246557089bac3e69ab4a23751e0be03937c8f340c0a87eda18ccb4fb83f023ac",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:193)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "34",
+      "cost": 26
+    },
+    {
+      "id": "255c04126fe23b97994fad3b765beeaa718fa89b0bb873f61658902e706c00f7",
+      "location": "fi.solita.utils.functional.Match(Match.java:231)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "36",
+      "cost": 12
+    },
+    {
+      "id": "26a8ea36b880a36763b43ba4ad78ca1b1adaf3d1b2c6d860334e709b8e1bf90a",
+      "location": "fi.solita.utils.functional.Transformers$77(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "93|96|133",
+      "cost": 3
+    },
+    {
+      "id": "26ece2d9c14889a3a0bd510905f9eaab1b0e12df0e288d030edafcf031c91e03",
+      "location": "fi.solita.utils.functional.Transformers$38(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "58|61|98",
+      "cost": 3
+    },
+    {
+      "id": "2756029f7fb3c378c3c934de6b90fda013ea0cb653144e562397fe89e9312c98",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:711)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "135|224",
+      "cost": 32
+    },
+    {
+      "id": "2986ae74ce39256550f2e61d49f4871dfff53e67d868a9b0b67ed0f19be96a20",
+      "location": "fi.solita.utils.functional(Option.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "1|3|4|5|6|9|11|14|16|17|19|30|32",
+      "cost": 14
+    },
+    {
+      "id": "2a9707bed9fa6879b943d277fc1b7b542398059b310eb60495c8e9b2b490b17b",
+      "location": "fi.solita.utils.functional.FunctionalImpl$6$1(FunctionalImpl.java:258)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "206",
+      "cost": 6
+    },
+    {
+      "id": "2adaa2dd3db420bb5d879665d68c99632562f0a4f118023e15ab369cdf476e96",
+      "location": "fi.solita.utils.functional.PairTest(PairTest.java:36)",
+      "spec": "ByteArrayOutputStream_FlushBeforeRetrieveMonitor",
+      "assumed_location_id": "5",
+      "cost": 1
+    },
+    {
+      "id": "2c17ab8d2921fd9ac3e9fa6c07b7b4c43dffd2a958d3f3f944cc79bcacae6fcb",
+      "location": "fi.solita.utils.functional.Transformers$74(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "90|93|130",
+      "cost": 3
+    },
+    {
+      "id": "2d9f9d0a8661a6d0eeee7213499b2dad55459c6dfa0249bf74dfeac5baab4788",
+      "location": "fi.solita.utils.functional.SortTest$2(SortTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "16",
+      "cost": 1
+    },
+    {
+      "id": "2e6a7d2bd59c7d3841034f9d36618d9a7f2edf4fe85fd7625d9f8efa87d4c1a9",
+      "location": "fi.solita.utils.functional.FunctionalC$2(FunctionalC.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "4|7|18|30",
+      "cost": 5
+    },
+    {
+      "id": "2fc7167b43ba6ddc74fcf463af35f7bb525ad9664b46a8e638260e9052b48fb2",
+      "location": "fi.solita.utils.functional.Transformers$53(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "69|72|109",
+      "cost": 3
+    },
+    {
+      "id": "3041141fdc7fd13948b70795dfc0c254a42946aa489cc1787270408e677748cc",
+      "location": "fi.solita.utils.functional.Transformers$17(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "41|44|81",
+      "cost": 3
+    },
+    {
+      "id": "3162ad7df81d79d5af843895ca90507f3a299c904f70f4f543b5334605809f00",
+      "location": "fi.solita.utils.functional.Function$45(Function.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "197",
+      "cost": 1
+    },
+    {
+      "id": "318cd9fde04513d22d5675a2de25192c37cf79f2a446f09fb662bd1545bd1d51",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:114)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "212",
+      "cost": 1
+    },
+    {
+      "id": "32ad1742309cc251b7de9928d78828234e5aabe3d4e1ccb93c0f7735c6308b42",
+      "location": "fi.solita.utils.functional.lens.Builder$3(Builder.java:213)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "48",
+      "cost": 5
+    },
+    {
+      "id": "332ec2c654ffa2b7d2415fd185901ac77d5909c182845c5813f6898fa1ce9da7",
+      "location": "fi.solita.utils.functional.Iterables$TransposingIterable$1(Iterables.java:230)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "57",
+      "cost": 8
+    },
+    {
+      "id": "335c4df1bb180c8d0ef3161539e0581e5079c81b445c7514c200be702ec10ddd",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:30)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "12",
+      "cost": 6
+    },
+    {
+      "id": "340938e1b821323934442a75a4033205925ff619aab426f42539810e60a2c116",
+      "location": "fi.solita.utils.functional.Transformers$65(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "81|84|121",
+      "cost": 3
+    },
+    {
+      "id": "352f1eaf5514b87d052c86cccd68ebd095efdd0b65ef2371543d4f5c3692f0be",
+      "location": "fi.solita.utils.functional.Monoids$BooleanDisjunction(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "178",
+      "cost": 1
+    },
+    {
+      "id": "35795e02be39117d1659f7df6fff0640adcdfbc2ad27e43488d36db3069a1c8b",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable(Iterables.java:325)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "27|108|139|150",
+      "cost": 5660
+    },
+    {
+      "id": "36e02efe0f959abc78ff306b4b22055157a4dd67dc3a561250b4e30ff862cdfe",
+      "location": "fi.solita.utils.functional.Match(Match.java:129)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "137",
+      "cost": 12
+    },
+    {
+      "id": "37634b17f51f8dea60b5f46a3ed7e4688615c0a4e8da87fb25d32ac713dfdec0",
+      "location": "fi.solita.utils.functional.SemiGroups$SetIntersection(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "186",
+      "cost": 1
+    },
+    {
+      "id": "37f2cd158b18fb7a87088e874940c982cf64f422350d9e629a6ad13c9d90b6bd",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:677)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "128|147",
+      "cost": 147
+    },
+    {
+      "id": "3c47d6276b0c444de094e63d4c1ca89b0d82d1b04c97d85540ec0c0f78ca2465",
+      "location": "fi.solita.utils.functional.Monoids$LongProduct(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "168",
+      "cost": 1
+    },
+    {
+      "id": "3cccd9a5a760f09aa1ccbd1df2de6d24e78682610818036cc1b68a120a2bbb6c",
+      "location": "fi.solita.utils.functional.Transformers$79(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "95|98|135",
+      "cost": 3
+    },
+    {
+      "id": "3ce75de752dc324b072f4218c4eaa7c8e6d9fc6ae94a574608394144d8a95573",
+      "location": "fi.solita.utils.functional.Transformers$34(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "57|60|97",
+      "cost": 3
+    },
+    {
+      "id": "3db8955d35c085bcb153236fa8adbf2941b119ca3482a212b884f30386b71b3e",
+      "location": "fi.solita.utils.functional.lens.Builder$3(Builder.java:213)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "48",
+      "cost": 2
+    },
+    {
+      "id": "3e3f823d4da566c2d09728fa39ad93319d2393279a2c8de6f3a759bc9046f883",
+      "location": "fi.solita.utils.functional.Iterables$ZippingIterable$1(Iterables.java:278)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "33|66",
+      "cost": 205
+    },
+    {
+      "id": "3e7185cc8e11f49bf627e4addbb8e2b4b3fd743c3137096fe00eff051bed9328",
+      "location": "fi.solita.utils.functional.Transformers$51(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "67|70|107",
+      "cost": 3
+    },
+    {
+      "id": "3f4ff744a70ef16eacca2cb2b235385452d3ad9dc90b4f9400ca3727a19ab443",
+      "location": "fi.solita.utils.functional.Function2$12(Function2.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "13",
+      "cost": 1
+    },
+    {
+      "id": "3f92e5812e966b8a3fc31c875b5f88df05dcbaedd7ff6a3020590b9c72d4440f",
+      "location": "fi.solita.utils.functional.SemiGroups$IntSum(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "161",
+      "cost": 1
+    },
+    {
+      "id": "4001f16894fba089a92a29de89822828e4b2ce3138179fbb1ce804e67a848cb0",
+      "location": "fi.solita.utils.functional.Predicates$5(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "46|105",
+      "cost": 2
+    },
+    {
+      "id": "41092ea123f9f6d94f40aac5092e134f4622500f0bbd85a05a10752354074e0c",
+      "location": "fi.solita.utils.functional.PairTest(PairTest.java:41)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "8",
+      "cost": 1
+    },
+    {
+      "id": "41261a0fd42e3e89adf2ccaf81f26dd209bfe71a957f68d3e0ce722244b1b060",
+      "location": "fi.solita.utils.functional.PairTest(PairTest.java:41)",
+      "spec": "InputStream_MarkAfterCloseMonitor",
+      "assumed_location_id": "8",
+      "cost": 1
+    },
+    {
+      "id": "4208ca48225a35df00fb02c75468b020fe4e4d876f9a2e9ea0923d4329a5d63a",
+      "location": "fi.solita.utils.functional.Function3$10(Function3.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "10",
+      "cost": 1
+    },
+    {
+      "id": "4240ada5ca5a3b4ee645ea8ac03147f13a49db3f8c5629b0079257387a700c2c",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:52)",
+      "spec": "List_UnsynchronizedSubListMonitor",
+      "assumed_location_id": "105",
+      "cost": 30
+    },
+    {
+      "id": "426a91145608dc1f87efd48deb3f523466d4f1f66d1f4b8b2b01eb372003f745",
+      "location": "fi.solita.utils.functional.Iterables$2(Iterables.java:62)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "55",
+      "cost": 34
+    },
+    {
+      "id": "4293f1f46648dbe62a17eee2830e65d9658fd0ec861e3acacd03a1b56811af93",
+      "location": "fi.solita.utils.functional.FunctionalImpl$14(FunctionalImpl.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "210",
+      "cost": 1
+    },
+    {
+      "id": "434cd93f35a4b7cfdc39863ebcf84a4188cc6d865b4351ae15bc25a202bf5254",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable$1(Iterables.java:358)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "52|118|153",
+      "cost": 253
+    },
+    {
+      "id": "434ec383fe9bcbccd5638b291b916eb9b76d2fe9eeb416d7e073e1abdaa8f126",
+      "location": "fi.solita.utils.functional.FunctionalImpl$6$1(FunctionalImpl.java:271)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "144",
+      "cost": 24
+    },
+    {
+      "id": "435ef71828797cd6b19de005070be7ae946a5bf8dc70541cd79d77ae01a4e75b",
+      "location": "fi.solita.utils.functional.Transformers$78(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "94|97|134",
+      "cost": 3
+    },
+    {
+      "id": "445b57bf55b567e8640318476fddc8be91b03d71b8bb6078cb99997df1af32e6",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:677)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "128|147",
+      "cost": 147
+    },
+    {
+      "id": "44a32ae97ebb09d94171dfdfbeca50a216ffae7d7f1a89cea9e4e77f6727a425",
+      "location": "fi.solita.utils.functional.Function$GivenEvenLater(Function.java:13)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "5|8|10|192",
+      "cost": 4
+    },
+    {
+      "id": "44d0d2e502469b995fd1d526a69cddd9f5c3cdb4b170067205187974b7579ca6",
+      "location": "fi.solita.utils.functional.FunctionalImpl$5(FunctionalImpl.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "6|9|20|21|23",
+      "cost": 6
+    },
+    {
+      "id": "451500746ac2fbf66eb3a3461eaffab105327858e3ee030b2a9d242813237a08",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable$1(Iterables.java:360)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "47|68|115|148",
+      "cost": 1011008
+    },
+    {
+      "id": "45e0576440957bdb582550a9b182042452881eaa4ae7d76259da9be83a5ea208",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:193)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "17|34",
+      "cost": 19
+    },
+    {
+      "id": "46f5bbaef1f510cb8c88ea5bce17ff0a2beb42cfd5c0321a07c8fb2ed5d61574",
+      "location": "fi.solita.utils.functional.Match(Match.java:231)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "36",
+      "cost": 14
+    },
+    {
+      "id": "47b6d1b066e97c56c0381bcf6ae3190f02ce5fb3719d2fca3951adcfa6d15ea0",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable(Iterables.java:329)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "28|109|140|151",
+      "cost": 5558
+    },
+    {
+      "id": "48bce8f0f909659f2491bf591456811437dbb57c306836f1d2ae8646fdac7a34",
+      "location": "fi.solita.utils.functional.Function$1(Function.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "195",
+      "cost": 1
+    },
+    {
+      "id": "48f83989962897a2dcad20f0998a46861fd54f2f6719258fe0e1bed67aefb786",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:679)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "119|148",
+      "cost": 216
+    },
+    {
+      "id": "4a1ca3e5d9a5d765e6c726dd6a3429b4c0f6598442b20601791bb9c25be5542d",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable$1(Iterables.java:740)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "115",
+      "cost": 17
+    },
+    {
+      "id": "4a526aa90880199fd04ad06a53fac596eb5237b364363ea176c9940d56866a39",
+      "location": "fi.solita.utils.functional.FunctionalTest(FunctionalTest.java:307)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "201",
+      "cost": 203
+    },
+    {
+      "id": "4a92bb819a5459ca19e7588c66746c8834296f5d824d42efcdcac29bfe1a42d1",
+      "location": "fi.solita.utils.functional.Match(Match.java:58)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "158",
+      "cost": 9
+    },
+    {
+      "id": "4ae63c2cbfad7b1d9b798756be6c2bd14475f1796d68db14da5a9a0603a3e0de",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:193)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "17|34",
+      "cost": 19
+    },
+    {
+      "id": "4bcacb78070c8dc535efcda26de4e5360bf4d9f190443ae1327acb375a9f4f48",
+      "location": "fi.solita.utils.functional.Match(Match.java:227)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "34",
+      "cost": 11
+    },
+    {
+      "id": "4c12e70a8f4606232f3cf4a6fd466483810fddf989aa51ad0fd621757a3d981d",
+      "location": "fi.solita.utils.functional.SemiGroups$IntProduct(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "163",
+      "cost": 1
+    },
+    {
+      "id": "4cfb1110e280355109bbc4ea79f63dbf95821e15ca730d0831cb5c81673395c8",
+      "location": "fi.solita.utils.functional.Transformers$31(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "54|57|94",
+      "cost": 3
+    },
+    {
+      "id": "4d0d37a08464c989dd1d5067ad6c1c7e5d450ac1e2d169f7177122b9bb843050",
+      "location": "fi.solita.utils.functional.Iterables$ZippingIterable$1(Iterables.java:283)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "35|71",
+      "cost": 134
+    },
+    {
+      "id": "4d75de06526bc6a38677a5a48bc466c42b4bd1b6fb5cf71b27db9c1fc963ac65",
+      "location": "fi.solita.utils.functional.Match(Match.java:129)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "137",
+      "cost": 14
+    },
+    {
+      "id": "4ec877f5fda871e7603b08abfcada7a6adbed4e3dca211beca0a3825f07b6c5a",
+      "location": "fi.solita.utils.functional.Transformers$75(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "91|94|131",
+      "cost": 3
+    },
+    {
+      "id": "4f3134f95638d3f6d39182a90e81de635d251b85af328cf932267ceb0afe312d",
+      "location": "fi.solita.utils.functional.SemiGroups$Min(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "188",
+      "cost": 1
+    },
+    {
+      "id": "4f9818f69787fd65c5edfd93ae339a9a903291ab0406ac7eb675e3310afe842c",
+      "location": "fi.solita.utils.functional.Transformers$69(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "85|88|125",
+      "cost": 3
+    },
+    {
+      "id": "51621793e4f5239498db2dc953717b937f43277d274aa664800416300db1cf08",
+      "location": "fi.solita.utils.functional.Try(Try.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "16",
+      "cost": 1
+    },
+    {
+      "id": "524223c0875efb8a84f8ee327515c5535f141a04f919eb74ed2d786765b37420",
+      "location": "fi.solita.utils.functional.FunctionalImpl$6$1(FunctionalImpl.java:268)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "131|143",
+      "cost": 88
+    },
+    {
+      "id": "52b9f25577bc14f34855c61ecfb17da3279fdac4369cb15da7214cc1fdb4be0a",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable$1(Iterables.java:739)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "114|222",
+      "cost": 162
+    },
+    {
+      "id": "52e442d532f892705da1497f899a044bae8a3f865e2cfe4d8e13f3aab36cce00",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:120)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "214",
+      "cost": 3
+    },
+    {
+      "id": "52f30b30657273ced17adf8f827528d016eca5068980d128de2211322bdb5195",
+      "location": "fi.solita.utils.functional.SemiGroups$ComparatorConcat(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "181",
+      "cost": 1
+    },
+    {
+      "id": "53c9f0364f6fa5060c0f06555b880404c35eff7b689acb8abe9684476218ac5e",
+      "location": "fi.solita.utils.functional.Iterables$SortingIterable(Iterables.java:801)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "124",
+      "cost": 90
+    },
+    {
+      "id": "53d6eb89498ed2ecf0a3b45088452237e8f85cec0343d8fa3a8c98a772784cff",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:61)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "130",
+      "cost": 120
+    },
+    {
+      "id": "55a92a5602f678832d65ae6b0ed12bd30337e8787ee03a93cd6a9c97f93e5582",
+      "location": "fi.solita.utils.functional.Iterables$DroppingIterable(Iterables.java:931)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "37",
+      "cost": 31
+    },
+    {
+      "id": "56b0047fbf976f261adddec5656839a5e151c72e41e6b04617a517003a492e78",
+      "location": "fi.solita.utils.functional.Transformers$71(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "87|90|127",
+      "cost": 3
+    },
+    {
+      "id": "56bbd07e3cc4ceb9a4283683dd5b638fe5c9f6167fa500bd9f0013233b8f173d",
+      "location": "fi.solita.utils.functional.Transformers$82(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "98|101|138",
+      "cost": 3
+    },
+    {
+      "id": "570af08b369b6126d0e9ca017958c3dc2b806bafa804230b50307cbf956b9cf7",
+      "location": "fi.solita.utils.functional.Transformers$33(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "56|59|96",
+      "cost": 3
+    },
+    {
+      "id": "57f3ae68603436b23cd9d4d0cea0b0e20b97d4334ecad3f817fc42e307a0edd5",
+      "location": "fi.solita.utils.functional.Transformers$64(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "80|83|120",
+      "cost": 3
+    },
+    {
+      "id": "58a6bbf1c05b330255110d905863091bc9eba36bc316e8ee532bc7d3dcd460b6",
+      "location": "fi.solita.utils.functional.Iterables$SortingIterable(Iterables.java:815)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "126",
+      "cost": 30
+    },
+    {
+      "id": "598a3d0850c38f1f25f07159dccbab3e028adfca2ce625716111a15a2def1406",
+      "location": "fi.solita.utils.functional.Transformers$73(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "89|92|129",
+      "cost": 3
+    },
+    {
+      "id": "59cb0b7146d5101e44ea5d128dbce660b9b071c3f917bece4f9fb13afe3f99ee",
+      "location": "fi.solita.utils.functional.Ordering(Ordering.java:31)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "102",
+      "cost": 1
+    },
+    {
+      "id": "5a1641c95adcef8063c548cdfac4ec7173f72f70cafe4d4fae1a82660304ca1f",
+      "location": "fi.solita.utils.functional.Transformers$52(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "68|71|108",
+      "cost": 3
+    },
+    {
+      "id": "5afe7677074c20ec8c79c68199da41f92fde0867ae12205c4a2f3f1c328070fd",
+      "location": "fi.solita.utils.functional.Match(Match.java:155)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "157",
+      "cost": 3
+    },
+    {
+      "id": "5b28043c5318d6123fd53bd75634e9b08f0c56a573ec41943eee4c8e8e2d9552",
+      "location": "fi.solita.utils.functional.Transformers$16(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "40|43|80",
+      "cost": 3
+    },
+    {
+      "id": "5bbd2f574b112f8fa95797505cf757e060f8d1ce33fd3ea28596904405eb189a",
+      "location": "fi.solita.utils.functional.Iterables$ReversingIterable$1(Iterables.java:590)",
+      "spec": "ListIterator_hasNextPreviousMonitor",
+      "assumed_location_id": "27",
+      "cost": 4
+    },
+    {
+      "id": "5c47d4065798f6634c5fda7f0dd6cc8ac634f78a35cedb476c81f69d367ebf52",
+      "location": "fi.solita.utils.functional.Monoids$StringConcat(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "174",
+      "cost": 1
+    },
+    {
+      "id": "5e1fad1b25144caed8a4a51d41dcda7a78fa41688e11066cf99599946012578d",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:919)",
+      "spec": "Collection_UnsynchronizedAddAllMonitor",
+      "assumed_location_id": "13|21|59|107",
+      "cost": 400
+    },
+    {
+      "id": "5f0de55203ccd6924c6d79c37928f9d20cf8f9acb24e467dfd507c7bd332c025",
+      "location": "fi.solita.utils.functional.PairTest(PairTest.java:37)",
+      "spec": "OutputStream_ManipulateAfterCloseMonitor",
+      "assumed_location_id": "6",
+      "cost": 1
+    },
+    {
+      "id": "605588b01ef59d751d5e4d70cb31b2ba355565cb8c54de6b3497c77e483ef6ef",
+      "location": "fi.solita.utils.functional.Monoids$DoubleProduct(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "172",
+      "cost": 1
+    },
+    {
+      "id": "61baf5009c00b6bc34923ead6fdc4808a2ae938862a594263673915342219499",
+      "location": "fi.solita.utils.functional.Transformers$80(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "96|99|136",
+      "cost": 3
+    },
+    {
+      "id": "62fced28a72ec1dc753544f5ae88844271b7d99f5f3989981326ece3b39c6fc7",
+      "location": "fi.solita.utils.functional.Function$GivenLater(Function.java:10)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "4|7|9|191",
+      "cost": 4
+    },
+    {
+      "id": "63363cdf4639758d4de6e5442a35091faf6d267216ca7b1ead289bd37984d45d",
+      "location": "fi.solita.utils.functional.SemiGroups$BooleanDisjunction(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "177",
+      "cost": 1
+    },
+    {
+      "id": "64a9cdda22df56ea7a80f971c247577a5d160ad670858bc80ffc85f3788057de",
+      "location": "fi.solita.utils.functional.Transformers$49(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "65|68|105",
+      "cost": 3
+    },
+    {
+      "id": "64baa91b14c1dfecf9ed115515785acfd07adc6ca6ed92f50a6214fb884aafaf",
+      "location": "fi.solita.utils.functional.Iterables$TransformingIterable$1(Iterables.java:552)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "32|33|43|144",
+      "cost": 824
+    },
+    {
+      "id": "64fabc454d90e9ade188b23142f9a776989fe1780145bcbd7bf2bfdd64d03a1d",
+      "location": "fi.solita.utils.functional.Transformers$24(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "48|51|88",
+      "cost": 3
+    },
+    {
+      "id": "6557a770c3fcee57d3a199e872c459c7806b82b10c9a6e06e11f37a98cd89d63",
+      "location": "fi.solita.utils.functional.Transformers$50(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "66|69|106",
+      "cost": 3
+    },
+    {
+      "id": "65630d8a47e783ce18ffd6666ba7860d6a2a3369bb214c154ce7767bf8d12c74",
+      "location": "fi.solita.utils.functional.Transformers$27(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "51|54|91",
+      "cost": 3
+    },
+    {
+      "id": "6624d0cc603fd61d04fc5d7ebc95927f64e8236e3bc528cb2321dddcaa394a12",
+      "location": "fi.solita.utils.functional.Predicates$Impl$1(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "61",
+      "cost": 1
+    },
+    {
+      "id": "6641d2cb348cf6adba3d16c238363acc80da8465b3568159c6f2724e20d6ec6a",
+      "location": "fi.solita.utils.functional.Predicates$Impl$3(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "63",
+      "cost": 1
+    },
+    {
+      "id": "665099084a690ba53902fb05823905813478b7a5e54a274765345a302894725f",
+      "location": "fi.solita.utils.functional.Transformers$26(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "50|53|90",
+      "cost": 3
+    },
+    {
+      "id": "6671dddd27004c704d8c8a7796663c4a7a45de4325f5b4affd00fc3c9342439c",
+      "location": "fi.solita.utils.functional.Transformers$25(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "49|52|89",
+      "cost": 3
+    },
+    {
+      "id": "69b717b6ffed93488b49ba207f6cce73f06dcce66567b52af4af187d5aa877ea",
+      "location": "fi.solita.utils.functional.FunctionalImpl$13(FunctionalImpl.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "12|15|25|26|27|29",
+      "cost": 6
+    },
+    {
+      "id": "6b6793542ae4c48cd8c9a022a93cd711162ece44c367bd5c42cd7f161882d8f1",
+      "location": "fi.solita.utils.functional.PairTest(PairTest.java:35)",
+      "spec": "ByteArrayOutputStream_FlushBeforeRetrieveMonitor",
+      "assumed_location_id": "4",
+      "cost": 1
+    },
+    {
+      "id": "6bc118c1dbaabf3400c440a7293794c4cd71a488c71aab37a353977a5d1d6bc2",
+      "location": "fi.solita.utils.functional.Predicates$7(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "48|107",
+      "cost": 2
+    },
+    {
+      "id": "6d09f9e2daf08e28faa8633985c29e2d3106a30da71f98358080e43ca52304f2",
+      "location": "fi.solita.utils.functional.Transformers$56(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "72|75|112",
+      "cost": 3
+    },
+    {
+      "id": "6e04181ea7af1486ab92f8bbac42bcf2410d154dfdcdcd701e3eed73e6f55c46",
+      "location": "fi.solita.utils.functional.FunctionalImpl$7$1(FunctionalImpl.java:313)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "113|208",
+      "cost": 140
+    },
+    {
+      "id": "6e6e4c6d0bb2c302fb3fd484a5ce47899d3ef22fefabecab69b4c27058610518",
+      "location": "fi.solita.utils.functional.Transformers$57(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "73|76|113",
+      "cost": 3
+    },
+    {
+      "id": "6f06edaad3b968d2567ec4c08347425455ab50f03c85e86d5144446cfdac301f",
+      "location": "fi.solita.utils.functional.Iterables$ReversingIterable$1(Iterables.java:595)",
+      "spec": "ListIterator_hasNextPreviousMonitor",
+      "assumed_location_id": "29",
+      "cost": 3
+    },
+    {
+      "id": "7061c298e096dffffbb13d5fdc8ef49dfe9783740c2aa56ccc25e5edb5943558",
+      "location": "fi.solita.utils.functional.lens.Builder$IncompleteException(Builder.java:110)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "54",
+      "cost": 3
+    },
+    {
+      "id": "70637ad414a50bdaa7c90e46038773af15c6d9a23344e79c6c2674874ec87664",
+      "location": "fi.solita.utils.functional.PairTest(PairTest.java:41)",
+      "spec": "InputStream_ManipulateAfterCloseMonitor",
+      "assumed_location_id": "8",
+      "cost": 1
+    },
+    {
+      "id": "70773a7f717a6376a9672dcdf806c8d0e72cb3dbb4e3d2a0cf62d32b9df90e77",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable$1(Iterables.java:740)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "115",
+      "cost": 44
+    },
+    {
+      "id": "7247943eddcd9cd5feef0d54afa033bfa193e330e95c263a854bd1f393910db3",
+      "location": "fi.solita.utils.functional.FunctionalImpl$7$1(FunctionalImpl.java:313)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "113|208",
+      "cost": 57
+    },
+    {
+      "id": "730fa0341eadcbd45cc326742f586aa6946e5c75f5a32b25604b189990289284",
+      "location": "fi.solita.utils.functional.Transformers$55(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "71|74|111",
+      "cost": 3
+    },
+    {
+      "id": "764608bfb3af83cffacb1cd0eae41c696d42158b981df87e968e9116fe0e8f9e",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:367)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "56",
+      "cost": 21
+    },
+    {
+      "id": "769fc171d8af30aa540ae09396694fea9768669d793c7931ec955ff562d231fc",
+      "location": "fi.solita.utils.functional.Iterables$DistinctIterable$1(Iterables.java:426)",
+      "spec": "Set_ItselfAsElementMonitor",
+      "assumed_location_id": "159",
+      "cost": 21
+    },
+    {
+      "id": "76c6e5f87e29914d27784d1c516b9af556749132286036fafc9ceff4729126c0",
+      "location": "fi.solita.utils.functional.Iterables$FilteringIterable$1(Iterables.java:490)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "54",
+      "cost": 38
+    },
+    {
+      "id": "7700348f6193d614bc34db7073f1609e44bbec91d78c43f615b07cd008a484ef",
+      "location": "fi.solita.utils.functional.FunctionalTest$6(FunctionalTest.java:0)",
+      "spec": "Collection_HashCodeMonitor",
+      "assumed_location_id": "160",
+      "cost": 1
+    },
+    {
+      "id": "773e0ece491b94a78eb2592fa6197138af395db2ed1a6a8db7107d2cb3474da6",
+      "location": "fi.solita.utils.functional.Transformers$18(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "42|45|82",
+      "cost": 3
+    },
+    {
+      "id": "77b0102f9d9aea1cdebda24d5c2d8e8bf92fd86a37a39db806b79195b9e47e93",
+      "location": "fi.solita.utils.functional.Either(Either.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "15",
+      "cost": 1
+    },
+    {
+      "id": "78316dae2c085951d3754f951bd97e0b8893116437ed22fb53ec21f1c693f8e0",
+      "location": "fi.solita.utils.functional.Tuple(Tuple.java:934)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "34|136|219",
+      "cost": 137
+    },
+    {
+      "id": "78cfe2e5319cae4a9e6060a9ee5839f1a2610ef177f3ccb2046284286113dbb0",
+      "location": "fi.solita.utils.functional.Predicates$6(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "47|106",
+      "cost": 2
+    },
+    {
+      "id": "78da24dd127976084c4fb148b6b56d4a1896bfbe729732cb5aa84994f6675e85",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:911)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "12|20|26|29|39",
+      "cost": 1649
+    },
+    {
+      "id": "790988aad0687b98a2e4e7d00827984a55bd2c8c537e2c69e6672f8bbdce650e",
+      "location": "fi.solita.utils.functional.FunctionalImpl$7$1(FunctionalImpl.java:315)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "121|209",
+      "cost": 20
+    },
+    {
+      "id": "79edc1fbaa5540082e8b6f55d8f22bb9447afdcd93e64f661a94b90fb41059cd",
+      "location": "fi.solita.utils.functional.Match(Match.java:163)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "161",
+      "cost": 10
+    },
+    {
+      "id": "7a3d130019f24a2aa5f1cacd8c8fa31257d16047a587d00106c40cea04151c98",
+      "location": "fi.solita.utils.functional.Transformers$67(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "83|86|123",
+      "cost": 3
+    },
+    {
+      "id": "7a66d2ea40abec51a2ed146390f49145591332f262cfc3c197e6a65048f8aa75",
+      "location": "fi.solita.utils.functional.Iterables$4(Iterables.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "9|10|17|23|36",
+      "cost": 5
+    },
+    {
+      "id": "7a70740caff2b0f02503cb66fae31b56fb82e024cad5e6ddd477fd7d1b90e430",
+      "location": "fi.solita.utils.functional.Match(Match.java:68)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "159",
+      "cost": 9
+    },
+    {
+      "id": "7c3b4f5f296f8672cb42c8ebe3958a5d3953d666c839cdf9994bc5bdb30dd886",
+      "location": "fi.solita.utils.functional.Iterables$SortingIterable(Iterables.java:815)",
+      "spec": "Collections_ComparableMonitor",
+      "assumed_location_id": "126",
+      "cost": 1
+    },
+    {
+      "id": "7cb4ad518d736c8146adf40de744a1548abb6f4a6a9eb8efcdfe2f9ef449ea4f",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:30)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "12",
+      "cost": 13
+    },
+    {
+      "id": "7cfb7739503a9d9ea694bd0dc975d2242f9d2f33fc701bcacc8c9c840768c4fd",
+      "location": "fi.solita.utils.functional.Iterables$2(Iterables.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "7|8|15|21|34",
+      "cost": 5
+    },
+    {
+      "id": "7d1ab853d0334b8bb7139941af20c335bea32691aad5869fb43826a4f206b993",
+      "location": "fi.solita.utils.functional.Transformers$70(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "86|89|126",
+      "cost": 3
+    },
+    {
+      "id": "7d612b3d3a3cae2849dd338f990893726e99fecb03f3aacf2a97ff0a1aae4543",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:114)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "212",
+      "cost": 4
+    },
+    {
+      "id": "7ebf3d8be3edff87d3a5ce50c22cc37e3f81b749a957e074ff3f9dffef121fab",
+      "location": "fi.solita.utils.functional.Function0(Function0.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "194",
+      "cost": 1
+    },
+    {
+      "id": "7effec2af18e1ddfeceae01e97ade978b3192311e81fea6ae6dffa4890ad55ea",
+      "location": "fi.solita.utils.functional.Iterables$1(Iterables.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "6|7|14|20|33",
+      "cost": 5
+    },
+    {
+      "id": "7f6770e50bd22ec87b517dba21506ec82442d85e4b9e24bab839164eb5ee0fed",
+      "location": "fi.solita.utils.functional.Monoids$IntProduct(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "164",
+      "cost": 1
+    },
+    {
+      "id": "7f6aba565b42631379646d9ce16da29e1361a039615b5e1b7edfd598fbb237dc",
+      "location": "fi.solita.utils.functional.Iterables$DroppingIterable(Iterables.java:929)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "36",
+      "cost": 24
+    },
+    {
+      "id": "7fc1af1ad778f12872f1af7105e46d295eb5d620c7f2770958a608127ba4b544",
+      "location": "fi.solita.utils.functional.Function5(Function5.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "11",
+      "cost": 1
+    },
+    {
+      "id": "808af174ae281484bc107b44b6449340eaad2c04a0bf43e255621ce314efbeb4",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:945)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "202",
+      "cost": 3
+    },
+    {
+      "id": "81b7c22e2e2dbce3d4d32040006bf65990e1aef1049f3a5670a8be7e80db045c",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:690)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "123",
+      "cost": 15
+    },
+    {
+      "id": "81d4ac7a7eee495c20651f0a73de1f61c5d84e0632bad4d34212b79b0e4a0bd7",
+      "location": "fi.solita.utils.functional(Function.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "14",
+      "cost": 1
+    },
+    {
+      "id": "8464a0d65b4ec87928633ba9fdc74b9b54443a0dcf1da10795e432c6057b152c",
+      "location": "fi.solita.utils.functional.FunctionalImpl$7$1(FunctionalImpl.java:315)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "209",
+      "cost": 12
+    },
+    {
+      "id": "861039b7d2aab04f10dfaec540afb847ed2883b24d16ca30748f139596827b05",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:715)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "117",
+      "cost": 60
+    },
+    {
+      "id": "8679ff464d17ddc5711029a0890711b972b44b3c4a5550898e0b09ea225cd795",
+      "location": "fi.solita.utils.functional.Transformers$54(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "70|73|110",
+      "cost": 3
+    },
+    {
+      "id": "869c86401a85681c21d43a64ce92afffded05c5bac8db9424fe20426ddc7db9e",
+      "location": "fi.solita.utils.functional.FunctionalImpl$12(FunctionalImpl.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "11|14|24|25|26|28",
+      "cost": 6
+    },
+    {
+      "id": "87ac99e30ba66a30644dcfc635d4f2f782458b9153ba0911954512efb6dbefaf",
+      "location": "fi.solita.utils.functional.Predicates$16(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "50|109",
+      "cost": 2
+    },
+    {
+      "id": "88db2595f58b1b4fe92768afbb3a36d4677092a89277be95aa47540dfd60644b",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:228)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "18",
+      "cost": 1
+    },
+    {
+      "id": "890a33e2db93b278393269b8ef2a78c68de36931039cc0a0645598c32dde6b81",
+      "location": "fi.solita.utils.functional.Iterables$SortingIterable(Iterables.java:816)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "127",
+      "cost": 30
+    },
+    {
+      "id": "8977c5e3669eb4d4d40d173969bc34d46e427b9c1f9d81df391dc3d559fef410",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:114)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "212",
+      "cost": 3
+    },
+    {
+      "id": "89f65a6a87105d1b82de9fb8784a2aa35fe19ed73045016c32d4950026cb098c",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:633)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "35",
+      "cost": 10
+    },
+    {
+      "id": "8fb9f44fda8fd17c191170823c5991717d9700ac00fec09d4ae04bdc1d4bc424",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable$1(Iterables.java:353)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "44|65|112|145",
+      "cost": 310
+    },
+    {
+      "id": "8fed20c4207a452d649dd0dbdbfc1569ca692836c6b45f07da569bc610779a46",
+      "location": "fi.solita.utils.functional.Iterables$SortingIterable(Iterables.java:801)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "124",
+      "cost": 90
+    },
+    {
+      "id": "905586115f6e0bbaef9241f18eb0b55961618cb287c1d8f2f2c132f27bf38f4e",
+      "location": "fi.solita.utils.functional.lens(BuilderAndLensExamples.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "3|4|5|6",
+      "cost": 4
+    },
+    {
+      "id": "90ddb514b08516c6c0c06695481e466fcc2031b0c0ee2dc546fc1fe2768546bb",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:231)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "21",
+      "cost": 25
+    },
+    {
+      "id": "9145d2872d0a132d3b6c65f830aa012486ee46eaa989c38e8d9bca8adc3f2984",
+      "location": "fi.solita.utils.functional.Iterables$3(Iterables.java:68)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "58",
+      "cost": 14
+    },
+    {
+      "id": "915ae72b9fc3e98e0cd66236f50439a83f9979a056b194b0a3848582a9d0f19e",
+      "location": "fi.solita.utils.functional.Predicates$2(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "111|205",
+      "cost": 2
+    },
+    {
+      "id": "92687445ac34b4b1524955886d55bc142cdbf3e0bdf6927bac172e23862eb91c",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:677)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "128|147",
+      "cost": 147
+    },
+    {
+      "id": "9276bedd3e028a48c3ee0c43439b1837b462ca17ef50d5a4680a7340c5998def",
+      "location": "fi.solita.utils.functional.FunctionalImpl$9(FunctionalImpl.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "10|13|23|24|25|27",
+      "cost": 6
+    },
+    {
+      "id": "927ae2f37ce0cf2855b32309fb38ffe6bf49cb0f759db2fa2231f3a88f9de5fa",
+      "location": "fi.solita.utils.functional.SemiGroups$SetUnion(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "179",
+      "cost": 1
+    },
+    {
+      "id": "935f5d4d0064a41a54ad20cc34b6cceb1aeff3e6953843dd6a4d5ac7da2f1801",
+      "location": "fi.solita.utils.functional.SemiGroups$StringConcat(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "173",
+      "cost": 1
+    },
+    {
+      "id": "93e4e22202135d5a815bc7900907ccc92142aaa5d810472f2ff1ea2fd61d26e5",
+      "location": "fi.solita.utils.functional.FunctionalTest(FunctionalTest.java:307)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "201",
+      "cost": 101
+    },
+    {
+      "id": "94152b8ecac6f9bc56af266af9240c66d749fac09497df103d766ea4ef591deb",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:120)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "214",
+      "cost": 1
+    },
+    {
+      "id": "954103ec34c7e6d4c88a77190530c3c6c0f7846b612ceb1a6741d7ab593248a2",
+      "location": "fi.solita.utils.functional.Iterables$DroppingIterable(Iterables.java:932)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "23|38|127",
+      "cost": 102
+    },
+    {
+      "id": "9578068f2911a46412c811dab26cb71d93ac1dfe0c882e0fcbf43fa1cdf9f12b",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:230)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "20",
+      "cost": 26
+    },
+    {
+      "id": "957f60863195827e4ecd3034bb9d499575b648490822c9051fe3241ca51dd17b",
+      "location": "fi.solita.utils.functional.FunctionalImpl$6$1(FunctionalImpl.java:271)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "132|144",
+      "cost": 76
+    },
+    {
+      "id": "95931a528c89913d0e323130341501d089465008ac739cbfa20694333838c8d5",
+      "location": "fi.solita.utils.functional.lens.Builder$IncompleteException(Builder.java:110)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "54",
+      "cost": 2
+    },
+    {
+      "id": "95eb355f9cf4950127c54dccd21e856144ba45f53f7035a8bdb212dbc9d01b86",
+      "location": "fi.solita.utils.functional.FunctionalImpl$7$1(FunctionalImpl.java:313)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "208",
+      "cost": 6
+    },
+    {
+      "id": "962fd4c365b3965fcd421f414bfaca0f327dd8f660e560803fcd7dfbe8677071",
+      "location": "fi.solita.utils.functional.Function5$2(Function5.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "17",
+      "cost": 1
+    },
+    {
+      "id": "96957139b494b9fdd18d3f7e55e5757559ab8300336a2a4a6a56289c8800cfb7",
+      "location": "fi.solita.utils.functional.FunctionalTest$2(FunctionalTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "64",
+      "cost": 1
+    },
+    {
+      "id": "97e8eac06607dfac80346dddedebf849ba3fb1dc98760fe2f3ab780568ad4cc5",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:634)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "39",
+      "cost": 24
+    },
+    {
+      "id": "9934d695a24374e3d2533bb242fcda62b20a56e9533727c03ce4e91dab890612",
+      "location": "fi.solita.utils.functional.FunctionTest$2(FunctionTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "12",
+      "cost": 1
+    },
+    {
+      "id": "9a636efb283ea4f68ba5153a8273d79e4191ee983ff59ed13553c690e788e418",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:945)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "202",
+      "cost": 3
+    },
+    {
+      "id": "9ae68a323ac4697cc21fc06e216d90a63723a2b1649173ea606e8ad1d3b6bb44",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable$1(Iterables.java:353)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "44|65|112|145",
+      "cost": 155
+    },
+    {
+      "id": "9b0b7591b8c9138fbf3ba243671f5de1d86ede231c2d5b8f88d6caaab66f73ad",
+      "location": "fi.solita.utils.functional.FunctionalImpl$15(FunctionalImpl.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "13|16|26|27|28|30",
+      "cost": 6
+    },
+    {
+      "id": "9b7d3713f39674a2e874a0fbfbf358f5965bd0313e13822344b7d58c7c9b80c9",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:633)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "35",
+      "cost": 10
+    },
+    {
+      "id": "9c446dddf74d3094a416171b308f39073e548bb563836839fe6da28e3197a020",
+      "location": "fi.solita.utils.functional.Match(Match.java:155)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "157",
+      "cost": 4
+    },
+    {
+      "id": "9ccb820986357a6e33c81d52677acd77766427fc9f50630abd1996386127fe6d",
+      "location": "fi.solita.utils.functional.Transformers$61(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "77|80|117",
+      "cost": 3
+    },
+    {
+      "id": "9d8ed94ed16fc8bf76076b64a0f1355c07f85d45de1e32c219e1aeeb1ad613f6",
+      "location": "fi.solita.utils.functional.Iterables$TransformingIterable$1(Iterables.java:543)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "31|40|110|141",
+      "cost": 311
+    },
+    {
+      "id": "9e02f1c08767b99ae55058d2ed16aea02c61c6591e4d6ba8184ebc79f22dffbb",
+      "location": "fi.solita.utils.functional.Function1(Function1.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "1|4|6|11|12",
+      "cost": 8
+    },
+    {
+      "id": "9e2a9e3c224d5453a5210804178977dd988b8a1552c08b6fa9def99d1a27e718",
+      "location": "fi.solita.utils.functional.FunctionalImpl$8(FunctionalImpl.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "9|12|22|23|24|26",
+      "cost": 6
+    },
+    {
+      "id": "9e377616b58a57432e6aa75188b2ab7f65a5ec334ef1711e3a8340d390c743b7",
+      "location": "fi.solita.utils.functional.Iterables$DistinctIterable$1(Iterables.java:425)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "158",
+      "cost": 21
+    },
+    {
+      "id": "9ee3beeb7a9e9f9aa62f88c9f0b44ee7de3ae114e805d434aaea1a2afd284b4d",
+      "location": "fi.solita.utils.functional.Iterables$DistinctIterable$1(Iterables.java:425)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "158",
+      "cost": 21
+    },
+    {
+      "id": "9fa092d255844821303024491e551bb469612d69ddc57a0e969fcace0fd28add",
+      "location": "fi.solita.utils.functional.Match(Match.java:38)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "160",
+      "cost": 5
+    },
+    {
+      "id": "a00aa6ce6bec6fd9c7c826870acb7bc59a6d4a4b07903c55028928eb64a7062a",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:636)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "41",
+      "cost": 7
+    },
+    {
+      "id": "a1439f519f9940e167c29a30cc779c5bd5ad48dac5a02fe4e47b7935aac832e6",
+      "location": "fi.solita.utils.functional.PairTest(PairTest.java:37)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "6",
+      "cost": 1
+    },
+    {
+      "id": "a1672391e1422344bf21c5e550623d6a25e197c3bd8f61985765e1d417c3a702",
+      "location": "fi.solita.utils.functional.SemiGroups$LongProduct(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "167",
+      "cost": 1
+    },
+    {
+      "id": "a1c4757de7567137824d2fb9ab5a52d6a889e2df0d409e22806dd2de9f4c3bb5",
+      "location": "fi.solita.utils.functional.Iterables$GroupingIterable$1$1(Iterables.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "142",
+      "cost": 1
+    },
+    {
+      "id": "a1e02d722037d5c0d17294702d42e9fd3072a4b1fe5f0ca39c20ed2307f17ab3",
+      "location": "fi.solita.utils.functional.Monoids$BooleanConjunction(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "176",
+      "cost": 1
+    },
+    {
+      "id": "a2a1f6ad371fb938d946b201f1d543e908d45c98d06963115fb99e1b490669fa",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:715)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "117",
+      "cost": 80
+    },
+    {
+      "id": "a2f86465af2c9271b259ac672a52711c085733c4f906e971774590db34caac44",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable(Iterables.java:325)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "27|108|139|150",
+      "cost": 12030
+    },
+    {
+      "id": "a3c9bc0a137b0e83ed3e34f99186ea7256eddf29fe2171c7c1b19e45740b3548",
+      "location": "fi.solita.utils.functional.Transformers$21(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "45|48|85",
+      "cost": 3
+    },
+    {
+      "id": "a53eec3e48abde6d242de7cb0b88db93eab4678777acb5f09acd2c763c3a4653",
+      "location": "fi.solita.utils.functional.Iterables$DroppingIterable(Iterables.java:932)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "23|38|127",
+      "cost": 102
+    },
+    {
+      "id": "a5df296768a78e0dba01b01156ace62aca8e58beaee72f31c0f899100c234c37",
+      "location": "fi.solita.utils.functional.Iterables$DistinctIterable$1(Iterables.java:424)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "157",
+      "cost": 24
+    },
+    {
+      "id": "a614730f2b1e601cc2de2821b46c93c1f4fc0b31aa97680d8874ccfe93796500",
+      "location": "fi.solita.utils.functional.FunctionalImpl$6$1(FunctionalImpl.java:268)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "143",
+      "cost": 28
+    },
+    {
+      "id": "a6d93d6ecb36e9099cae3a606c2795052f1af4e4dbcfb44663e1547b1d869c52",
+      "location": "fi.solita.utils.functional.Match(Match.java:38)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "160",
+      "cost": 4
+    },
+    {
+      "id": "a71e625fc49ef7635a899b00bd46bd3d3eb4df0e89b7820ba0cdeb05cbcc84da",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:41)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "15",
+      "cost": 120
+    },
+    {
+      "id": "a98900acf93e57633a43c9880bac10c74ad279f30d7233870b6c9122bec4f9fa",
+      "location": "fi.solita.utils.functional.Transformers$84(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "100|103|140",
+      "cost": 3
+    },
+    {
+      "id": "a9cd7788b323e1cf146fdc8b7416c60e73e49163ba8bb2ff7c2f91c7350769df",
+      "location": "fi.solita.utils.functional.Function$5(Function.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "13",
+      "cost": 1
+    },
+    {
+      "id": "a9f79e1679d8e52c94241c3538f6c3d05b87cdcad040df96f853b7e6143addc8",
+      "location": "fi.solita.utils.functional.Transformers$41(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "61|64|101",
+      "cost": 3
+    },
+    {
+      "id": "aa206cb634d976c4397aa302c6f57e45f7b84aa4f8b51baef77614dbb15de8cf",
+      "location": "fi.solita.utils.functional.Monoids$Endo(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "184",
+      "cost": 1
+    },
+    {
+      "id": "aa30a758f8fdba5bd1a7824b3f457d980a79e8c45f41a1b6d79a224966b96bdf",
+      "location": "fi.solita.utils.functional.Iterables$DistinctIterable$1(Iterables.java:425)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "158",
+      "cost": 21
+    },
+    {
+      "id": "aa5e0d26dc33ec4ec034110d2b16d2fe17541ad9066092f245947a52061a405c",
+      "location": "fi.solita.utils.functional.Iterables$FilteringIterable$1(Iterables.java:477)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "52",
+      "cost": 22
+    },
+    {
+      "id": "aa92e48be356121011ef1b9c17336a5ab0eadb26f6b36cbb53bbf9e12798e760",
+      "location": "fi.solita.utils.functional.Match(Match.java:207)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "14",
+      "cost": 18
+    },
+    {
+      "id": "ab834362200e5422b0cba24d5172e647b91e6ead9b54f0a9d0a98a98fd26b8a3",
+      "location": "fi.solita.utils.functional.Transformers$15(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "39|42|79",
+      "cost": 3
+    },
+    {
+      "id": "ab96dda66706c314a94fb77ae74f45b8f13b7d811bfec24b11542b81acf3e57e",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:713)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "112|221",
+      "cost": 89
+    },
+    {
+      "id": "ac6920b6da3df0074b3164ae88d46e8b2d92af1e7722f76c96765586f5d4cf6e",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:955)",
+      "spec": "Set_ItselfAsElementMonitor",
+      "assumed_location_id": "204",
+      "cost": 505101
+    },
+    {
+      "id": "ad2079a69815ddb4b68407b634a480faf9af1e88278cd10a5c733862b99c9f8b",
+      "location": "fi.solita.utils.functional.Transformers$14(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "38|41|78",
+      "cost": 3
+    },
+    {
+      "id": "b0445aebd9b0b0fb4d29707abfbdaf68df3b389f4018d2801aa35ffd53ab4f5c",
+      "location": "fi.solita.utils.functional.Transformers$28(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "52|55|92",
+      "cost": 3
+    },
+    {
+      "id": "b08f445ebab0233c3d8cd9fa58f5031dd18b93ae49b2462af6a84f81f938c95e",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:229)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "19",
+      "cost": 1
+    },
+    {
+      "id": "b0c541b1beee37ce752ba4430638d075987dd1f9f55e4b590aee68a926394924",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable(Iterables.java:327)",
+      "spec": "Collection_UnsynchronizedAddAllMonitor",
+      "assumed_location_id": "200",
+      "cost": 204
+    },
+    {
+      "id": "b0d59da91a4e9c4360c2e58e7745266fa70ea7d2eaf1b306a867385e33250ccf",
+      "location": "fi.solita.utils.functional.Transformers$8(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "35|38|75",
+      "cost": 3
+    },
+    {
+      "id": "b0f00694e63a11aee404188e9945a3e4707ddb94243ef3731666d53ce09e019d",
+      "location": "fi.solita.utils.functional.Iterables$4(Iterables.java:74)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "45|185",
+      "cost": 11
+    },
+    {
+      "id": "b1468bea6bc36b6b94f4db47a6b589c6b1c29863bf87c868488f7a82eb4af8d9",
+      "location": "fi.solita.utils.functional.FunctionTest$1(FunctionTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "3",
+      "cost": 1
+    },
+    {
+      "id": "b16b5058add40430e31ff83621033efb44bbe4fc85857524ae5fccaf297b8b89",
+      "location": "fi.solita.utils.functional.SemiGroups$DoubleSum(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "169",
+      "cost": 1
+    },
+    {
+      "id": "b19c6724dc1ad15d09cfe58016d1008b62998e5b7de9c663b5b6e103621128fb",
+      "location": "fi.solita.utils.functional.Iterables$DroppingIterable(Iterables.java:931)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "22|37|126",
+      "cost": 108
+    },
+    {
+      "id": "b3ffcd3e63722b17a1d9390157e7edda209fa00df24a49494ecd801e3b19a227",
+      "location": "fi.solita.utils.functional.FunctionalTest$3(FunctionalTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "4",
+      "cost": 1
+    },
+    {
+      "id": "b402ee9c6ce8be06b5cc0a2e521bd3f68776559a5c6fa8915908cea5588fbd2c",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable(Iterables.java:327)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "200",
+      "cost": 102
+    },
+    {
+      "id": "b45cfa2728b72de11a6b28373141e27c96defef407d569eae8d016c5fec3648e",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:715)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "117",
+      "cost": 20
+    },
+    {
+      "id": "b499bc0f50da05a11e4a5f80f082ceab6f52daf18ab54cdecb19f88952bdec75",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:437)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "119|154",
+      "cost": 287
+    },
+    {
+      "id": "b5f2d9a3156015f5556f4747994bc70338be7c7b7e91356d1d54e8e543d7da23",
+      "location": "fi.solita.utils.functional.Transformers$68(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "84|87|124",
+      "cost": 3
+    },
+    {
+      "id": "b7dd39d447a77d6ed3d0184e293e2c56473999419254d3d43f7113a2d83e8776",
+      "location": "fi.solita.utils.functional.Iterables$DistinctIterable$1(Iterables.java:424)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "157",
+      "cost": 24
+    },
+    {
+      "id": "b80f5955c05d2331c3a9256b74717513e4bbfd8f40fc0bf096490b69d5ce9ebb",
+      "location": "fi.solita.utils.functional.lens.Builder$3(Builder.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "29",
+      "cost": 1
+    },
+    {
+      "id": "b9bde635f2cf9e895589ae644107a5987a08b85b566d50a823eb61a471b1b25e",
+      "location": "fi.solita.utils.functional.SortTest$1(SortTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "2",
+      "cost": 1
+    },
+    {
+      "id": "b9cd261fa26b3851a5efa00225cf082dfc43bcb6ee188793ed437c04199c1100",
+      "location": "fi.solita.utils.functional.PairTest(PairTest.java:39)",
+      "spec": "ByteArrayOutputStream_FlushBeforeRetrieveMonitor",
+      "assumed_location_id": "7",
+      "cost": 1
+    },
+    {
+      "id": "bbd70aae63daa90153deb15099db8225423d9792a3bde1408e10f8aa6b696c55",
+      "location": "fi.solita.utils.functional.Iterables$5(Iterables.java:83)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "44|113|146",
+      "cost": 387
+    },
+    {
+      "id": "bc6f1da419f9bce3cb4732b1bcb496817748a24e1657e7f8942406fdad156886",
+      "location": "fi.solita.utils.functional.Transformers$19(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "43|46|83",
+      "cost": 3
+    },
+    {
+      "id": "bcc6b14b3803dcba15a27da691d061a398cb6ebfac6c3c9123f45e9be6747c13",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:437)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "119|154",
+      "cost": 786
+    },
+    {
+      "id": "bda216076abb6d3c28caadf18ed4b7153f0e8e3f2a27b517b0ed1fe4d3eeb4e1",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable$1(Iterables.java:731)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "125",
+      "cost": 41
+    },
+    {
+      "id": "bdb9b63ac884255f3ed6a78b566aff793ab5843ececdf5957c4af0b731a3aa1e",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:919)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "13|21|59|107",
+      "cost": 200
+    },
+    {
+      "id": "bef6db6881cc9bb3626830de5058f86dc3ae50abdcaeca6776d04b348cba7191",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:772)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "133|149",
+      "cost": 67
+    },
+    {
+      "id": "bfad82bd34f32bb5e250552010c9e8c52258dce25485ead59d0bf86f8560b2c4",
+      "location": "fi.solita.utils.functional.Iterables$3(Iterables.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "8|9|16|22|35",
+      "cost": 5
+    },
+    {
+      "id": "bfecb7067b9f675d5b110dea3ee168a4ea3996bc9f2e4dd3a55b4dc02e0f4d4d",
+      "location": "fi.solita.utils.functional.Transformers$66(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "82|85|122",
+      "cost": 3
+    },
+    {
+      "id": "c01e8ced51ac485e4eea19b75c44d08a2e42e883197968fbdcdfa48e10f039f0",
+      "location": "fi.solita.utils.functional.Iterables$TakingIterable$1(Iterables.java:874)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "215",
+      "cost": 11
+    },
+    {
+      "id": "c08ba243897fe4475d56c2a909b4305894a07f0572c4f80947a0759ec814b8d0",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:371)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "60",
+      "cost": 2
+    },
+    {
+      "id": "c141119a2c54a0b38fe16ce9505135940d69df6e604727a46ce9b86819ea27fc",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:120)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "214",
+      "cost": 4
+    },
+    {
+      "id": "c15d5a7f972ba0b0af0a4de69df799bc46f75d8847d90412544be9f90790da6d",
+      "location": "fi.solita.utils.functional.Transformers$20(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "44|47|84",
+      "cost": 3
+    },
+    {
+      "id": "c1b9c29dabffbbe3052f7c29fac223f77e2175fd6f4dba98da165815d7855221",
+      "location": "fi.solita.utils.functional.Transformers$62(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "78|81|118",
+      "cost": 3
+    },
+    {
+      "id": "c295426feafa1bba769fa090691102446ef806ceda282ce41424bdfbd3868938",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable(Iterables.java:337)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "111|143|152",
+      "cost": 889
+    },
+    {
+      "id": "c330e01785a26c3063421f954d216e263e7537ff49f8b2fa26dd2a597cd86562",
+      "location": "fi.solita.utils.functional.Transformers$32(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "55|58|95",
+      "cost": 3
+    },
+    {
+      "id": "c35310a47e195bd7920e3bae2381c9bc97d1ffe11cce8da57760f3df2279c7cd",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable(Iterables.java:325)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "27|108|139|150",
+      "cost": 11675
+    },
+    {
+      "id": "c37561f2a07edb3086b77b91305d13776e87d3ca7d2a6ef4e923d6b68aad92e3",
+      "location": "fi.solita.utils.functional.SemiGroups$BooleanConjunction(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "175",
+      "cost": 1
+    },
+    {
+      "id": "c3da4f1b1b84140d7c57cb95ce19ae2955e0f221982316f0dcdc7bd0a387588c",
+      "location": "fi.solita.utils.functional.FunctionalTest$6(FunctionalTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "160",
+      "cost": 1
+    },
+    {
+      "id": "c3e99dd0748b21ee6cfdccd96ad4afa274d627cdf4584b085be14e332ee5f95d",
+      "location": "fi.solita.utils.functional.FunctionalImpl$7$1(FunctionalImpl.java:302)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "207",
+      "cost": 2
+    },
+    {
+      "id": "c497f07621f0594eb4e1aa7101cb2c2666d564a2890e58a0143c7f5f149fa3ec",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:711)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "135|224",
+      "cost": 32
+    },
+    {
+      "id": "c4bb88bba0f4f8d6fa677a9ebffae5e50391e9267afa4467f56277e9ae74feab",
+      "location": "fi.solita.utils.functional.Iterables$GroupingIterable$1(Iterables.java:983)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "141",
+      "cost": 17
+    },
+    {
+      "id": "c60e888486f90b5901dd2077c4c8378459984d81117559ee7834a766e4025316",
+      "location": "fi.solita.utils.functional.Transformers$46(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "62|65|102",
+      "cost": 3
+    },
+    {
+      "id": "c63d41926271e449a20116de352591ab7f704b9955bbae141d945a21f3d770d1",
+      "location": "fi.solita.utils.functional.FunctionalImpl$7$1(FunctionalImpl.java:315)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "121|209",
+      "cost": 48
+    },
+    {
+      "id": "c85b84f4fc04b62d30448b8ab32eec19be01b2b383c9340ce6d3478ae560cbd9",
+      "location": "fi.solita.utils.functional.MultiParamFunction(MultiParamFunction.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "1|7|10|21|22|24",
+      "cost": 7
+    },
+    {
+      "id": "c8d48cc3dbf1e826afbc496568fafdf3622d8b3df03fb5c8f82fc167f82ee762",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:51)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "104",
+      "cost": 30
+    },
+    {
+      "id": "ca763db0546fb398fb591ce6769aee8ed72f15cee8ee2c3c66f89de977651808",
+      "location": "fi.solita.utils.functional.Iterables$DistinctIterable$1(Iterables.java:412)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "156",
+      "cost": 3
+    },
+    {
+      "id": "ca8663f30280cf6fc01f146e5dd87ab050151b3b104a2d7360cc5bb3dee49437",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable$1(Iterables.java:742)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "122|223",
+      "cost": 135
+    },
+    {
+      "id": "cad51c596f622bbfd2e012c705509d6174d16bbd5b9442764a3b416b5d6e0b57",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:371)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "60",
+      "cost": 1
+    },
+    {
+      "id": "caf94e099a74ad99b11737a0aa227ea0744e7cc58838290e7ea7635831d2283b",
+      "location": "fi.solita.utils.functional.Iterables$FilteringIterable$1(Iterables.java:489)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "53",
+      "cost": 53
+    },
+    {
+      "id": "cb19f5acc4f1b398fa7ed6035e029d12f3145b57d9fef539b497b50b05ca1f44",
+      "location": "fi.solita.utils.functional.FunctionalImpl$7$1(FunctionalImpl.java:322)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "116",
+      "cost": 20
+    },
+    {
+      "id": "cb1bc94e221f149cd8fa2b8ed5c5ec40b6d922c1109bb3b2fef451e8c410af61",
+      "location": "fi.solita.utils.functional.Monoids$IntSum(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "162",
+      "cost": 1
+    },
+    {
+      "id": "cd7e78857d41f66995d2d63555b6d33227cdaa7d8e7c90ad155a77d27643a3f9",
+      "location": "fi.solita.utils.functional.Iterables$ConcatenatingIterable(Iterables.java:337)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "111|143|152",
+      "cost": 376
+    },
+    {
+      "id": "cef129fb900e4814bf696c5ee7bddc1df9193d0da331e53131349b8c44cc3013",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:713)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "112|221",
+      "cost": 89
+    },
+    {
+      "id": "cfe5381d4fd3d04438da56e9a4d0892e3674b19e77f7f497429ec07d99f0843c",
+      "location": "fi.solita.utils.functional.Compare$2(Compare.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "103",
+      "cost": 1
+    },
+    {
+      "id": "d0d8361e2adde40135a8ad931b759f061517bdfa8af61d36635d192a56bb6aee",
+      "location": "fi.solita.utils.functional.SemiGroups$Max(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "187",
+      "cost": 1
+    },
+    {
+      "id": "d2a3ba40343a19e87755482e57083605e1d6c6017a28045b32bdd6ca3380a370",
+      "location": "fi.solita.utils.functional.Predicates$4(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "45|104",
+      "cost": 2
+    },
+    {
+      "id": "d2b5b1c7bee8f9dd991aff832899c680df5440ac686c99ac4f88d8ff4e79cd35",
+      "location": "fi.solita.utils.functional.Iterables$TransformingIterable$1(Iterables.java:547)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "30|32|41|142",
+      "cost": 1159
+    },
+    {
+      "id": "d2ecd1b8e38661b3a50844791f0a90212b93502fda70d6372ee903fcbcf15778",
+      "location": "fi.solita.utils.functional.FunctionalTest$8(FunctionalTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "213",
+      "cost": 1
+    },
+    {
+      "id": "d3cf9a3fd6790473574cff05263f857bee701f97dbef51619bd868afde04550e",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:677)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "128|147",
+      "cost": 147
+    },
+    {
+      "id": "d439450f03cf45e67e0c4615033b8f81bf54ae804f9c1eae43cec9ad3bbb6771",
+      "location": "fi.solita.utils.functional(Option.java:198)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "11|19|25|28|38",
+      "cost": 568
+    },
+    {
+      "id": "d77e0649e1b45641a2c6eb77f43661b18da30b38dbd00d8c117d104012afcc63",
+      "location": "fi.solita.utils.functional.Transformers$63(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "79|82|119",
+      "cost": 3
+    },
+    {
+      "id": "d86f572e254cd467c555293f2036b37d7d5023d1c5a330da6a3c0e01f00d4e62",
+      "location": "fi.solita.utils.functional.Tuple2(Tuple2.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "2|3|14|18|73|121",
+      "cost": 6
+    },
+    {
+      "id": "d88eff9ce982c38353a5dc0a8a1ad7b06fd59cd56bf1e61b7cec70ca888ec1a4",
+      "location": "fi.solita.utils.functional.Iterables$SortingIterable(Iterables.java:801)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "124",
+      "cost": 30
+    },
+    {
+      "id": "d89c7186824b4c69824a7d9f6c376597aaac1fad6165961d559e8c9b316db8a4",
+      "location": "fi.solita.utils.functional.Match(Match.java:68)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "159",
+      "cost": 12
+    },
+    {
+      "id": "d92ea73a89d85b8bd6926742dd58e0768df8ddbaacd5317efa9a50fae988d99a",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:911)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "12|20|26|29|39",
+      "cost": 536
+    },
+    {
+      "id": "d97676763344b5925b57d833151341fd99b1db28745bd6c5ff08c0dccd926e43",
+      "location": "fi.solita.utils.functional.SemiGroups$First(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "189",
+      "cost": 1
+    },
+    {
+      "id": "dbb76b0fcb2158b57beb23ffd62d220f8adf74445b61b6af931656e9fd2d7ad7",
+      "location": "fi.solita.utils.functional.Transformers$72(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "88|91|128",
+      "cost": 3
+    },
+    {
+      "id": "dc236d336098fefefe9ef88b9b62dc89501cf52418fdc8f19ccdf44ff3a166f3",
+      "location": "fi.solita.utils.functional.SemiGroups$Product4(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "198",
+      "cost": 1
+    },
+    {
+      "id": "dd05316543259d5656c995c8a0d46e8b6aa2e4f3af96b93516b70b4d3cb22402",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:32)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "13",
+      "cost": 18
+    },
+    {
+      "id": "dd09337292e3a6b2b5bcd349ec0843a5c4a299f1cc65602a814b83a5c519b051",
+      "location": "fi.solita.utils.functional.Iterables$SortingIterable(Iterables.java:809)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "125",
+      "cost": 30
+    },
+    {
+      "id": "dd6aa4bc78b4c0844246858c6b1c237ac1f7b0480eb88bdadd158da6c23273b3",
+      "location": "fi.solita.utils.functional.Transformers$23(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "47|50|87",
+      "cost": 3
+    },
+    {
+      "id": "de93aa20697927ee7f0cc5bea82603a35ede8aab8fa97fbe14899a86d777e6a7",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable$1(Iterables.java:740)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "115",
+      "cost": 44
+    },
+    {
+      "id": "e0ed65d667a09fdda361ba33cd40496597d9773afc1fe3a01ab3038196a98d04",
+      "location": "fi.solita.utils.functional.Iterables$3(Iterables.java:68)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "58",
+      "cost": 14
+    },
+    {
+      "id": "e1359c79f25bdb4a5946e26b3b681d722016f190f197c7077f08584c7c504375",
+      "location": "fi.solita.utils.functional.Match(Match.java:227)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "34",
+      "cost": 26
+    },
+    {
+      "id": "e13798570a8349c5d046027fd55298a19d204f51e9961f4efe630051efff2a19",
+      "location": "fi.solita.utils.functional.Transformers$58(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "74|77|114",
+      "cost": 3
+    },
+    {
+      "id": "e206c7e490b72dd8f1935f963b38e19bdd40a4ff6309db639ad1a98eadd048fc",
+      "location": "fi.solita.utils.functional.Function$44(Function.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "7|9|12|193",
+      "cost": 4
+    },
+    {
+      "id": "e26fb279d83f1b1bea7a2e08677a6a7231b9b25b02fde7faef2f56246a4d21fc",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:676)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "146",
+      "cost": 25
+    },
+    {
+      "id": "e2f5e9ed6f96bde8a9ae9e6ddf6e25bda74f360b18e6fc4e4b1e03290c7b0581",
+      "location": "fi.solita.utils.functional.OptionTest$1(OptionTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "3",
+      "cost": 1
+    },
+    {
+      "id": "e3c6334b24ce9186f806aa251e234174006e7c36c379b9fd418f1ea93844738e",
+      "location": "fi.solita.utils.functional.Monoids$ComparatorConcat(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "182",
+      "cost": 1
+    },
+    {
+      "id": "e581c8f01f7d7b7e17307e76ce6baf88a594f426b8737ae96b0675c7562acb6b",
+      "location": "fi.solita.utils.functional.Transformers$83(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "99|102|139",
+      "cost": 3
+    },
+    {
+      "id": "e6aa4d663cdd921ad5295125068f1274c513a031659986d51d3beef560c59860",
+      "location": "fi.solita.utils.functional.Iterables$DroppingIterable(Iterables.java:932)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "38",
+      "cost": 30
+    },
+    {
+      "id": "e6e298b0bde6913408677609ce9f227684adc10f1250a59a8264dfbc0f79b8db",
+      "location": "fi.solita.utils.functional.Transformers$39(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "59|62|99",
+      "cost": 3
+    },
+    {
+      "id": "e7929a1d7060a4c105014078856911e0375a9a4e69aedf46e2590a65ce6dcba2",
+      "location": "fi.solita.utils.functional.Transformers$76(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "92|95|132",
+      "cost": 3
+    },
+    {
+      "id": "e7d2ce91e1190a91f83d3e002f2a8eeb002ced06ecea0584d4dc8d070f9be103",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:55)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "106",
+      "cost": 90
+    },
+    {
+      "id": "e7f7cc397ace61910600bcdcb285839c91ed5971c718c171f057c8aaa1d5efff",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:921)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "28",
+      "cost": 37
+    },
+    {
+      "id": "e80412c3403849ad657376c6cadd7efb3d882eee1642e42bea46b325cdef66bc",
+      "location": "fi.solita.utils.functional.Option(Option.java:8)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "2|4|5|10|15|18|31",
+      "cost": 7
+    },
+    {
+      "id": "e881d43eefea4d7ec3147a55334ba57a8ccdfb0fc9801bc7db29566d240fa86a",
+      "location": "fi.solita.utils.functional.Predicates$Impl$2(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "62",
+      "cost": 1
+    },
+    {
+      "id": "e9841fe9cda555216d7ef3f1624e6af1342d4b3abc16c2e0f0e42837d5dbad3d",
+      "location": "fi.solita.utils.functional.Tuple(Tuple.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "1|7|15|17|72|120",
+      "cost": 7
+    },
+    {
+      "id": "e9d7f4423d1812cac609fbe76ae682a96607f05fd02123c162f44aa827b68d99",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable(Iterables.java:677)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "147",
+      "cost": 15
+    },
+    {
+      "id": "e9e05d9c251c4ea1a900b049b817392dec5e872cda2ea7421285e87bb20352e3",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:437)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "119|154",
+      "cost": 710
+    },
+    {
+      "id": "ea8111c644207e341c7285a5df91bf77b94422493470866486698a2871eb369a",
+      "location": "fi.solita.utils.functional.SortTest(SortTest.java:55)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "106",
+      "cost": 120
+    },
+    {
+      "id": "eb95c2dbac780c0f0fbfb5dedaa61d55817fdf9f31f2779fcb40cd2751b44541",
+      "location": "fi.solita.utils.functional.Iterables$ZippingIterable$1(Iterables.java:283)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "35|71",
+      "cost": 158
+    },
+    {
+      "id": "eb9cf6f3293d1bc7e827d4490c517e6e481dad6e3e7a4ee8260e7a00c451ee27",
+      "location": "fi.solita.utils.functional.Match(Match.java:139)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "134",
+      "cost": 9
+    },
+    {
+      "id": "ed2f53c3ec61244aff9adeecc44d5b983ab26019f77bd9d24b005beb3163d7ee",
+      "location": "fi.solita.utils.functional.Monoids$SetUnion(Monoids.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "180",
+      "cost": 1
+    },
+    {
+      "id": "ed88295cfdb43f1e1c55dcc4a2635dcf437a59a0ee02e8d72d26d407a758a2f0",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:634)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "39",
+      "cost": 7
+    },
+    {
+      "id": "ef036e870004fad6ee53fe1deb1a6ec3c11581a54656b088ce0711c4532e3c3c",
+      "location": "fi.solita.utils.functional.lens.Builder$IncompleteException(Builder.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "53",
+      "cost": 1
+    },
+    {
+      "id": "f0bf578efb80322162febfc5dbf321ed32c184f7e4d3759ffd5c4c198299c7a5",
+      "location": "fi.solita.utils.functional.FunctionalTest$7(FunctionalTest.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "211",
+      "cost": 1
+    },
+    {
+      "id": "f108f005e3c8f4b6098ba97a68582adac20e7f709221e815affc76e481d6cd69",
+      "location": "fi.solita.utils.functional.Transformers$59(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "75|78|115",
+      "cost": 3
+    },
+    {
+      "id": "f12384eeff7a659f88ea0033aedefe2f29fb1113ac0246255510a986fa0c05d7",
+      "location": "fi.solita.utils.functional.Iterables$TakingIterable$1(Iterables.java:887)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "129|130|216",
+      "cost": 246961
+    },
+    {
+      "id": "f19ecfc3372a5fedb204bf7f733856c25ed8bc45ec96febd682fb038e769dfb2",
+      "location": "fi.solita.utils.functional.PairTest(PairTest.java:37)",
+      "spec": "ByteArrayOutputStream_FlushBeforeRetrieveMonitor",
+      "assumed_location_id": "6",
+      "cost": 1
+    },
+    {
+      "id": "f4365f397862b2541217bf72e66b4554e82eadd9cf5256106e677dbcff4e5f41",
+      "location": "fi.solita.utils.functional.Iterables$ZippingIterable$1(Iterables.java:273)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "31|217",
+      "cost": 31
+    },
+    {
+      "id": "f4c4d8a1686303db1e5556a02dcfa57b08c9afb171601f29079a1919618f9d3e",
+      "location": "fi.solita.utils.functional.Predicates$17(Predicates.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "51|110",
+      "cost": 2
+    },
+    {
+      "id": "f5e279b70b3b20556e4455598802136d1e84083aef6c08601ccdab3851edbe96",
+      "location": "fi.solita.utils.functional.Match(Match.java:151)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "156",
+      "cost": 3
+    },
+    {
+      "id": "f5f8cf62cf1ed8b64697ed53576418a250a43083b24ad138628b8d32a9a71c5e",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:229)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "19",
+      "cost": 1
+    },
+    {
+      "id": "f6082202d60efe2916440e284fde7733da91f9d61b416b739571fd73538d7b55",
+      "location": "fi.solita.utils.functional(Option.java:135)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "43",
+      "cost": 41
+    },
+    {
+      "id": "f638c9d46093263101862886a1ad8ec4edd93860021dc891acf16c0947d83fbb",
+      "location": "fi.solita.utils.functional.FunctionalImpl(FunctionalImpl.java:634)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "39",
+      "cost": 24
+    },
+    {
+      "id": "f68d58d7d53b5a055253558bcdead3cf19eb6fda0aa0f0c101f0e6f9eb32bb3b",
+      "location": "fi.solita.utils.functional.Collections(Collections.java:922)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "30|34|51|152",
+      "cost": 1419077
+    },
+    {
+      "id": "f7f542757b791e5467af22933feee3f5338b77ba5fc0483ba2d9b9456686edbf",
+      "location": "fi.solita.utils.functional.Iterables$ReversingIterable$1(Iterables.java:595)",
+      "spec": "ListIterator_RemoveOnceMonitor",
+      "assumed_location_id": "29",
+      "cost": 3
+    },
+    {
+      "id": "f8734d9f3f05d014971c9e5ad4065ab47df568288ad5e336cbffa3efac223704",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable$1(Iterables.java:728)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "124",
+      "cost": 41
+    },
+    {
+      "id": "f88c3b675d1adf42da7b48a7550f1f070a10f8399590a7df072e758caef2a85f",
+      "location": "fi.solita.utils.functional.Iterables$ZippingIterable$1(Iterables.java:274)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "32|218",
+      "cost": 31
+    },
+    {
+      "id": "fa44854f22202454376e8881dd778707ed8d77d84c9447a795d7f4a7322662fe",
+      "location": "fi.solita.utils.functional.Transformers$47(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "63|66|103",
+      "cost": 3
+    },
+    {
+      "id": "fb010b2b107337e1d81be60f946a0e93dc2d92cf935586b5a91eddeea2ab5c75",
+      "location": "fi.solita.utils.functional.Transformers$29(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "53|56|93",
+      "cost": 3
+    },
+    {
+      "id": "fbe9fd267b51225aed75392add42344643e46ad9250242bb194503c6f3671d1e",
+      "location": "fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable$1(Iterables.java:740)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "115",
+      "cost": 17
+    },
+    {
+      "id": "fbeb1cbcf1ee3ff76039aaf5d115c290576a0b12fe68801627b335d7138ef666",
+      "location": "fi.solita.utils.functional.Transformers$48(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "64|67|104",
+      "cost": 3
+    },
+    {
+      "id": "fc5e4c1f1d5b765d75270f914398c9a5dd4f3d1af8130e3342fbfef05c142a4d",
+      "location": "fi.solita.utils.functional.Ordering$2(Ordering.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "101",
+      "cost": 1
+    },
+    {
+      "id": "fd05444e26163342bc8d553e15b0f999a97acac577d65eaaf1840aad8ed188fd",
+      "location": "fi.solita.utils.functional.Tuple3(Tuple3.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "5|8|138",
+      "cost": 3
+    },
+    {
+      "id": "fe12af19240367f74993c53b985f30431c3a4052b0a6901b9a5f70fde4e1947f",
+      "location": "fi.solita.utils.functional.SemiGroups$LongSum(SemiGroups.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "165",
+      "cost": 1
+    },
+    {
+      "id": "fe996bac1e215ccda614832815ba6da79d8b520cbbdee5b11dfa0fc1ee5d7288",
+      "location": "fi.solita.utils.functional.Transformers$81(Transformers.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "97|100|137",
+      "cost": 3
+    },
+    {
+      "id": "ff6e27163d707925487b00838707891be8620cb40489dd42eae30eccedb3c151",
+      "location": "fi.solita.utils.functional.Iterables$ZippingIterable$1(Iterables.java:283)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "35|71",
+      "cost": 158
+    },
+    {
+      "id": "ffc138c5500d3b9bf398fa07ad64e30f837c95ed1c59e016b6e0ae7620278d1b",
+      "location": "fi.solita.utils.functional.Match(Match.java:236)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "37",
+      "cost": 12
+    }
+  ]
+}

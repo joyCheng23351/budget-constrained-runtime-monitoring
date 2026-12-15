@@ -1,0 +1,8 @@
+0 {com.amazonaws.services.route53.infima.SubListIteratorTests.twentyChooseOneTest(SubListIteratorTests.java:49)=1}
+1 {com.amazonaws.services.route53.infima.SubListIteratorTests.fiveChooseThreeTest(SubListIteratorTests.java:21)=1}
+2 {com.amazonaws.services.route53.infima.SubListIteratorTests.twentyChooseOneTest(SubListIteratorTests.java:49)=1}
+3 {com.amazonaws.services.route53.infima.SubListIteratorTests.twentyChooseFourTest(SubListIteratorTests.java:34)=1}
+4 {com.amazonaws.services.route53.infima.SubListIteratorTests.twentyChooseFourTest(SubListIteratorTests.java:34)=1}
+5 {com.amazonaws.services.route53.infima.SubListIteratorTests.fiveChooseThreeTest(SubListIteratorTests.java:21)=1}
+6 {com.amazonaws.services.route53.infima.SubListIteratorTests.twentyChooseFourTest(SubListIteratorTests.java:34)=274}
+OK

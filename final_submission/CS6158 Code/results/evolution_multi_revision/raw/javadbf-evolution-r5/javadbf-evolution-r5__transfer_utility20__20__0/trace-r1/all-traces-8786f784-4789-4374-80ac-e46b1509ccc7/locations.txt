@@ -1,0 +1,8 @@
+=== LOCATION MAP ===
+1 com.linuxense.javadbf.EncodingTest(EncodingTest.java:155)
+2 com.linuxense.javadbf.DBFDataType(DBFDataType.java:29)
+3 com.linuxense.javadbf.EncodingTest(EncodingTest.java:104)
+4 com.linuxense.javadbf.DBFAlignment(DBFAlignment.java:29)
+5 com.linuxense.javadbf.DBFUtils(DBFUtils.java:170)
+6 com.linuxense.javadbf.EncodingTest(EncodingTest.java:142)
+7 com.linuxense.javadbf.DBFUtils(DBFUtils.java:292)

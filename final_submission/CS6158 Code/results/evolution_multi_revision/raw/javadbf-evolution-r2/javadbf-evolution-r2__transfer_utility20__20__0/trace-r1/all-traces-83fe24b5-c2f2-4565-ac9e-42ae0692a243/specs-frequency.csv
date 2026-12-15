@@ -1,0 +1,14 @@
+0 {Iterator_HasNextMonitor=2}
+1 {Iterator_RemoveOnceMonitor=2}
+2 {StringBuilder_ThreadSafeMonitor=6}
+3 {ByteArrayOutputStream_FlushBeforeRetrieveMonitor=1}
+4 {ByteArrayOutputStream_FlushBeforeRetrieveMonitor=1}
+5 {Closeable_MultipleCloseMonitor=2}
+6 {Closeable_MultipleCloseMonitor=2}
+7 {Collections_SortBeforeBinarySearchMonitor=2}
+8 {Appendable_ThreadSafeMonitor=6}
+9 {Collection_UnsafeIteratorMonitor=2}
+10 {System_NullArrayCopyMonitor=1}
+11 {Closeable_MeaninglessCloseMonitor=1}
+12 {Serializable_NoArgConstructorMonitor=1}
+OK

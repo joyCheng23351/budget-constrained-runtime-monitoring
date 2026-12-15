@@ -1,0 +1,6 @@
+0 {com.linuxense.javadbf.EncodingHeadersTest.testForceCharset(EncodingHeadersTest.java:21)=1, com.linuxense.javadbf.EncodingHeadersTest.testAutodetectCharset(EncodingHeadersTest.java:16)=1}
+1 {com.linuxense.javadbf.EncodingHeadersTest.testForceCharset(EncodingHeadersTest.java:21)=1, com.linuxense.javadbf.EncodingHeadersTest.testAutodetectCharset(EncodingHeadersTest.java:16)=1}
+2 {com.linuxense.javadbf.EncodingHeadersTest.testForceCharset(EncodingHeadersTest.java:21)=1, com.linuxense.javadbf.EncodingHeadersTest.testAutodetectCharset(EncodingHeadersTest.java:16)=1}
+3 {com.linuxense.javadbf.EncodingHeadersTest.testForceCharset(EncodingHeadersTest.java:21)=1, com.linuxense.javadbf.EncodingHeadersTest.testAutodetectCharset(EncodingHeadersTest.java:16)=1}
+5 {com.linuxense.javadbf.EncodingHeadersTest.testForceCharset(EncodingHeadersTest.java:21)=1}
+OK

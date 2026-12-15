@@ -1,0 +1,13 @@
+0 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.testPrint(Bug60FieldLengthTest.java:43)=1}
+1 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.test1(Bug60FieldLengthTest.java:25)=1}
+2 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.testPrint(Bug60FieldLengthTest.java:43)=13}
+3 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.testPrint(Bug60FieldLengthTest.java:43)=13}
+4 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.testPrint(Bug60FieldLengthTest.java:43)=2, com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.test1(Bug60FieldLengthTest.java:25)=2}
+5 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.testPrint(Bug60FieldLengthTest.java:43)=1}
+6 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.testPrint(Bug60FieldLengthTest.java:43)=1, com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.test1(Bug60FieldLengthTest.java:25)=1}
+7 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.testPrint(Bug60FieldLengthTest.java:43)=1, com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.test1(Bug60FieldLengthTest.java:25)=1}
+9 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.testPrint(Bug60FieldLengthTest.java:43)=1}
+10 {=1}
+11 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.testPrint(Bug60FieldLengthTest.java:43)=1}
+12 {com.linuxense.javadbf.bug60fieldlength.Bug60FieldLengthTest.testPrint(Bug60FieldLengthTest.java:43)=1}
+OK

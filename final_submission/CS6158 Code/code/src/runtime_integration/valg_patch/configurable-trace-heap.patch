@@ -1,0 +1,16 @@
+diff --git a/scripts/javamop-extension/src/main/java/org/tracemop/JavaMOPExtension.java b/scripts/javamop-extension/src/main/java/org/tracemop/JavaMOPExtension.java
+index bf5df52..481d07e 100644
+--- a/scripts/javamop-extension/src/main/java/org/tracemop/JavaMOPExtension.java
++++ b/scripts/javamop-extension/src/main/java/org/tracemop/JavaMOPExtension.java
+@@ -24,8 +24,10 @@ public class JavaMOPExtension extends AbstractEventSpy {
+         boolean collectTraces = System.getenv("COLLECT_TRACES") != null && System.getenv("COLLECT_TRACES").equals("1");
+         boolean ajcCache = System.getenv("AJC_CACHE") != null && System.getenv("AJC_CACHE").equals("1");
+-        if (collectTraces)
+-            jvmOptions = jvmOptions + " -Xmx500g -XX:-UseGCOverheadLimit";
++        if (collectTraces) {
++            String traceHeap = System.getenv("TRACE_HEAP") != null ? System.getenv("TRACE_HEAP") : "500g";
++            jvmOptions = jvmOptions + " -Xmx" + traceHeap + " -XX:-UseGCOverheadLimit";
++        }
+         if (ajcCache)
+             jvmOptions = jvmOptions + " -Daj.weaving.cache.enabled=true -Daj.weaving.cache.dir=/tmp/aspectj-cache/";
+ 

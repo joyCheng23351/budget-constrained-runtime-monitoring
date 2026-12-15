@@ -1,0 +1,22 @@
+0 {com.linuxense.javadbf.bug102.Bug102Test.print102toConsole(Bug102Test.java:51)=103}
+1 {com.linuxense.javadbf.bug102.Bug102Test.print102toConsole(Bug102Test.java:51)=1}
+2 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=18}
+3 {com.linuxense.javadbf.bug102.Bug102Test.testprint(Bug102Test.java:156)=1}
+4 {com.linuxense.javadbf.bug102.Bug102Test.testprint(Bug102Test.java:156)=1}
+5 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102(Bug102Test.java:26)=7, com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=7, com.linuxense.javadbf.bug102.Bug102Test.print102toConsole(Bug102Test.java:51)=2}
+6 {com.linuxense.javadbf.bug102.Bug102Test.print102toConsole(Bug102Test.java:51)=1}
+7 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102(Bug102Test.java:26)=1, com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=1, com.linuxense.javadbf.bug102.Bug102Test.print102toConsole(Bug102Test.java:51)=1}
+8 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102(Bug102Test.java:26)=1, com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=1, com.linuxense.javadbf.bug102.Bug102Test.print102toConsole(Bug102Test.java:51)=1}
+9 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=396}
+10 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=18}
+11 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=18}
+12 {com.linuxense.javadbf.bug102.Bug102Test.print102toConsole(Bug102Test.java:51)=103}
+13 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=396}
+14 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102(Bug102Test.java:26)=1, com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=1}
+16 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=1}
+17 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=1}
+18 {=1}
+19 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=1}
+20 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=1}
+21 {com.linuxense.javadbf.bug102.Bug102Test.basicReadBug102UsingNextRow(Bug102Test.java:57)=1}
+OK

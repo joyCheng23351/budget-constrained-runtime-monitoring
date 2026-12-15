@@ -1,0 +1,14 @@
+0 {Appendable_ThreadSafeMonitor=1}
+1 {Throwable_InitCauseOnceMonitor=1}
+2 {Appendable_ThreadSafeMonitor=847}
+3 {Appendable_ThreadSafeMonitor=77}
+4 {StringBuilder_ThreadSafeMonitor=847}
+5 {StringBuilder_ThreadSafeMonitor=1}
+6 {Closeable_MultipleCloseMonitor=1}
+7 {StringBuilder_ThreadSafeMonitor=77}
+8 {Closeable_MultipleCloseMonitor=1}
+9 {Writer_ManipulateAfterCloseMonitor=1}
+10 {Console_CloseWriterMonitor=1}
+11 {Collections_SortBeforeBinarySearchMonitor=1}
+12 {Serializable_NoArgConstructorMonitor=1}
+OK

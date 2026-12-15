@@ -1,0 +1,15 @@
+0 {com.linuxense.javadbf.DBCDATASUSTest.testsStormDBF(DBCDATASUSTest.java:79)=30, com.linuxense.javadbf.DBCDATASUSTest.testStormDBCDATASUSReader(DBCDATASUSTest.java:105)=3}
+1 {com.linuxense.javadbf.DBCDATASUSTest.testSidsBDF(DBCDATASUSTest.java:23)=5, com.linuxense.javadbf.DBCDATASUSTest.testSidsDBCDATASUSReader(DBCDATASUSTest.java:52)=6}
+2 {com.linuxense.javadbf.DBCDATASUSTest.testExploderInputStream(DBCDATASUSTest.java:161)=1, com.linuxense.javadbf.DBCDATASUSTest.testSidsBDF(DBCDATASUSTest.java:23)=2, com.linuxense.javadbf.DBCDATASUSTest.testsStormDBF(DBCDATASUSTest.java:79)=2, com.linuxense.javadbf.DBCDATASUSTest.testSidsDBCDATASUSReader(DBCDATASUSTest.java:52)=2, com.linuxense.javadbf.DBCDATASUSTest.testStormDBCDATASUSReader(DBCDATASUSTest.java:105)=2}
+3 {com.linuxense.javadbf.DBCDATASUSTest.testsStormDBF(DBCDATASUSTest.java:79)=1, com.linuxense.javadbf.DBCDATASUSTest.testStormDBCDATASUSReader(DBCDATASUSTest.java:105)=1}
+4 {com.linuxense.javadbf.DBCDATASUSTest.testSidsBDF(DBCDATASUSTest.java:23)=1}
+5 {com.linuxense.javadbf.DBCDATASUSTest.testsStormDBF(DBCDATASUSTest.java:79)=1, com.linuxense.javadbf.DBCDATASUSTest.testStormDBCDATASUSReader(DBCDATASUSTest.java:105)=1}
+6 {com.linuxense.javadbf.DBCDATASUSTest.testSidsBDF(DBCDATASUSTest.java:23)=1, com.linuxense.javadbf.DBCDATASUSTest.testSidsDBCDATASUSReader(DBCDATASUSTest.java:52)=1}
+7 {com.linuxense.javadbf.DBCDATASUSTest.testStormDBCDATASUSReader(DBCDATASUSTest.java:105)=1}
+8 {com.linuxense.javadbf.DBCDATASUSTest.testSidsDBCDATASUSReader(DBCDATASUSTest.java:52)=1}
+9 {com.linuxense.javadbf.DBCDATASUSTest.testSidsBDF(DBCDATASUSTest.java:23)=5, com.linuxense.javadbf.DBCDATASUSTest.testsStormDBF(DBCDATASUSTest.java:79)=19, com.linuxense.javadbf.DBCDATASUSTest.testSidsDBCDATASUSReader(DBCDATASUSTest.java:52)=3, com.linuxense.javadbf.DBCDATASUSTest.testStormDBCDATASUSReader(DBCDATASUSTest.java:105)=5}
+11 {com.linuxense.javadbf.DBCDATASUSTest.testExploderOutputStream(DBCDATASUSTest.java:146)=1}
+12 {=1}
+13 {com.linuxense.javadbf.DBCDATASUSTest.testsStormDBF(DBCDATASUSTest.java:79)=1}
+14 {com.linuxense.javadbf.DBCDATASUSTest.testsStormDBF(DBCDATASUSTest.java:79)=1}
+OK

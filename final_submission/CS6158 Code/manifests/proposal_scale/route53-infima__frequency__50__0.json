@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "config_id": "route53-infima__frequency__50__0",
+  "project": "route53-infima",
+  "algorithm": "frequency",
+  "budget_pct": 50,
+  "trial": 0,
+  "seed": 42,
+  "history_sha256": "300351754f9c3584eed0f821bcf9cdaa6c8f4551ba01524cb39bb4ab9fa9e59c",
+  "proxy_cost": 14232124,
+  "proxy_total": 28464249,
+  "mapping_status": "unverified",
+  "selected_ids": [
+    "02285abb240853e4acf6fb78782a2f0d37630aa91744afffa4ee801f91ff2ae4",
+    "0bc512a17851e73523be07ff165d1da252932ed915443bbd2b6ece86503c9bd7",
+    "10765581bad0c94a60b2676fcb77247ccbd32490881f53ba6af8e7b62925d22f",
+    "1b3767b8a511bc555f73c0fa3ab3a581023ea209295792489815bcbb62810232",
+    "1d13e4ea1002dcc6cc7e8f75a78c0faf66273270bd9dfceced3d70e8c15de63d",
+    "23e644bd857a60561ef3ca60200f41f0b4c31d50d7f7a80647be9abdbe3385ab",
+    "2c7f479e79b420002f18161630b6b1ce7fb06e807450e28d0bc420031d3f9f04",
+    "4e09958280f8df00aa66c8c8182c72bc567521fa6df9f769247810437ff40c63",
+    "5327e95179f4a083dcf3e4fd07745d10834e0455aca69a7661751db18387c854",
+    "5cbe462da07d9ee65ae84c827f102ac3bbb4f0fb08dd826bc73c5a4eb34a462d",
+    "62b72418accff93d3a038d4340d675c0322571ee403316bee3d4c9cafab9d0e5",
+    "6deaf603d67bd9e9f414eba48022d6dd3fe10877862f73d651cbe38748706460",
+    "72c358b3fbfd4a8319dbef190161376dc27465e94af0ffd2ee9e8bb280906149",
+    "74d5bfb92f3a690754ac0e347d7e2e74da2152ea0abe1346d1658affbf7e5ae6",
+    "860a003c728aeb2c92cfd6493ad0208c16b760c6f558ca655461f748c9ffb6f8",
+    "9d8020e06b147b9ec8e424cbb8fb5b22460719cf03660f765600efe7fa9ce0d5",
+    "a02e805d3958642bf3356fd0c81db639420df958effe3bdc7ca1e9886531a7b0",
+    "bc9f5d96a25e60fd5d3853e0cb0d5ae089bb559c8d1d3777f2ec30d29a256e15",
+    "c4facdec7acbf801b4416bafd241c88c20146fbf0b552de616984de3f55c0360",
+    "c614445f80b03eb05d77c53bf5937a792656c7ef28bee5131afe875430acc6c4",
+    "d7c19a46e3ea71c19b18fb0d2e97f8f221ca97b7040f1071363b95460a161cc0",
+    "e63a400046eeca8c390444ba77f0baf77773f0e17bcd5399e4b0fea1f199b3a1",
+    "fc9fe9188c30e33393e3f216e71cf6bd93cc9d699f8dddb650acbdb00365a135"
+  ],
+  "selected_candidates": [
+    {
+      "id": "02285abb240853e4acf6fb78782a2f0d37630aa91744afffa4ee801f91ff2ae4",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:230)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "7|13|14|17",
+      "cost": 501072
+    },
+    {
+      "id": "0bc512a17851e73523be07ff165d1da252932ed915443bbd2b6ece86503c9bd7",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:199)",
+      "spec": "Map_UnsafeIteratorMonitor",
+      "assumed_location_id": "4",
+      "cost": 1676
+    },
+    {
+      "id": "10765581bad0c94a60b2676fcb77247ccbd32490881f53ba6af8e7b62925d22f",
+      "location": "com.amazonaws.services.route53.model.ResourceRecordSet(ResourceRecordSet.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "9|20",
+      "cost": 2
+    },
+    {
+      "id": "1b3767b8a511bc555f73c0fa3ab3a581023ea209295792489815bcbb62810232",
+      "location": "com.amazonaws.services.route53.infima.StatefulSearchingShuffleSharderTests$MockFragmentStore(StatefulSearchingShuffleSharderTests.java:35)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "19",
+      "cost": 1787
+    },
+    {
+      "id": "1d13e4ea1002dcc6cc7e8f75a78c0faf66273270bd9dfceced3d70e8c15de63d",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:229)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "6|12|13|15",
+      "cost": 501072
+    },
+    {
+      "id": "23e644bd857a60561ef3ca60200f41f0b4c31d50d7f7a80647be9abdbe3385ab",
+      "location": "com.amazonaws.services.route53.infima.SimpleSignatureShuffleSharder(SimpleSignatureShuffleSharder.java:154)",
+      "spec": "List_UnsynchronizedSubListMonitor",
+      "assumed_location_id": "26",
+      "cost": 40000
+    },
+    {
+      "id": "2c7f479e79b420002f18161630b6b1ce7fb06e807450e28d0bc420031d3f9f04",
+      "location": "com.amazonaws.services.route53.infima.RubberTree(RubberTree.java:174)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "14",
+      "cost": 6
+    },
+    {
+      "id": "4e09958280f8df00aa66c8c8182c72bc567521fa6df9f769247810437ff40c63",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:258)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "9",
+      "cost": 1292890
+    },
+    {
+      "id": "5327e95179f4a083dcf3e4fd07745d10834e0455aca69a7661751db18387c854",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:229)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "6|12|13|15",
+      "cost": 1524186
+    },
+    {
+      "id": "5cbe462da07d9ee65ae84c827f102ac3bbb4f0fb08dd826bc73c5a4eb34a462d",
+      "location": "com.amazonaws.services.route53.infima.SimpleSignatureShuffleSharder(SimpleSignatureShuffleSharder.java:125)",
+      "spec": "List_UnsynchronizedSubListMonitor",
+      "assumed_location_id": "12",
+      "cost": 210000
+    },
+    {
+      "id": "62b72418accff93d3a038d4340d675c0322571ee403316bee3d4c9cafab9d0e5",
+      "location": "com.amazonaws.services.route53.infima.SimpleSignatureShuffleSharderTests(SimpleSignatureShuffleSharderTests.java:182)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "41",
+      "cost": 10064
+    },
+    {
+      "id": "6deaf603d67bd9e9f414eba48022d6dd3fe10877862f73d651cbe38748706460",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:229)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "6|12|13|15",
+      "cost": 1263165
+    },
+    {
+      "id": "72c358b3fbfd4a8319dbef190161376dc27465e94af0ffd2ee9e8bb280906149",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:176)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "1",
+      "cost": 432258
+    },
+    {
+      "id": "74d5bfb92f3a690754ac0e347d7e2e74da2152ea0abe1346d1658affbf7e5ae6",
+      "location": "com.amazonaws.services.route53.infima.StatefulSearchingShuffleSharderTests(StatefulSearchingShuffleSharderTests.java:203)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "35",
+      "cost": 22
+    },
+    {
+      "id": "860a003c728aeb2c92cfd6493ad0208c16b760c6f558ca655461f748c9ffb6f8",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:243)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "6|10|15",
+      "cost": 631955
+    },
+    {
+      "id": "9d8020e06b147b9ec8e424cbb8fb5b22460719cf03660f765600efe7fa9ce0d5",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:229)",
+      "spec": "Map_UnsafeIteratorMonitor",
+      "assumed_location_id": "6|12|13|15",
+      "cost": 2310292
+    },
+    {
+      "id": "a02e805d3958642bf3356fd0c81db639420df958effe3bdc7ca1e9886531a7b0",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:176)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "1",
+      "cost": 562868
+    },
+    {
+      "id": "bc9f5d96a25e60fd5d3853e0cb0d5ae089bb559c8d1d3777f2ec30d29a256e15",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:243)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "6|10|15",
+      "cost": 762632
+    },
+    {
+      "id": "c4facdec7acbf801b4416bafd241c88c20146fbf0b552de616984de3f55c0360",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:197)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "9",
+      "cost": 43
+    },
+    {
+      "id": "c614445f80b03eb05d77c53bf5937a792656c7ef28bee5131afe875430acc6c4",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:258)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "9",
+      "cost": 451041
+    },
+    {
+      "id": "d7c19a46e3ea71c19b18fb0d2e97f8f221ca97b7040f1071363b95460a161cc0",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:230)",
+      "spec": "Collection_UnsynchronizedAddAllMonitor",
+      "assumed_location_id": "7|13|14|17",
+      "cost": 1002144
+    },
+    {
+      "id": "e63a400046eeca8c390444ba77f0baf77773f0e17bcd5399e4b0fea1f199b3a1",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:258)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "9",
+      "cost": 1683698
+    },
+    {
+      "id": "fc9fe9188c30e33393e3f216e71cf6bd93cc9d699f8dddb650acbdb00365a135",
+      "location": "com.amazonaws.services.route53.infima.Lattice(Lattice.java:243)",
+      "spec": "Map_UnsafeIteratorMonitor",
+      "assumed_location_id": "6|10|15",
+      "cost": 1049251
+    }
+  ]
+}

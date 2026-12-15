@@ -1,0 +1,25 @@
+0 {Appendable_ThreadSafeMonitor=3}
+1 {Appendable_ThreadSafeMonitor=3}
+2 {StringBuilder_ThreadSafeMonitor=3}
+3 {Collection_UnsynchronizedAddAllMonitor=3}
+4 {Appendable_ThreadSafeMonitor=2}
+5 {Appendable_ThreadSafeMonitor=2}
+6 {StringBuilder_ThreadSafeMonitor=2}
+7 {Iterator_RemoveOnceMonitor=3}
+8 {Collection_UnsynchronizedAddAllMonitor=3}
+9 {StringBuilder_ThreadSafeMonitor=2}
+10 {StringBuilder_ThreadSafeMonitor=3}
+11 {Collections_SortBeforeBinarySearchMonitor=3}
+12 {Iterator_HasNextMonitor=3}
+13 {Collections_SortBeforeBinarySearchMonitor=3}
+14 {Collections_SortBeforeBinarySearchMonitor=2}
+15 {Collections_SortBeforeBinarySearchMonitor=1}
+16 {Collection_UnsafeIteratorMonitor=2}
+17 {Collections_SortBeforeBinarySearchMonitor=1}
+18 {SortedSet_ComparableMonitor=1}
+19 {Serializable_NoArgConstructorMonitor=1}
+20 {Set_ItselfAsElementMonitor=1}
+21 {TreeSet_ComparableMonitor=1}
+22 {Collection_HashCodeMonitor=1}
+23 {CharSequence_NotInSetMonitor=1}
+OK

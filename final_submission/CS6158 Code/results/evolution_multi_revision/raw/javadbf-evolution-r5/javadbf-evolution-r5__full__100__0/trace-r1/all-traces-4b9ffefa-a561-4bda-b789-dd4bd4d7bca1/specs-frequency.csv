@@ -1,0 +1,6 @@
+0 {Closeable_MultipleCloseMonitor=2}
+1 {InputStream_ManipulateAfterCloseMonitor=2}
+2 {Collections_SortBeforeBinarySearchMonitor=2}
+3 {InputStream_MarkAfterCloseMonitor=2}
+4 {Serializable_NoArgConstructorMonitor=1}
+OK

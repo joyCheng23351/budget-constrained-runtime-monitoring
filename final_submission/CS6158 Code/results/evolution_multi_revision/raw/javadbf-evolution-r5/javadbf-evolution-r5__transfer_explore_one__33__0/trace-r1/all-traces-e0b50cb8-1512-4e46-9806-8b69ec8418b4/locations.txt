@@ -1,0 +1,13 @@
+=== LOCATION MAP ===
+1 com.linuxense.javadbf.DBFDataType(DBFDataType.java:29)
+2 com.linuxense.javadbf.DBFWriter(DBFWriter.java:111)
+3 com.linuxense.javadbf.DBFAlignment(DBFAlignment.java:29)
+4 com.linuxense.javadbf.DBFUtils(DBFUtils.java:170)
+5 com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:67)
+6 com.linuxense.javadbf.DBFWriter(DBFWriter.java:280)
+7 com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:68)
+8 com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:32)
+9 com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:35)
+10 com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:48)
+11 com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:49)
+12 com.linuxense.javadbf.DBFException(DBFException.java:0)

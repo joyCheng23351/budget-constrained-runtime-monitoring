@@ -1,0 +1,8 @@
+0 {Iterator_HasNextMonitor=1}
+1 {Iterator_RemoveOnceMonitor=1}
+2 {Iterator_RemoveOnceMonitor=1}
+3 {Iterator_HasNextMonitor=1}
+4 {Iterator_RemoveOnceMonitor=1}
+5 {Iterator_HasNextMonitor=1}
+6 {Collections_SortBeforeBinarySearchMonitor=274}
+OK

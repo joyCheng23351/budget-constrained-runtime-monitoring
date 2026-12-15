@@ -1,0 +1,12 @@
+{
+  "config_id": "javadbf-evolution-r4__full__100__0",
+  "project": "javadbf-evolution-r4",
+  "requested_candidate_count": 244,
+  "emitted_runtime_key_count": 244,
+  "missing_candidate_ids": [],
+  "unexpected_candidate_ids": [],
+  "runtime_key_collisions": [],
+  "exact_candidate_set": true,
+  "one_to_one_mapping": true,
+  "policy_file": "results/final_experiments/evolution_multi_revision/policies/javadbf-evolution-r4__full__100__0.tsv"
+}

@@ -1,0 +1,14 @@
+0 {StringBuilder_ThreadSafeMonitor=66}
+1 {Collections_SortBeforeBinarySearchMonitor=12}
+2 {Appendable_ThreadSafeMonitor=66}
+3 {InputStream_UnmarkedResetMonitor=1}
+4 {Closeable_MultipleCloseMonitor=7}
+5 {Collections_SortBeforeBinarySearchMonitor=1}
+6 {Collections_SortBeforeBinarySearchMonitor=1}
+7 {System_NullArrayCopyMonitor=1}
+8 {Closeable_MeaninglessCloseMonitor=1}
+9 {Serializable_NoArgConstructorMonitor=1}
+10 {Map_ItselfAsKeyMonitor=1}
+11 {Map_ItselfAsValueMonitor=1}
+12 {File_LengthOnDirectoryMonitor=1}
+OK

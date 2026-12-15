@@ -1,0 +1,118 @@
+0 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=14, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=2}
+1 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+2 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=8}
+3 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=20, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=19, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+4 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+5 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+6 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=9, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=2}
+7 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+8 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+9 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=12, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=2, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+10 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+11 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=27, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=28, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=4}
+12 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+13 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+14 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=25, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=26, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=3}
+15 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=16, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=16, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=2}
+16 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=8, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=26, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=9}
+17 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=4}
+18 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=20, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+19 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+20 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+21 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+22 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+23 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=20, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=25}
+24 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=20, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=17}
+25 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=2}
+26 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=31, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=27, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=2}
+27 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=5}
+28 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+29 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+30 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+31 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+32 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+33 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=20, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=11, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=9}
+34 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=19, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=14, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=7}
+35 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=8}
+36 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=20, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=51, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+37 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=5}
+38 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+39 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=8}
+40 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=19, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=31, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+41 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+42 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=3}
+43 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+44 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+45 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+46 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+47 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+48 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+49 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+50 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+51 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+52 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+53 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+54 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+55 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+56 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+57 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=2}
+58 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=28, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=12}
+59 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+60 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+61 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+62 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+63 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+64 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+65 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+66 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+67 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+68 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+69 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+70 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+71 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=5}
+72 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+73 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+74 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=4, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=3}
+75 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+76 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+77 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=48, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=25, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+78 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=32, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=11, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=4}
+79 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=23, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=23, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+80 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=5}
+81 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+82 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+83 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=8}
+84 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+85 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+86 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=8}
+87 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+88 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+89 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+90 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+91 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1, com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+92 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=5}
+93 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=9, com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=6}
+94 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+95 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+96 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+97 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+98 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+99 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+100 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+101 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+102 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=2}
+103 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=4}
+104 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+105 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=1}
+106 {com.amazonaws.services.route53.infima.RubbeeTreeTests.smallRubberTreeTest(RubbeeTreeTests.java:16)=8}
+108 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+109 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+110 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+111 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+112 {com.amazonaws.services.route53.infima.RubbeeTreeTests.twoDimensionalRubberTreeTest(RubbeeTreeTests.java:54)=1}
+113 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+114 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+115 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+116 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+117 {com.amazonaws.services.route53.infima.RubbeeTreeTests.bigRubberTreeTest(RubbeeTreeTests.java:35)=1}
+OK

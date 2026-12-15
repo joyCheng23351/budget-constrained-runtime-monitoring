@@ -1,0 +1,18 @@
+0 {ByteArrayOutputStream_FlushBeforeRetrieveMonitor=1}
+1 {ByteArrayOutputStream_FlushBeforeRetrieveMonitor=1}
+2 {Closeable_MultipleCloseMonitor=1}
+3 {Closeable_MultipleCloseMonitor=1}
+4 {Closeable_MultipleCloseMonitor=1}
+5 {Closeable_MultipleCloseMonitor=1}
+6 {Collections_SortBeforeBinarySearchMonitor=1}
+7 {Collections_SortBeforeBinarySearchMonitor=1}
+8 {Collections_SortBeforeBinarySearchMonitor=1}
+9 {Iterator_RemoveOnceMonitor=2}
+10 {Iterator_HasNextMonitor=2}
+11 {InputStream_MarkAfterCloseMonitor=1}
+12 {Collections_SortBeforeBinarySearchMonitor=1}
+13 {Collection_UnsafeIteratorMonitor=2}
+14 {InputStream_ManipulateAfterCloseMonitor=1}
+15 {System_NullArrayCopyMonitor=1}
+16 {Serializable_NoArgConstructorMonitor=1}
+OK

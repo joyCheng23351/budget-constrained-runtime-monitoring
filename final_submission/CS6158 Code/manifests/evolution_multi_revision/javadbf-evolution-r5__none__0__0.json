@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "config_id": "javadbf-evolution-r5__none__0__0",
+  "project": "javadbf-evolution-r5",
+  "algorithm": "none",
+  "budget_pct": 0,
+  "trial": 0,
+  "seed": 6158,
+  "history_sha256": "300351754f9c3584eed0f821bcf9cdaa6c8f4551ba01524cb39bb4ab9fa9e59c",
+  "proxy_cost": 0,
+  "proxy_total": 713993,
+  "mapping_status": "unverified",
+  "selected_ids": [],
+  "selected_candidates": [],
+  "transfer_source_project": "javadbf",
+  "nominal_exploration_proxy_budget": 35699,
+  "exploration_added_ids": []
+}

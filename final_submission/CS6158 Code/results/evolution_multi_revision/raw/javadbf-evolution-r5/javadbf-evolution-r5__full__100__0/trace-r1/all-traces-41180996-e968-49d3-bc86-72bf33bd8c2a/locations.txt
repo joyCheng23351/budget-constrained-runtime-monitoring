@@ -1,0 +1,4 @@
+=== LOCATION MAP ===
+1 com.linuxense.javadbf.DBFDataType(DBFDataType.java:29)
+2 com.linuxense.javadbf.DBFDataType(DBFDataType.java:140)
+3 com.linuxense.javadbf.DBFDataType(DBFDataType.java:25)

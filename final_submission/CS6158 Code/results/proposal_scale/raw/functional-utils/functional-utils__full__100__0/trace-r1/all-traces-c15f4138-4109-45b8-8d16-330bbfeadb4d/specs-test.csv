@@ -1,0 +1,220 @@
+0 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+1 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+2 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+3 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+4 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=6}
+5 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+6 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+7 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+8 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=1}
+9 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=1}
+10 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=4, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=4, fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=4}
+11 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=6}
+12 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1}
+13 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+14 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+15 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2}
+16 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+17 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1}
+18 {fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=2}
+19 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+20 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2}
+21 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+22 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=3}
+23 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+24 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=12, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=8}
+25 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=1}
+26 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=4, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=4, fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=5}
+27 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=6}
+28 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+29 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+30 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+31 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+32 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=5, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=5}
+33 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+34 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+35 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+36 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+37 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+38 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=9, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4}
+39 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+40 {fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+41 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+42 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=8, fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=12, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=8, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=8, fi.solita.utils.functional.MatchTest.pair(MatchTest.java:32)=1, fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=6, fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=12, fi.solita.utils.functional.MatchTest.singleton(MatchTest.java:24)=1}
+43 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+44 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+45 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=12, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=8}
+46 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=5, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4}
+47 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=7, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+48 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1}
+49 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=8, fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=12, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=8, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=8, fi.solita.utils.functional.MatchTest.pair(MatchTest.java:32)=1, fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=6, fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=12, fi.solita.utils.functional.MatchTest.singleton(MatchTest.java:24)=1}
+50 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+51 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+52 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2}
+53 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3}
+54 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+55 {fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=8}
+56 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=2}
+57 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=2, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=4}
+58 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1}
+59 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4}
+60 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=2}
+61 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4}
+62 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+63 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3}
+64 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2}
+65 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+66 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+67 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=1, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=1}
+68 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=1, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=1}
+69 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=24, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=29, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=12}
+70 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+71 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=1}
+72 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=1}
+73 {fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=8}
+74 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+75 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=2}
+76 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+77 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+78 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=1, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=1}
+79 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=1, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=1}
+80 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+81 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3}
+82 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2}
+83 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+84 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+85 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=2, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=3}
+86 {fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=1}
+87 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=3}
+88 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=8, fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=12, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=8, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=8, fi.solita.utils.functional.MatchTest.pair(MatchTest.java:32)=1, fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3, fi.solita.utils.functional.MatchTest.singleton(MatchTest.java:24)=1, fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=12}
+89 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=5, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+90 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=7, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+91 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1}
+92 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+93 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=8, fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=12, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=8, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=8, fi.solita.utils.functional.MatchTest.pair(MatchTest.java:32)=1, fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=6, fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=12, fi.solita.utils.functional.MatchTest.singleton(MatchTest.java:24)=1}
+94 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=4, fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=7, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=4, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=2}
+95 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=5}
+96 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=10, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+97 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+98 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=5, fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=5}
+99 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+100 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+101 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+102 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=2}
+103 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=2}
+104 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=5, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=10}
+105 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+106 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3}
+107 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2}
+108 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+109 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+110 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=5}
+111 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=12, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=8}
+112 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=12, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=8}
+113 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=3, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=4}
+114 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=3}
+115 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1}
+116 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1}
+117 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+118 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2}
+119 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+120 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+121 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+122 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2}
+123 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=24, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=29, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=12}
+124 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=2}
+125 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=2}
+126 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=8, fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=12, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=8, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=8, fi.solita.utils.functional.MatchTest.pair(MatchTest.java:32)=1, fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3, fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=12, fi.solita.utils.functional.MatchTest.singleton(MatchTest.java:24)=1}
+127 {fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=8}
+128 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=4}
+129 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=4, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=4, fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=8}
+130 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=4}
+131 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=6}
+132 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=6}
+133 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=4, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=4, fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=8}
+134 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=6}
+135 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=4, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=4}
+136 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=6}
+137 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=2}
+138 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+139 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3}
+140 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2}
+141 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+142 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+143 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=5}
+144 {fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=1}
+145 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=10, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=6, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+146 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+147 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=6, fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=6}
+148 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+149 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+150 {fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=2}
+151 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=5, fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=7, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=5}
+152 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=5}
+153 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+154 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+155 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=1}
+156 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=1}
+157 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=4}
+158 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+159 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+160 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=6, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=1, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=6}
+161 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+162 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+163 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+164 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+165 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+166 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+167 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=9, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4}
+168 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+169 {fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+170 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+171 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+172 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+173 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+174 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3}
+175 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=8, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4}
+176 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=5}
+177 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+178 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+179 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2}
+180 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3}
+181 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=1}
+182 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+183 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=2, fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=2}
+184 {fi.solita.utils.functional.MatchTest.section_failure(MatchTest.java:102)=8}
+185 {fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=2}
+186 {fi.solita.utils.functional.MatchTest.singleton(MatchTest.java:24)=2}
+187 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+188 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+189 {fi.solita.utils.functional.MatchTest.instance(MatchTest.java:18)=1}
+190 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=3}
+191 {fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=3}
+192 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+193 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=1}
+194 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=6}
+195 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+196 {fi.solita.utils.functional.MatchTest.pair(MatchTest.java:32)=3}
+197 {fi.solita.utils.functional.MatchTest.pair(MatchTest.java:32)=3}
+198 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+199 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=1}
+200 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=5}
+201 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=3}
+202 {fi.solita.utils.functional.MatchTest.singleton(MatchTest.java:24)=2}
+203 {fi.solita.utils.functional.MatchTest.instance(MatchTest.java:18)=1}
+204 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+205 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+206 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=1}
+207 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=3}
+208 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=8, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4}
+209 {fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=3}
+210 {fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=4}
+211 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=8, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=8, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=8, fi.solita.utils.functional.MatchTest.iterable(MatchTest.java:41)=20}
+212 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=12}
+213 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=3}
+214 {fi.solita.utils.functional.MatchTest.endsWith(MatchTest.java:70)=4, fi.solita.utils.functional.MatchTest.stringPair(MatchTest.java:82)=4, fi.solita.utils.functional.MatchTest.startsWith(MatchTest.java:58)=4}
+215 {fi.solita.utils.functional.MatchTest.section_success(MatchTest.java:114)=6}
+216 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=1}
+217 {fi.solita.utils.functional.MatchTest.groups(MatchTest.java:93)=6}
+219 {fi.solita.utils.functional.MatchTest.pair(MatchTest.java:32)=1}
+OK

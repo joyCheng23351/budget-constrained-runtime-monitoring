@@ -1,0 +1,8 @@
+0 {com.linuxense.javadbf.bug77.Bug77NoHeaderRecordTerminatorTest.testReadCountriesNoTerminator(Bug77NoHeaderRecordTerminatorTest.java:19)=1, com.linuxense.javadbf.bug77.Bug77NoHeaderRecordTerminatorTest.testReadCountriesNullTerminator(Bug77NoHeaderRecordTerminatorTest.java:26)=1}
+1 {com.linuxense.javadbf.bug77.Bug77NoHeaderRecordTerminatorTest.testReadCountriesNoTerminator(Bug77NoHeaderRecordTerminatorTest.java:19)=1, com.linuxense.javadbf.bug77.Bug77NoHeaderRecordTerminatorTest.testReadCountriesNullTerminator(Bug77NoHeaderRecordTerminatorTest.java:26)=1}
+2 {com.linuxense.javadbf.bug77.Bug77NoHeaderRecordTerminatorTest.testReadCountriesNoTerminator(Bug77NoHeaderRecordTerminatorTest.java:19)=2, com.linuxense.javadbf.bug77.Bug77NoHeaderRecordTerminatorTest.testReadCountriesNullTerminator(Bug77NoHeaderRecordTerminatorTest.java:26)=2}
+4 {com.linuxense.javadbf.bug77.Bug77NoHeaderRecordTerminatorTest.testReadCountriesNoTerminator(Bug77NoHeaderRecordTerminatorTest.java:19)=1}
+5 {=1}
+6 {com.linuxense.javadbf.bug77.Bug77NoHeaderRecordTerminatorTest.testReadCountriesNoTerminator(Bug77NoHeaderRecordTerminatorTest.java:19)=1}
+7 {com.linuxense.javadbf.bug77.Bug77NoHeaderRecordTerminatorTest.testReadCountriesNoTerminator(Bug77NoHeaderRecordTerminatorTest.java:19)=1}
+OK

@@ -1,0 +1,16 @@
+0 {com.linuxense.javadbf.DBFFieldTest.testTypeNotWriteSupport(DBFFieldTest.java:70)=1}
+1 {com.linuxense.javadbf.DBFFieldTest.testInvalidDecimalCountForNoNumeric(DBFFieldTest.java:91)=1}
+2 {com.linuxense.javadbf.DBFFieldTest.testExcecsiveDecimalCount(DBFFieldTest.java:83)=1}
+3 {com.linuxense.javadbf.DBFFieldTest.testInvalidDecimalCountForNoNumeric(DBFFieldTest.java:91)=1}
+4 {com.linuxense.javadbf.DBFFieldTest.testTypeNotWriteSupport(DBFFieldTest.java:70)=1}
+5 {com.linuxense.javadbf.DBFFieldTest.testSetFieldLengthNotValidInDate(DBFFieldTest.java:48)=1, com.linuxense.javadbf.DBFFieldTest.testInvalidZeroFieldLength(DBFFieldTest.java:55)=1}
+6 {com.linuxense.javadbf.DBFFieldTest.testSetFieldLengthNotValidInDate(DBFFieldTest.java:48)=1, com.linuxense.javadbf.DBFFieldTest.testInvalidZeroFieldLength(DBFFieldTest.java:55)=1}
+7 {com.linuxense.javadbf.DBFFieldTest.testInvalidDecimalCountForNoNumeric(DBFFieldTest.java:91)=1}
+8 {com.linuxense.javadbf.DBFFieldTest.testInvalidNullName(DBFFieldTest.java:15)=1}
+9 {com.linuxense.javadbf.DBFFieldTest.testNegativeDecimalCount(DBFFieldTest.java:76)=1}
+10 {com.linuxense.javadbf.DBFFieldTest.testTypeNotWriteSupport(DBFFieldTest.java:70)=1}
+11 {com.linuxense.javadbf.DBFFieldTest.testSetFieldLengthNotValidInDate(DBFFieldTest.java:48)=1, com.linuxense.javadbf.DBFFieldTest.testInvalidZeroFieldLength(DBFFieldTest.java:55)=1}
+12 {com.linuxense.javadbf.DBFFieldTest.testInvalidEmptyName(DBFFieldTest.java:20)=1, com.linuxense.javadbf.DBFFieldTest.testInvalidLongName(DBFFieldTest.java:25)=1}
+13 {com.linuxense.javadbf.DBFFieldTest.testInvalidNotAsciiName(DBFFieldTest.java:30)=1}
+15 {com.linuxense.javadbf.DBFFieldTest.testTypeNotWriteSupport(DBFFieldTest.java:70)=1}
+OK

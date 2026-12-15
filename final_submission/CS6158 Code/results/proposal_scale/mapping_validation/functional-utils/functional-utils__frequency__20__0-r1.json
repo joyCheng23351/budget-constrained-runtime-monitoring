@@ -1,0 +1,21 @@
+{
+  "policy_runtime_keys": 15,
+  "allow_all": false,
+  "full_observed_runtime_keys": 149,
+  "run_observed_runtime_keys": 150,
+  "selected_keys_exercised": 9,
+  "selected_keys_not_exercised": [
+    "Collection_UnsafeIterator\tfi.solita(Option.java:198)",
+    "Collection_UnsafeIterator\tfi.solita.utils.functional.Collections(Collections.java:911)",
+    "Collection_UnsafeIterator\tfi.solita.utils.functional.Iterables$ConcatenatingIterable$1(Iterables.java:366)",
+    "Iterator_HasNext\tfi.solita.utils.functional.Iterables$ConcatenatingIterable$1(Iterables.java:360)",
+    "Iterator_HasNext\tfi.solita.utils.functional.Iterables$ConcatenatingIterable$1(Iterables.java:366)",
+    "Serializable_NoArgConstructor\tfi.solita.utils.functional.FunctionalTest$1(FunctionalTest.java:0)"
+  ],
+  "observed_keys_outside_full_reference": [
+    "Iterator_HasNext\tfi.solita.utils.functional.Iterables$GroupingIterable$1(Iterables.java:983)"
+  ],
+  "incorrect_creates": [],
+  "incorrect_skips": [],
+  "decision_semantics_valid": true
+}

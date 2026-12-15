@@ -1,0 +1,1313 @@
+{
+  "schema_version": 1,
+  "config_id": "javadbf__redundancy_greedy__20__0",
+  "project": "javadbf",
+  "algorithm": "redundancy_greedy",
+  "budget_pct": 20,
+  "trial": 0,
+  "seed": 42,
+  "history_sha256": "300351754f9c3584eed0f821bcf9cdaa6c8f4551ba01524cb39bb4ab9fa9e59c",
+  "proxy_cost": 42527,
+  "proxy_total": 713993,
+  "mapping_status": "unverified",
+  "selected_ids": [
+    "00cbe14fc9e8dc6e76af1531564ef4e9b0d75fa8f8dbd3239a149b8aae92fae7",
+    "068a5666a1f998f1cec04ac13c28e2f5ab5713a706b1eb6c89f2bcfb21353cf7",
+    "06d120523e82baa5fc5f6f17e268c117576f712b205c0aa278dcc8723322a104",
+    "0ff063a5a690c73118e73ece35e48d40c57a0cdeee81d2f3346bcd52f3d1bbde",
+    "1341b3acb53b29376fc1349dee424742dd772dcbbc247c65d3d1c8ce473f4699",
+    "14ebef20034f415d313273da80be3cb200edb40a710c85225a07c34d2fa85244",
+    "1737a41077d124af2702ce33720b316c17f3da53ed250969157e381919d38d91",
+    "175a7b8eded1e6ace7bd07fe3d7b6a159fb2be61d8e227017e468231fc68ab3b",
+    "1ccfe4d83676707ad7307661c19ed8ad93653ca899f54d6083f0cbafd6af8f34",
+    "1db707f3965cd553befd96e9d4ff34023ff053ba7544c826bcc63829bb880ee6",
+    "1fa2045de3a47468904f7c6af4831b43c69fae978e35d600b31c0496f9206984",
+    "1fd1a45459a2afb24e6d62d034750fe3eef08514224a187a68278d92ff0b9e6e",
+    "22075a75288155b478cdf7473c73d3e818e8c35bb8a80fdde2570b379dffd067",
+    "230b61ff6153056555183711c1dc02d1284d4a33fcb0e388ceffe84dbe6acbfb",
+    "234e6329c2b903fad977ccf93161393f4cfc0f150c783c9d5c7cb4a9ff569676",
+    "23be4d3d212cfe34122d3eb4a9be5956353988e97a4672ee221ab88e29c4296d",
+    "27ab955a2b661d138f5a335fb874f59cb4bc275312ae12d382f115b886b65156",
+    "292945eede8be826979362a2f37b8ddf0f0d2ffdf6ab2eecb32ef36f6b1c5c8e",
+    "2a46a426b8113c426f281d8605881082ce4ff3cfda9b752f5dac65f78ab37a8d",
+    "3019bdbdc57a40115c06591dfea02023adf3a3db3a601633b63ecabd41af9816",
+    "31a7f885a32937a0b546426a85abbd9ffcbb69a91e0683edee645d73354670a0",
+    "32fc4efb7ef514498f560654da5248c1336bf538c9a01b08f5530b8ce2568131",
+    "34a002efad62d72de5e0fea09c28da11c62b953921e953e25ab4fe8587006b3b",
+    "34bb2160f3c07ee408f66b0a9965ae31c521dd64b0a73b61d95e71005eadb05f",
+    "35c07e5daeaf569fd5c4ec05339c8f56ef5527b0b91f8be5f73f4b3d9ac159e6",
+    "3ab35cae9bc246b6f4e0e9e1e3b31229e2773ef5689fb00cf267eacdc494c445",
+    "3ce43c5080d18911f43d2c7a860fd0fc4c33b685b4120c23ee6475b6334f7703",
+    "3d4b74fbf8c5061342f44dfc497baf2ac331ab478e0cd15e5be810919565e45e",
+    "40d6900568aba3d747e7a652fac62c5bf5dea4b6bb0fc9c67d1f29fdcbd159ef",
+    "442da9f735ac7f14d7c8819ca63fbce1b85d10fd31b77c2178e3f63fadd4a00a",
+    "445f88b83d235e932179605807e06785de9cd8338d413271f15a8a4f194bf501",
+    "4529eb0022a882fc0b8ac96794b480f06706a252886582f70b7088d4bb5ba792",
+    "483a1220a61ba09da53a46532b2b33b90d092a32ab14ea157d326db5dfbfd15a",
+    "488d1e702f60438dad941fb480ebd2f3b9905dc3f0e0b89d3f8861c2921c6d52",
+    "48b05c6766a3d9cf31c7a3fa4c3e7edbcc95e38e9cc6dbf34a4f14820f155e25",
+    "491b45856e51e80cdf33b46856c238dd3ea64c6838d7710d2020720dad75b101",
+    "4ce9b7984ba837f7eca8f5c98932d1cb20c858679db4a0b6bf721fddab3f7aab",
+    "50deb5b1ae2f1fdf38f6e49c7a0b5d233771636fee260e89f087842cccce8077",
+    "511e0e78bd08c8547d8dbc06548e994a98aacb6752615bab3617609ecac591e2",
+    "52ba9d81937c2cc79511631266c07a9bad30c1738ec0759ff3e6bd1c961f451e",
+    "54330950e40e9a65a3194ecf5bdc51f1373299546371184d93f9a28156841c16",
+    "5490ae432fbeda3b4f985f62c200e2ea175267825813783a055ed09a1913e6a6",
+    "561e4672e38a3b8bbed15d6226fb6e70d072680d93f037ef64fd8756df59138b",
+    "563f5fc5493d91a552b73d0b8d2b7b2c88d9f73bdbe5f5fc912ddee81688f86a",
+    "56c9bce0c8289553578debfc06d90a3ae6dc29837c49f4c142ef9f8baf403db8",
+    "5a9e74685a45cc86df04540993a2ca058d4c49717411a08e3022257ce59eca10",
+    "5ac7e6467bcd24e35ad6c6b16f45a5c5b40c22177d5d521a50a7f1de939bf7bc",
+    "5aeee79d1bb3fdac62e8a959cd0e1cae3f4a2bd331343eca6b080737e91b667f",
+    "5aeffaf5a7955533d593532ab610adb217b2de7b4a7be63bb4b237c8b501ac81",
+    "5d6a180c2593c3aba47e4078c06ab8b567bc0926e8fc1c9c9a2c90744cf4a3d6",
+    "60a18f71e756e5ce6a7487e53380dc3ddca9f36e8ed3d95dc8b2e8dba23117ae",
+    "627a2e075e0b7aa427db084374306cbce68dfd641ae76c459f9bdf44f643c433",
+    "6370b1f2b0234a4387ed20c052fa08c72420417afece8ca01a828239c9bfab5b",
+    "6516dd2a7b31cd8d4e373c3a74d2c5c0aa61233aee0f126c4502d1244157cc0e",
+    "65d93d319daf55eb163f6b14e04695c66b7ec41ff36b71355cab7d6567c22065",
+    "65fa02587bd3c6eadc53e50f6d76c43d8884cbbe3f416640a390d28cc000e5a5",
+    "670ef1beec3fed834503604bc55fcbda61e6f65a512dacafd180cebca13b0213",
+    "6a66acf456519b59e4caceabfb72857442d5c802abb8df86cf165e4a7c0d5808",
+    "710b8f6a60176771c64c6b7a51752d064ae4b3c97342aa35d7abac6f15ff9eb5",
+    "73af324532e7f8e6d3c40d6401cb01580f9466636ce29bc5b9e6e629dbb71861",
+    "73fbdc72e3374842bb05120a9dbfb0a966408e72c5269bca04a087ace9070329",
+    "74468bf0ec457f0b02ad940706001f302b1b8eef30b2caf5bb771ea16ed7113a",
+    "751fe2feb466aab1a47087ba30f3677195de17571eb29263eee49f0df9c12a46",
+    "782155f81e4c60c9ded3016a71ed152d78f183f4905ea44be265cbcb3fb30b87",
+    "78bc2d4c3bda8ab3c5bd337779aea3f6c71e85b36a2ab17a8511a10209daa972",
+    "79d397e6d5187ad7b4c46ad5b5c76504defaaaab7c8707ede549de68e87ca582",
+    "7ab9c14ebe4fae9fcaf27a15c6cb0d4875f9a82a5182c1e538148c1d20b71f84",
+    "7bcba223f143be0612c2bb71bd4f1ad98c1249bb6c8ee3ad00a38783b72e82b6",
+    "80785085a0a1b8eca3abc380c3fd6f15e095625d6280ac8a2cc09d451028f43b",
+    "81205e01c38847d3e25c1faf5aaf004d4d8dec7dd53a12682a6aa489eb80b97c",
+    "81d91608b3a432c3b6c87ff8dbb81fd63ab022512bc582ad9fdafc50f56c5c66",
+    "8316cbda4e098929559d0303d0e7424e9dc9b54a5a61b5b4f8e1dd0d2bbadde2",
+    "83d544d35a78f8f9665e9699d8bdc8e16c1410a03197c0b92107b884fec0b3ae",
+    "85c14f9d511bba9453dbeaab4dd475f9fde67cd7d6e36edb3f5f404543bf24c0",
+    "85c813422d231674e5cffcf91175b6504157325aa075ab5a8020358575e26469",
+    "86070a267209cfd1e61531d311fe773588c940fce587e2e9bb391ccb4c925b92",
+    "866bb828f1a70f573a158c2d1a81db95597e1952f9ab274a7001ec004580318d",
+    "86a5c6c7989680bc709c2b5f12d69118a733cd2c9111f8333bf1565f620939a1",
+    "8787dbf4d98f8bd3bf1ada804ebebeb0eb8eb988e9feecb87ccc6bb976603cc2",
+    "88d0b492132decb886656f9b5c998600366b4f58bfd69df05b17e6a414a6b342",
+    "8976f9bccca677423825e7a20eff56d67e28860f404c43b9c2b907f0e87f14e1",
+    "8b0c28b9acfee846e1e5484f96390356fab146764dc7f5252c13bec151e05a15",
+    "8b2a55641958952958cc6caafb1b9ff0c87c846fd21929b070fdd437aeeab509",
+    "8bd81247a10c976f4030c23024804eeffb75a0200ed72c94e5ce7098d26466d6",
+    "8e1e5c4beff07129e321db241f304360440bb5c7e2e2defc6a4860fc14f03bc8",
+    "8ea49ff34e24c50e880267b7850b48c3423227028e47726fde269e3f8b29cbc6",
+    "8fac475335b5e90cfe937fa4a6742b3d44ef6f24c256c4b215bea39df4cc1ca5",
+    "90486ee96c7e88b600a42d86995b9ec152e18985c54861317bb1a3331c0de688",
+    "90b8f6a8d7209673c70b902a848b0b370ce0879e56d3df2b4e0cae0589f8dda2",
+    "938378e9c649a5fe48d3d41c2b1b57ff4cb45300dbf639d70d02fc695fb24535",
+    "93cf0eb4ae595eb72d52aba4e7afa3447bb1ff05c49c124a107444a8c0586b8f",
+    "94b92e7f9f27a03b772d4e5fc86f360fa583dbaee7234fe49bb3537839cba11a",
+    "956475dd47fdb90048964053da30127901e270e959cd4620a727319d9a498a4c",
+    "9663a09c114d39d154953a5b68d202ea029d0131bf0fa06ba6418478756fb9bd",
+    "974b233b94e934c5a9125363f0848b5ae988b9fa2b2605a527fbe3e95bcb1b78",
+    "9769279e57340d51871224b04cc28a8fb7a7ca840635f5dbda9773f7fe3fb673",
+    "97ccb2f3922f05e425817cbc5076a716edfc14ef0d037ccd0bc0fff7dd50f79b",
+    "9a5c2da70f1131bf332d1e3b272509f2e9c8169509fa9658c35c1bde80263ad1",
+    "9bd0a5ddb2c744ba359aefc6039f20b7cc6491ad0d5aca0f7f6af624e6bdd2e8",
+    "9e46bdeb568719cf170567b2410921570474e8218c2539d497dbff1677bc3516",
+    "9f8a3a5dbef9ddad954aa243eec6a222b4a32f9e50752e9164d3f02c475fb9fc",
+    "a1baa3100e89e942156c87979b546be72c6f301f170b92fb70b897134529488b",
+    "a20528325d45271526dbb6a931641b7925c277cc5961444b5cbc509b025f70f6",
+    "a22fa9e2ceca141aa6b252985366696ebda24e77d48fcc921cdde77c74fc9b61",
+    "a2f2bf4b827763eae231e9e00cd9286a33c22b99afae939924a81b975126ff33",
+    "aa7578436c9e3671a546c032b607e5812ce190cc1d459d34f504ff5308bd4ca6",
+    "ad1611fde07fb12ded79058721ada543ea156a4d909fc734ae6cd4738340979a",
+    "ad4c524b38aa05c8e40de569ba5328b6b60599976bf71644f7023c2a03385ce4",
+    "ae4d0cfec42ca8c002771065cada7e5d3e6ec437a2a721bd1b75f17059b413e1",
+    "b0b52b29311aaeb6f6e67b683a2768d9a66e0b6479a37a575f78d8a5a7e64eaa",
+    "b0edcea0f0e88a23a5fee0a52f43b6fe510b7a95acab38bcfa737feba38f6732",
+    "b158fa2e20c528ee64ac3187701e907b9b98a474e6a9f106d34f42d9b749a0e2",
+    "b279caa910cbbc57082b14bc84c33031ecec0ca5141433ff29b0b16f2cec2732",
+    "b303545e24bbee729d29beef47f92fa1217253b036e589458d21a700e15294d8",
+    "b4e9a543b185accf5fc24e049bc1bb3934c8c30c1fdfa5775eae1b691ffd35a8",
+    "b56e3fe4719ff1a06e2be8dafcb1274c6ee52f9932959ada945099ae9092001d",
+    "b578f4b05e8f557fc0a0ef5e286e55139400d9926df5dee18c418ae4052909ee",
+    "b7396dfde10aa4794598ab03150a0964571a73016c464242a79be40cf3726a81",
+    "b79db058d76a5085d4f15de971917d147478209dd6aeed0ee4529f55562ff864",
+    "ba711e5d599a2a2b3b83a4209968fab418bee934e2f819c5b79f50a3accca913",
+    "bae5a2a2bdbfc85eafe38de1ece4ecd69b857bb21fc740262b600e8a319479ee",
+    "bb9e6613e2cca09e8cf5731e54773d5cc0aff3a4d06e3d5b73db65fcd2eab094",
+    "bcce8fe0a60ad5bbfd6ce8f31c5258e224a5dc1b6282980257460ffcf9e7b2f4",
+    "becb765c995a0eba010e9333bb6fc8ff7b08987d50a5dfb3ced161fffbcce75e",
+    "bf94f09c37aeba36e6355ccd498b2ae48b7a1783270aff322c037f571f5b96e2",
+    "c0be58fd8222cc562a1f5dcb06657335e5117b702d209fb8cc5c9840415bdfe1",
+    "c281f83a065ed41aace5bc5fbb2f48cede95fce12941cf44178524e5f17665cc",
+    "c4003b0d8e980dd2b93fb318846ed804aa1c3634aa873b0c7ec23622ead8d1ad",
+    "c7af121bc8c883f55f85b325140984986c9dc8406d85569f79f738c9665e47b4",
+    "c9e0893d7303769de60f6d2abdee92cfd53d62e72970984114ca7d52622fbaf5",
+    "ca245004aee50ee850b1cd304db86889f960227d148002ff87dec95a27480471",
+    "cb0270f5f97194f6444e86d76ba644608a2f1f641ed5604cf1618a74de37e1ff",
+    "cb9eb7f42f5466b6ff1a9df419e5b68c804a72b239e2257bbfc8c63bb8bfb135",
+    "ccdffe29d8c83ce297d9ef1bc3024b03e7d80f2f4aea3457ffe322af54e52748",
+    "cf20b46ea13c2fc509e8cdafc65bb8df761ad1b62cc680c18f382b20cca300bb",
+    "cf2bda76359e25044928c6c7c41f1f901d2eb2d35637b12d34214b4325184774",
+    "d00ffd4091398ec10f4732aba594e2a0055bcd7c3ae85cdbf74b91f4f3675ed0",
+    "d19f3721acd27ce57fdc4aa4f2dd38442bdfa03bad0a0458d929b106165818f3",
+    "d2977f2914f388cdf5d91af81589966fe4e8099f78d43e957d2942ed85a210ea",
+    "d4f49f54c09e619962d235a49f40df5a3f9f6ca359984d06b50a0bfa7eaeb46e",
+    "d599aa67bf32db18e998495adeb2e4013c5c4478b5fc310403d69f7eb2cf1359",
+    "d6cba5b21a1cdc0e5e54ec2a1bb4547c87103170ec6b9e5aabeb7ae2666cd244",
+    "dabcf1105b389bb6be68ad851a9706fa96bbeb5ad85c75d67f3e7527c0afc10a",
+    "dd00b465755567f65b6b44271a24c0ded2489c9c7e711c4ea09df8c5b7d5709d",
+    "ddb68451e246b2e67fd6144596756908cc270baefd62c3fe0fafb3c3e61307d1",
+    "dea695ef07fd1b2997bb2f8a93db17c9bd4c7067d805de8cc4aebecb0123d08d",
+    "deed23cd564f260dd03c31e57be6e46da8f3d9e2374e4d32d6025f1a4644cf52",
+    "df439332d2eef37468841dbde01a1c60796808b4a37f82d47836132f51f7e62d",
+    "e07f441b448b6c219d294eba944d0afee5e4a0648f19dd01e538aa2c9124873a",
+    "e324f1b04b3f423da34acc57215ee3538ce49026756de3e6c24296ae3547caf0",
+    "e3429a011323334961fef61031a9f4b3cfc0f3d83c8d65b4a00eab35384147fe",
+    "e578f82d25b137ce08ab9091e80809c728e2bb11d36238f9fdf35e258ff186b6",
+    "e623d754be72ca0f3becedcae5ee56a0b1ba5bffb968d655e69d3ec9b5c0363f",
+    "e7bf2f3bf112421fe9aea0d3cc0b14b970b647ca8c91a0c9832a321bbe0b1ff0",
+    "ee70a36f0a81c0f3969db7de07342b6ade8eba34db20ce62603992cd66e5da60",
+    "eeb95ee8a492653208a38865909a8ef4b7592ea1fdc90bf6c275ed8f3678f000",
+    "f2f764f3958c2e00a66c9af52b0cd578dca85d5b57d21c4a78b56bb9a533e897",
+    "f3c3ee4ddfe761957848afea83c722c192abaddcdc76ea0cd7f70301e32ae768",
+    "f71b85db55d9c9a7d767e3a38af2ce206e810e3928c1ede6061ef02036440096",
+    "f7857404bc6b0811a42386351f461795235a609ce29e1832e2e9ff76a056d055",
+    "f89c5511849376fd107727da9b1ceee34a33d4a2d35c1e8575d1bd4907fa3cf2",
+    "f901bc26d79df103987d930f3b14fb78c3fe23057ae363070ad011f569d5a4a1"
+  ],
+  "selected_candidates": [
+    {
+      "id": "00cbe14fc9e8dc6e76af1531564ef4e9b0d75fa8f8dbd3239a149b8aae92fae7",
+      "location": "com.linuxense.javadbf.bug56.Bug56Test(Bug56Test.java:36)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "9",
+      "cost": 117
+    },
+    {
+      "id": "068a5666a1f998f1cec04ac13c28e2f5ab5713a706b1eb6c89f2bcfb21353cf7",
+      "location": "com.linuxense.javadbf.DBFUtilsTest(DBFUtilsTest.java:213)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "31",
+      "cost": 1
+    },
+    {
+      "id": "06d120523e82baa5fc5f6f17e268c117576f712b205c0aa278dcc8723322a104",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:261)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "11|12|15|16|17|21|23",
+      "cost": 56
+    },
+    {
+      "id": "0ff063a5a690c73118e73ece35e48d40c57a0cdeee81d2f3346bcd52f3d1bbde",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:396)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "26",
+      "cost": 7
+    },
+    {
+      "id": "1341b3acb53b29376fc1349dee424742dd772dcbbc247c65d3d1c8ce473f4699",
+      "location": "com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:80)",
+      "spec": "File_LengthOnDirectoryMonitor",
+      "assumed_location_id": "18",
+      "cost": 1
+    },
+    {
+      "id": "14ebef20034f415d313273da80be3cb200edb40a710c85225a07c34d2fa85244",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:267)",
+      "spec": "Map_ItselfAsValueMonitor",
+      "assumed_location_id": "6|7|9|14|18|23",
+      "cost": 1265
+    },
+    {
+      "id": "1737a41077d124af2702ce33720b316c17f3da53ed250969157e381919d38d91",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:444)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "6",
+      "cost": 6
+    },
+    {
+      "id": "175a7b8eded1e6ace7bd07fe3d7b6a159fb2be61d8e227017e468231fc68ab3b",
+      "location": "com.linuxense.javadbf.DBFDataType(DBFDataType.java:201)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "4",
+      "cost": 1
+    },
+    {
+      "id": "1ccfe4d83676707ad7307661c19ed8ad93653ca899f54d6083f0cbafd6af8f34",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:82)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "24",
+      "cost": 5
+    },
+    {
+      "id": "1db707f3965cd553befd96e9d4ff34023ff053ba7544c826bcc63829bb880ee6",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:322)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "28",
+      "cost": 4
+    },
+    {
+      "id": "1fa2045de3a47468904f7c6af4831b43c69fae978e35d600b31c0496f9206984",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:486)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "10",
+      "cost": 1
+    },
+    {
+      "id": "1fd1a45459a2afb24e6d62d034750fe3eef08514224a187a68278d92ff0b9e6e",
+      "location": "com.linuxense.javadbf.DBFDataType(DBFDataType.java:26)",
+      "spec": "Enum_NoExtraWhiteSpaceMonitor",
+      "assumed_location_id": "5",
+      "cost": 1
+    },
+    {
+      "id": "22075a75288155b478cdf7473c73d3e818e8c35bb8a80fdde2570b379dffd067",
+      "location": "com.linuxense.javadbf.DBFLockWriterTest(DBFLockWriterTest.java:62)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "16",
+      "cost": 1
+    },
+    {
+      "id": "230b61ff6153056555183711c1dc02d1284d4a33fcb0e388ceffe84dbe6acbfb",
+      "location": "com.linuxense.javadbf.bug102.Bug102Test(Bug102Test.java:167)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "24",
+      "cost": 1
+    },
+    {
+      "id": "234e6329c2b903fad977ccf93161393f4cfc0f150c783c9d5c7cb4a9ff569676",
+      "location": "com.linuxense.javadbf.DBFRow(DBFRow.java:51)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "15",
+      "cost": 3
+    },
+    {
+      "id": "23be4d3d212cfe34122d3eb4a9be5956353988e97a4672ee221ab88e29c4296d",
+      "location": "com.linuxense.javadbf.DBFLockWriterTest(DBFLockWriterTest.java:44)",
+      "spec": "File_LengthOnDirectoryMonitor",
+      "assumed_location_id": "23",
+      "cost": 1
+    },
+    {
+      "id": "27ab955a2b661d138f5a335fb874f59cb4bc275312ae12d382f115b886b65156",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:477)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "8|9|10|12|13",
+      "cost": 900
+    },
+    {
+      "id": "292945eede8be826979362a2f37b8ddf0f0d2ffdf6ab2eecb32ef36f6b1c5c8e",
+      "location": "com.linuxense.javadbf.DBFRow(DBFRow.java:51)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "15",
+      "cost": 1
+    },
+    {
+      "id": "2a46a426b8113c426f281d8605881082ce4ff3cfda9b752f5dac65f78ab37a8d",
+      "location": "com.linuxense.javadbf.bug102.Bug102Test(Bug102Test.java:167)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "24",
+      "cost": 1
+    },
+    {
+      "id": "3019bdbdc57a40115c06591dfea02023adf3a3db3a601633b63ecabd41af9816",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:378)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "8",
+      "cost": 1
+    },
+    {
+      "id": "31a7f885a32937a0b546426a85abbd9ffcbb69a91e0683edee645d73354670a0",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:316)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "14",
+      "cost": 4
+    },
+    {
+      "id": "32fc4efb7ef514498f560654da5248c1336bf538c9a01b08f5530b8ce2568131",
+      "location": "com.linuxense.javadbf.DBFUtilsTest(DBFUtilsTest.java:223)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "40",
+      "cost": 34
+    },
+    {
+      "id": "34a002efad62d72de5e0fea09c28da11c62b953921e953e25ab4fe8587006b3b",
+      "location": "com.linuxense.javadbf.bug46_zero_field_count.ZeroFieldCountTest(ZeroFieldCountTest.java:29)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "7",
+      "cost": 2
+    },
+    {
+      "id": "34bb2160f3c07ee408f66b0a9965ae31c521dd64b0a73b61d95e71005eadb05f",
+      "location": "com.linuxense.javadbf.bug64_excel_dbf.Bug64ExcelDBFTest(Bug64ExcelDBFTest.java:34)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "10",
+      "cost": 48
+    },
+    {
+      "id": "35c07e5daeaf569fd5c4ec05339c8f56ef5527b0b91f8be5f73f4b3d9ac159e6",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:361)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "2|3|6|7|8|9|10|11|12|13|15|17|19",
+      "cost": 292
+    },
+    {
+      "id": "3ab35cae9bc246b6f4e0e9e1e3b31229e2773ef5689fb00cf267eacdc494c445",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:525)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "10",
+      "cost": 10
+    },
+    {
+      "id": "3ce43c5080d18911f43d2c7a860fd0fc4c33b685b4120c23ee6475b6334f7703",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:301)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "14",
+      "cost": 1
+    },
+    {
+      "id": "3d4b74fbf8c5061342f44dfc497baf2ac331ab478e0cd15e5be810919565e45e",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:251)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "10|11|12|13|14|15|18|22",
+      "cost": 56
+    },
+    {
+      "id": "40d6900568aba3d747e7a652fac62c5bf5dea4b6bb0fc9c67d1f29fdcbd159ef",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:445)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "7",
+      "cost": 2
+    },
+    {
+      "id": "442da9f735ac7f14d7c8819ca63fbce1b85d10fd31b77c2178e3f63fadd4a00a",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:297)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "13",
+      "cost": 1
+    },
+    {
+      "id": "445f88b83d235e932179605807e06785de9cd8338d413271f15a8a4f194bf501",
+      "location": "com.linuxense.javadbf.bug64_excel_dbf.Bug64ExcelDBFTest(Bug64ExcelDBFTest.java:34)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "10",
+      "cost": 32
+    },
+    {
+      "id": "4529eb0022a882fc0b8ac96794b480f06706a252886582f70b7088d4bb5ba792",
+      "location": "com.linuxense.javadbf.DBFLockWriterTest(DBFLockWriterTest.java:58)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "7",
+      "cost": 9
+    },
+    {
+      "id": "483a1220a61ba09da53a46532b2b33b90d092a32ab14ea157d326db5dfbfd15a",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:467)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "4",
+      "cost": 1
+    },
+    {
+      "id": "488d1e702f60438dad941fb480ebd2f3b9905dc3f0e0b89d3f8861c2921c6d52",
+      "location": "com.linuxense.javadbf.testutils.DbfToTxtTest(DbfToTxtTest.java:100)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "11|14|19|23",
+      "cost": 16
+    },
+    {
+      "id": "48b05c6766a3d9cf31c7a3fa4c3e7edbcc95e38e9cc6dbf34a4f14820f155e25",
+      "location": "com.linuxense.javadbf.ReadDBFAssert(ReadDBFAssert.java:40)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "2",
+      "cost": 28
+    },
+    {
+      "id": "491b45856e51e80cdf33b46856c238dd3ea64c6838d7710d2020720dad75b101",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:164)",
+      "spec": "File_LengthOnDirectoryMonitor",
+      "assumed_location_id": "4|11|14",
+      "cost": 10
+    },
+    {
+      "id": "4ce9b7984ba837f7eca8f5c98932d1cb20c858679db4a0b6bf721fddab3f7aab",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:316)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "14",
+      "cost": 5
+    },
+    {
+      "id": "50deb5b1ae2f1fdf38f6e49c7a0b5d233771636fee260e89f087842cccce8077",
+      "location": "com.linuxense.javadbf.bug49.Bug49Test(Bug49Test.java:35)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "12",
+      "cost": 72
+    },
+    {
+      "id": "511e0e78bd08c8547d8dbc06548e994a98aacb6752615bab3617609ecac591e2",
+      "location": "com.linuxense.javadbf.bug56.Bug56Test(Bug56Test.java:39)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "14",
+      "cost": 3
+    },
+    {
+      "id": "52ba9d81937c2cc79511631266c07a9bad30c1738ec0759ff3e6bd1c961f451e",
+      "location": "org.apiguardian.api.API$Status(API.java:87)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "1",
+      "cost": 54
+    },
+    {
+      "id": "54330950e40e9a65a3194ecf5bdc51f1373299546371184d93f9a28156841c16",
+      "location": "com.linuxense.javadbf.bug64_excel_dbf.Bug64ExcelDBFTest(Bug64ExcelDBFTest.java:36)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "12",
+      "cost": 480
+    },
+    {
+      "id": "5490ae432fbeda3b4f985f62c200e2ea175267825813783a055ed09a1913e6a6",
+      "location": "com.linuxense.javadbf.bug49.Bug49Test(Bug49Test.java:33)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "10",
+      "cost": 6
+    },
+    {
+      "id": "561e4672e38a3b8bbed15d6226fb6e70d072680d93f037ef64fd8756df59138b",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:115)",
+      "spec": "System_NullArrayCopyMonitor",
+      "assumed_location_id": "4|5|7|8|10|11|13|17|19",
+      "cost": 737
+    },
+    {
+      "id": "563f5fc5493d91a552b73d0b8d2b7b2c88d9f73bdbe5f5fc912ddee81688f86a",
+      "location": "com.linuxense.javadbf.ReadDBFAssert(ReadDBFAssert.java:80)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "28",
+      "cost": 3
+    },
+    {
+      "id": "56c9bce0c8289553578debfc06d90a3ae6dc29837c49f4c142ef9f8baf403db8",
+      "location": "com.linuxense.javadbf.testutils.DbfToTxtTest(DbfToTxtTest.java:82)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "8|11|18|20",
+      "cost": 840
+    },
+    {
+      "id": "5a9e74685a45cc86df04540993a2ca058d4c49717411a08e3022257ce59eca10",
+      "location": "com.linuxense.javadbf.bug_dates.BugDatesTest(BugDatesTest.java:34)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "6",
+      "cost": 1
+    },
+    {
+      "id": "5ac7e6467bcd24e35ad6c6b16f45a5c5b40c22177d5d521a50a7f1de939bf7bc",
+      "location": "com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:75)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "7",
+      "cost": 9
+    },
+    {
+      "id": "5aeee79d1bb3fdac62e8a959cd0e1cae3f4a2bd331343eca6b080737e91b667f",
+      "location": "com.linuxense.javadbf.testutils.DbfToTxtTest(DbfToTxtTest.java:82)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "8|11|18|20",
+      "cost": 1008
+    },
+    {
+      "id": "5aeffaf5a7955533d593532ab610adb217b2de7b4a7be63bb4b237c8b501ac81",
+      "location": "com.linuxense.javadbf.bug34_char_encoding.Bug34CharacterEncodingTest(Bug34CharacterEncodingTest.java:50)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "15",
+      "cost": 2
+    },
+    {
+      "id": "5d6a180c2593c3aba47e4078c06ab8b567bc0926e8fc1c9c9a2c90744cf4a3d6",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:396)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "26",
+      "cost": 6
+    },
+    {
+      "id": "60a18f71e756e5ce6a7487e53380dc3ddca9f36e8ed3d95dc8b2e8dba23117ae",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:652)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "13|19",
+      "cost": 2
+    },
+    {
+      "id": "627a2e075e0b7aa427db084374306cbce68dfd641ae76c459f9bdf44f643c433",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:467)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "4",
+      "cost": 2
+    },
+    {
+      "id": "6370b1f2b0234a4387ed20c052fa08c72420417afece8ca01a828239c9bfab5b",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:82)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "24",
+      "cost": 4
+    },
+    {
+      "id": "6516dd2a7b31cd8d4e373c3a74d2c5c0aa61233aee0f126c4502d1244157cc0e",
+      "location": "com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:56)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "22",
+      "cost": 6
+    },
+    {
+      "id": "65d93d319daf55eb163f6b14e04695c66b7ec41ff36b71355cab7d6567c22065",
+      "location": "com.linuxense.javadbf.bug34_char_encoding.Bug34CharacterEncodingTest(Bug34CharacterEncodingTest.java:50)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "15",
+      "cost": 3
+    },
+    {
+      "id": "65fa02587bd3c6eadc53e50f6d76c43d8884cbbe3f416640a390d28cc000e5a5",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:239)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "11",
+      "cost": 4
+    },
+    {
+      "id": "670ef1beec3fed834503604bc55fcbda61e6f65a512dacafd180cebca13b0213",
+      "location": "com.linuxense.javadbf.DBFAlignment(DBFAlignment.java:26)",
+      "spec": "Enum_NoExtraWhiteSpaceMonitor",
+      "assumed_location_id": "3",
+      "cost": 1
+    },
+    {
+      "id": "6a66acf456519b59e4caceabfb72857442d5c802abb8df86cf165e4a7c0d5808",
+      "location": "com.linuxense.javadbf.EncodingTest(EncodingTest.java:267)",
+      "spec": "File_LengthOnDirectoryMonitor",
+      "assumed_location_id": "19",
+      "cost": 1
+    },
+    {
+      "id": "710b8f6a60176771c64c6b7a51752d064ae4b3c97342aa35d7abac6f15ff9eb5",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:322)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "28",
+      "cost": 1
+    },
+    {
+      "id": "73af324532e7f8e6d3c40d6401cb01580f9466636ce29bc5b9e6e629dbb71861",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:254)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "13|14|15|19|26",
+      "cost": 36
+    },
+    {
+      "id": "73fbdc72e3374842bb05120a9dbfb0a966408e72c5269bca04a087ace9070329",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:234)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "10",
+      "cost": 1
+    },
+    {
+      "id": "74468bf0ec457f0b02ad940706001f302b1b8eef30b2caf5bb771ea16ed7113a",
+      "location": "com.linuxense.javadbf.FixtureDBaseF5Test(FixtureDBaseF5Test.java:115)",
+      "spec": "InputStream_ManipulateAfterCloseMonitor",
+      "assumed_location_id": "15",
+      "cost": 1
+    },
+    {
+      "id": "751fe2feb466aab1a47087ba30f3677195de17571eb29263eee49f0df9c12a46",
+      "location": "com.linuxense.javadbf.DBFRow(DBFRow.java:109)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "11",
+      "cost": 5
+    },
+    {
+      "id": "782155f81e4c60c9ded3016a71ed152d78f183f4905ea44be265cbcb3fb30b87",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:492)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "5",
+      "cost": 1
+    },
+    {
+      "id": "78bc2d4c3bda8ab3c5bd337779aea3f6c71e85b36a2ab17a8511a10209daa972",
+      "location": "com.linuxense.javadbf.bug34_char_encoding.Bug34CharacterEncodingTest(Bug34CharacterEncodingTest.java:58)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "21",
+      "cost": 2
+    },
+    {
+      "id": "79d397e6d5187ad7b4c46ad5b5c76504defaaaab7c8707ede549de68e87ca582",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:82)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "24",
+      "cost": 1
+    },
+    {
+      "id": "7ab9c14ebe4fae9fcaf27a15c6cb0d4875f9a82a5182c1e538148c1d20b71f84",
+      "location": "com.linuxense.javadbf.EncodingTest(EncodingTest.java:154)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "26",
+      "cost": 2
+    },
+    {
+      "id": "7bcba223f143be0612c2bb71bd4f1ad98c1249bb6c8ee3ad00a38783b72e82b6",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:525)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "10",
+      "cost": 10
+    },
+    {
+      "id": "80785085a0a1b8eca3abc380c3fd6f15e095625d6280ac8a2cc09d451028f43b",
+      "location": "com.linuxense.javadbf.DBFRow(DBFRow.java:109)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "11",
+      "cost": 1
+    },
+    {
+      "id": "81205e01c38847d3e25c1faf5aaf004d4d8dec7dd53a12682a6aa489eb80b97c",
+      "location": "com.linuxense.javadbf.DBCDATASUSTest(DBCDATASUSTest.java:152)",
+      "spec": "System_NullArrayCopyMonitor",
+      "assumed_location_id": "2",
+      "cost": 1
+    },
+    {
+      "id": "81d91608b3a432c3b6c87ff8dbb81fd63ab022512bc582ad9fdafc50f56c5c66",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:652)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "13|19",
+      "cost": 2
+    },
+    {
+      "id": "8316cbda4e098929559d0303d0e7424e9dc9b54a5a61b5b4f8e1dd0d2bbadde2",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:361)",
+      "spec": "Closeable_MeaninglessCloseMonitor",
+      "assumed_location_id": "3|6|10|11|12|19",
+      "cost": 12
+    },
+    {
+      "id": "83d544d35a78f8f9665e9699d8bdc8e16c1410a03197c0b92107b884fec0b3ae",
+      "location": "com.linuxense.javadbf.DBFUtilsTest(DBFUtilsTest.java:223)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "40",
+      "cost": 33
+    },
+    {
+      "id": "85c14f9d511bba9453dbeaab4dd475f9fde67cd7d6e36edb3f5f404543bf24c0",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:258)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "27",
+      "cost": 1
+    },
+    {
+      "id": "85c813422d231674e5cffcf91175b6504157325aa075ab5a8020358575e26469",
+      "location": "com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:75)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "7",
+      "cost": 6
+    },
+    {
+      "id": "86070a267209cfd1e61531d311fe773588c940fce587e2e9bb391ccb4c925b92",
+      "location": "com.linuxense.javadbf.DBFRowTest(DBFRowTest.java:35)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "16",
+      "cost": 156
+    },
+    {
+      "id": "866bb828f1a70f573a158c2d1a81db95597e1952f9ab274a7001ec004580318d",
+      "location": "com.linuxense.javadbf.bug49.Bug49Test(Bug49Test.java:35)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "12",
+      "cost": 48
+    },
+    {
+      "id": "86a5c6c7989680bc709c2b5f12d69118a733cd2c9111f8333bf1565f620939a1",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:316)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "14",
+      "cost": 1
+    },
+    {
+      "id": "8787dbf4d98f8bd3bf1ada804ebebeb0eb8eb988e9feecb87ccc6bb976603cc2",
+      "location": "com.linuxense.javadbf.ReadDBFAssert(ReadDBFAssert.java:80)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "28",
+      "cost": 4
+    },
+    {
+      "id": "88d0b492132decb886656f9b5c998600366b4f58bfd69df05b17e6a414a6b342",
+      "location": "com.linuxense.javadbf.mocks.FailInputStream(FailInputStream.java:28)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "25",
+      "cost": 1
+    },
+    {
+      "id": "8976f9bccca677423825e7a20eff56d67e28860f404c43b9c2b907f0e87f14e1",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:328)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "18",
+      "cost": 2
+    },
+    {
+      "id": "8b0c28b9acfee846e1e5484f96390356fab146764dc7f5252c13bec151e05a15",
+      "location": "com.linuxense.javadbf.bug102.Bug102Test(Bug102Test.java:94)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "16",
+      "cost": 1584
+    },
+    {
+      "id": "8b2a55641958952958cc6caafb1b9ff0c87c846fd21929b070fdd437aeeab509",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:372)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "8|9|14|22",
+      "cost": 34
+    },
+    {
+      "id": "8bd81247a10c976f4030c23024804eeffb75a0200ed72c94e5ce7098d26466d6",
+      "location": "com.linuxense.javadbf.DBFUtilsTest(DBFUtilsTest.java:233)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "3",
+      "cost": 128
+    },
+    {
+      "id": "8e1e5c4beff07129e321db241f304360440bb5c7e2e2defc6a4860fc14f03bc8",
+      "location": "com.linuxense.javadbf.DBFDataType(DBFDataType.java:201)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "4",
+      "cost": 2
+    },
+    {
+      "id": "8ea49ff34e24c50e880267b7850b48c3423227028e47726fde269e3f8b29cbc6",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:328)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "18",
+      "cost": 10
+    },
+    {
+      "id": "8fac475335b5e90cfe937fa4a6742b3d44ef6f24c256c4b215bea39df4cc1ca5",
+      "location": "com.linuxense.javadbf.DBFHeader(DBFHeader.java:182)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "5|6|7|8|13|17|21|22",
+      "cost": 1353
+    },
+    {
+      "id": "90486ee96c7e88b600a42d86995b9ec152e18985c54861317bb1a3331c0de688",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:492)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "5",
+      "cost": 2
+    },
+    {
+      "id": "90b8f6a8d7209673c70b902a848b0b370ce0879e56d3df2b4e0cae0589f8dda2",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:367)",
+      "spec": "ByteArrayOutputStream_FlushBeforeRetrieveMonitor",
+      "assumed_location_id": "6|7|12|21",
+      "cost": 9
+    },
+    {
+      "id": "938378e9c649a5fe48d3d41c2b1b57ff4cb45300dbf639d70d02fc695fb24535",
+      "location": "com.linuxense.javadbf.DBFMemoFile(DBFMemoFile.java:68)",
+      "spec": "File_LengthOnDirectoryMonitor",
+      "assumed_location_id": "8|14",
+      "cost": 8
+    },
+    {
+      "id": "93cf0eb4ae595eb72d52aba4e7afa3447bb1ff05c49c124a107444a8c0586b8f",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:239)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "11",
+      "cost": 1
+    },
+    {
+      "id": "94b92e7f9f27a03b772d4e5fc86f360fa583dbaee7234fe49bb3537839cba11a",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:193)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "24",
+      "cost": 6
+    },
+    {
+      "id": "956475dd47fdb90048964053da30127901e270e959cd4620a727319d9a498a4c",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:239)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "11",
+      "cost": 3
+    },
+    {
+      "id": "9663a09c114d39d154953a5b68d202ea029d0131bf0fa06ba6418478756fb9bd",
+      "location": "com.linuxense.javadbf.DBFUtilsTest(DBFUtilsTest.java:235)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "4",
+      "cost": 2
+    },
+    {
+      "id": "974b233b94e934c5a9125363f0848b5ae988b9fa2b2605a527fbe3e95bcb1b78",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:267)",
+      "spec": "Map_ItselfAsKeyMonitor",
+      "assumed_location_id": "6|7|9|14|18|23",
+      "cost": 1265
+    },
+    {
+      "id": "9769279e57340d51871224b04cc28a8fb7a7ca840635f5dbda9773f7fe3fb673",
+      "location": "com.linuxense.javadbf.DBFMemoFile(DBFMemoFile.java:73)",
+      "spec": "InputStream_UnmarkedResetMonitor",
+      "assumed_location_id": "4|11|16",
+      "cost": 495
+    },
+    {
+      "id": "97ccb2f3922f05e425817cbc5076a716edfc14ef0d037ccd0bc0fff7dd50f79b",
+      "location": "com.linuxense.javadbf.ReadDBFAssert(ReadDBFAssert.java:40)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "2",
+      "cost": 21
+    },
+    {
+      "id": "9a5c2da70f1131bf332d1e3b272509f2e9c8169509fa9658c35c1bde80263ad1",
+      "location": "com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test(Bug94ErrorF5Test.java:50)",
+      "spec": "InputStream_MarkAfterCloseMonitor",
+      "assumed_location_id": "13",
+      "cost": 1
+    },
+    {
+      "id": "9bd0a5ddb2c744ba359aefc6039f20b7cc6491ad0d5aca0f7f6af624e6bdd2e8",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:477)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "8|9|10|12|13",
+      "cost": 675
+    },
+    {
+      "id": "9e46bdeb568719cf170567b2410921570474e8218c2539d497dbff1677bc3516",
+      "location": "com.linuxense.javadbf.testutils.DbfToTxtTest(DbfToTxtTest.java:100)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "11|14|19|23",
+      "cost": 12
+    },
+    {
+      "id": "9f8a3a5dbef9ddad954aa243eec6a222b4a32f9e50752e9164d3f02c475fb9fc",
+      "location": "com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test(Bug94ErrorF5Test.java:36)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "15",
+      "cost": 1
+    },
+    {
+      "id": "a1baa3100e89e942156c87979b546be72c6f301f170b92fb70b897134529488b",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:193)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "24",
+      "cost": 4
+    },
+    {
+      "id": "a20528325d45271526dbb6a931641b7925c277cc5961444b5cbc509b025f70f6",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:467)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "4",
+      "cost": 3
+    },
+    {
+      "id": "a22fa9e2ceca141aa6b252985366696ebda24e77d48fcc921cdde77c74fc9b61",
+      "location": "com.linuxense.javadbf.FixtureDBaseF5Test(FixtureDBaseF5Test.java:115)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "15",
+      "cost": 1
+    },
+    {
+      "id": "a2f2bf4b827763eae231e9e00cd9286a33c22b99afae939924a81b975126ff33",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:254)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "13|14|15|19|26",
+      "cost": 36
+    },
+    {
+      "id": "aa7578436c9e3671a546c032b607e5812ce190cc1d459d34f504ff5308bd4ca6",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:328)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "18",
+      "cost": 8
+    },
+    {
+      "id": "ad1611fde07fb12ded79058721ada543ea156a4d909fc734ae6cd4738340979a",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:365)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "8|10",
+      "cost": 26
+    },
+    {
+      "id": "ad4c524b38aa05c8e40de569ba5328b6b60599976bf71644f7023c2a03385ce4",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:293)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "16",
+      "cost": 1
+    },
+    {
+      "id": "ae4d0cfec42ca8c002771065cada7e5d3e6ec437a2a721bd1b75f17059b413e1",
+      "location": "com.linuxense.javadbf.DBFRow(DBFRow.java:51)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "15",
+      "cost": 2
+    },
+    {
+      "id": "b0b52b29311aaeb6f6e67b683a2768d9a66e0b6479a37a575f78d8a5a7e64eaa",
+      "location": "com.linuxense.javadbf.bug56.Bug56Test(Bug56Test.java:33)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "7",
+      "cost": 6
+    },
+    {
+      "id": "b0edcea0f0e88a23a5fee0a52f43b6fe510b7a95acab38bcfa737feba38f6732",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:301)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "14",
+      "cost": 5
+    },
+    {
+      "id": "b158fa2e20c528ee64ac3187701e907b9b98a474e6a9f106d34f42d9b749a0e2",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:310)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "17",
+      "cost": 5
+    },
+    {
+      "id": "b279caa910cbbc57082b14bc84c33031ecec0ca5141433ff29b0b16f2cec2732",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:322)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "28",
+      "cost": 5
+    },
+    {
+      "id": "b303545e24bbee729d29beef47f92fa1217253b036e589458d21a700e15294d8",
+      "location": "com.linuxense.javadbf.DBFHeader(DBFHeader.java:144)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "4|29",
+      "cost": 322
+    },
+    {
+      "id": "b4e9a543b185accf5fc24e049bc1bb3934c8c30c1fdfa5775eae1b691ffd35a8",
+      "location": "com.linuxense.javadbf.bug102.Bug102Test(Bug102Test.java:91)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "15",
+      "cost": 36
+    },
+    {
+      "id": "b56e3fe4719ff1a06e2be8dafcb1274c6ee52f9932959ada945099ae9092001d",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:301)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "14",
+      "cost": 4
+    },
+    {
+      "id": "b578f4b05e8f557fc0a0ef5e286e55139400d9926df5dee18c418ae4052909ee",
+      "location": "com.linuxense.javadbf.DBFRowTest(DBFRowTest.java:35)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "16",
+      "cost": 104
+    },
+    {
+      "id": "b7396dfde10aa4794598ab03150a0964571a73016c464242a79be40cf3726a81",
+      "location": "com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest(Bug33CorruptedSyncModeTest.java:64)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "16",
+      "cost": 1
+    },
+    {
+      "id": "b79db058d76a5085d4f15de971917d147478209dd6aeed0ee4529f55562ff864",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:310)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "17",
+      "cost": 4
+    },
+    {
+      "id": "ba711e5d599a2a2b3b83a4209968fab418bee934e2f819c5b79f50a3accca913",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:384)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "12",
+      "cost": 9
+    },
+    {
+      "id": "bae5a2a2bdbfc85eafe38de1ece4ecd69b857bb21fc740262b600e8a319479ee",
+      "location": "com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test(Bug94ErrorF5Test.java:50)",
+      "spec": "InputStream_ManipulateAfterCloseMonitor",
+      "assumed_location_id": "13",
+      "cost": 1
+    },
+    {
+      "id": "bb9e6613e2cca09e8cf5731e54773d5cc0aff3a4d06e3d5b73db65fcd2eab094",
+      "location": "com.linuxense.javadbf.DBFDataType(DBFDataType.java:201)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "4",
+      "cost": 3
+    },
+    {
+      "id": "bcce8fe0a60ad5bbfd6ce8f31c5258e224a5dc1b6282980257460ffcf9e7b2f4",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:289)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "15",
+      "cost": 2
+    },
+    {
+      "id": "becb765c995a0eba010e9333bb6fc8ff7b08987d50a5dfb3ced161fffbcce75e",
+      "location": "com.linuxense.javadbf.bug102.Bug102Test(Bug102Test.java:91)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "15",
+      "cost": 54
+    },
+    {
+      "id": "bf94f09c37aeba36e6355ccd498b2ae48b7a1783270aff322c037f571f5b96e2",
+      "location": "com.linuxense.javadbf.bug102.Bug102Test(Bug102Test.java:94)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "16",
+      "cost": 1188
+    },
+    {
+      "id": "c0be58fd8222cc562a1f5dcb06657335e5117b702d209fb8cc5c9840415bdfe1",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:372)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "8|9|10|14|19|22",
+      "cost": 114
+    },
+    {
+      "id": "c281f83a065ed41aace5bc5fbb2f48cede95fce12941cf44178524e5f17665cc",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:372)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "8|9|10|14|19|22",
+      "cost": 91
+    },
+    {
+      "id": "c4003b0d8e980dd2b93fb318846ed804aa1c3634aa873b0c7ec23622ead8d1ad",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:379)",
+      "spec": "System_NullArrayCopyMonitor",
+      "assumed_location_id": "11",
+      "cost": 9
+    },
+    {
+      "id": "c7af121bc8c883f55f85b325140984986c9dc8406d85569f79f738c9665e47b4",
+      "location": "com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test(Bug94ErrorF5Test.java:50)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "13",
+      "cost": 1
+    },
+    {
+      "id": "c9e0893d7303769de60f6d2abdee92cfd53d62e72970984114ca7d52622fbaf5",
+      "location": "com.linuxense.javadbf.FixtureDBaseF5Test(FixtureDBaseF5Test.java:115)",
+      "spec": "InputStream_MarkAfterCloseMonitor",
+      "assumed_location_id": "15",
+      "cost": 1
+    },
+    {
+      "id": "ca245004aee50ee850b1cd304db86889f960227d148002ff87dec95a27480471",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:229)",
+      "spec": "System_NullArrayCopyMonitor",
+      "assumed_location_id": "9|10|11|13|16|18|23|25",
+      "cost": 162
+    },
+    {
+      "id": "cb0270f5f97194f6444e86d76ba644608a2f1f641ed5604cf1618a74de37e1ff",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:402)",
+      "spec": "File_LengthOnDirectoryMonitor",
+      "assumed_location_id": "2|9|15",
+      "cost": 12
+    },
+    {
+      "id": "cb9eb7f42f5466b6ff1a9df419e5b68c804a72b239e2257bbfc8c63bb8bfb135",
+      "location": "com.linuxense.javadbf.bug56.Bug56Test(Bug56Test.java:39)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "14",
+      "cost": 2
+    },
+    {
+      "id": "ccdffe29d8c83ce297d9ef1bc3024b03e7d80f2f4aea3457ffe322af54e52748",
+      "location": "com.linuxense.javadbf.DBFHeader(DBFHeader.java:159)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "4|5|6|7|12|16|20|21",
+      "cost": 1037
+    },
+    {
+      "id": "cf20b46ea13c2fc509e8cdafc65bb8df761ad1b62cc680c18f382b20cca300bb",
+      "location": "com.linuxense.javadbf.bug_dates.BugDatesTest(BugDatesTest.java:39)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "16",
+      "cost": 1
+    },
+    {
+      "id": "cf2bda76359e25044928c6c7c41f1f901d2eb2d35637b12d34214b4325184774",
+      "location": "com.linuxense.javadbf.DBFHeader(DBFHeader.java:178)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "5|23",
+      "cost": 6
+    },
+    {
+      "id": "d00ffd4091398ec10f4732aba594e2a0055bcd7c3ae85cdbf74b91f4f3675ed0",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:349)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "8|9|24",
+      "cost": 1969
+    },
+    {
+      "id": "d19f3721acd27ce57fdc4aa4f2dd38442bdfa03bad0a0458d929b106165818f3",
+      "location": "com.linuxense.javadbf.DBFRow(DBFRow.java:39)",
+      "spec": "Arrays_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "9|10|11|13|14|15",
+      "cost": 501
+    },
+    {
+      "id": "d2977f2914f388cdf5d91af81589966fe4e8099f78d43e957d2942ed85a210ea",
+      "location": "com.linuxense.javadbf.bug49.Bug49Test(Bug49Test.java:33)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "10",
+      "cost": 9
+    },
+    {
+      "id": "d4f49f54c09e619962d235a49f40df5a3f9f6ca359984d06b50a0bfa7eaeb46e",
+      "location": "com.linuxense.javadbf.DBFLockWriterTest(DBFLockWriterTest.java:39)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "22",
+      "cost": 6
+    },
+    {
+      "id": "d599aa67bf32db18e998495adeb2e4013c5c4478b5fc310403d69f7eb2cf1359",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:445)",
+      "spec": "System_NullArrayCopyMonitor",
+      "assumed_location_id": "6|7|8|9|12|13|16|17",
+      "cost": 225
+    },
+    {
+      "id": "d6cba5b21a1cdc0e5e54ec2a1bb4547c87103170ec6b9e5aabeb7ae2666cd244",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:193)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "24",
+      "cost": 2
+    },
+    {
+      "id": "dabcf1105b389bb6be68ad851a9706fa96bbeb5ad85c75d67f3e7527c0afc10a",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:489)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "11",
+      "cost": 1
+    },
+    {
+      "id": "dd00b465755567f65b6b44271a24c0ded2489c9c7e711c4ea09df8c5b7d5709d",
+      "location": "com.linuxense.javadbf.DBFExploderInputStream(DBFExploderInputStream.java:67)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "13",
+      "cost": 23913
+    },
+    {
+      "id": "ddb68451e246b2e67fd6144596756908cc270baefd62c3fe0fafb3c3e61307d1",
+      "location": "com.linuxense.javadbf.DBFLockWriterTest(DBFLockWriterTest.java:39)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "22",
+      "cost": 9
+    },
+    {
+      "id": "dea695ef07fd1b2997bb2f8a93db17c9bd4c7067d805de8cc4aebecb0123d08d",
+      "location": "com.linuxense.javadbf.bug56.Bug56Test(Bug56Test.java:33)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "7",
+      "cost": 5
+    },
+    {
+      "id": "deed23cd564f260dd03c31e57be6e46da8f3d9e2374e4d32d6025f1a4644cf52",
+      "location": "com.linuxense.javadbf.DBFLockWriterTest(DBFLockWriterTest.java:58)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "7",
+      "cost": 6
+    },
+    {
+      "id": "df439332d2eef37468841dbde01a1c60796808b4a37f82d47836132f51f7e62d",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:382)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "9",
+      "cost": 1
+    },
+    {
+      "id": "e07f441b448b6c219d294eba944d0afee5e4a0648f19dd01e538aa2c9124873a",
+      "location": "com.linuxense.javadbf.bug56.Bug56Test(Bug56Test.java:36)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "9",
+      "cost": 104
+    },
+    {
+      "id": "e324f1b04b3f423da34acc57215ee3538ce49026756de3e6c24296ae3547caf0",
+      "location": "com.linuxense.javadbf.bug46_zero_field_count.ZeroFieldCountTest(ZeroFieldCountTest.java:29)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "7",
+      "cost": 3
+    },
+    {
+      "id": "e3429a011323334961fef61031a9f4b3cfc0f3d83c8d65b4a00eab35384147fe",
+      "location": "com.linuxense.javadbf.DBFRow(DBFRow.java:109)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "11",
+      "cost": 4
+    },
+    {
+      "id": "e578f82d25b137ce08ab9091e80809c728e2bb11d36238f9fdf35e258ff186b6",
+      "location": "com.linuxense.javadbf.bug64_excel_dbf.Bug64ExcelDBFTest(Bug64ExcelDBFTest.java:36)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "12",
+      "cost": 320
+    },
+    {
+      "id": "e623d754be72ca0f3becedcae5ee56a0b1ba5bffb968d655e69d3ec9b5c0363f",
+      "location": "com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:56)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "22",
+      "cost": 9
+    },
+    {
+      "id": "e7bf2f3bf112421fe9aea0d3cc0b14b970b647ca8c91a0c9832a321bbe0b1ff0",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:492)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "5",
+      "cost": 3
+    },
+    {
+      "id": "ee70a36f0a81c0f3969db7de07342b6ade8eba34db20ce62603992cd66e5da60",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:396)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "26",
+      "cost": 1
+    },
+    {
+      "id": "eeb95ee8a492653208a38865909a8ef4b7592ea1fdc90bf6c275ed8f3678f000",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:222)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "6",
+      "cost": 1
+    },
+    {
+      "id": "f2f764f3958c2e00a66c9af52b0cd578dca85d5b57d21c4a78b56bb9a533e897",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:444)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "6",
+      "cost": 6
+    },
+    {
+      "id": "f3c3ee4ddfe761957848afea83c722c192abaddcdc76ea0cd7f70301e32ae768",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:225)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "12",
+      "cost": 2
+    },
+    {
+      "id": "f71b85db55d9c9a7d767e3a38af2ce206e810e3928c1ede6061ef02036440096",
+      "location": "com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:79)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "16",
+      "cost": 1
+    },
+    {
+      "id": "f7857404bc6b0811a42386351f461795235a609ce29e1832e2e9ff76a056d055",
+      "location": "com.linuxense.javadbf.DBFUtilsTest(DBFUtilsTest.java:223)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "40",
+      "cost": 16
+    },
+    {
+      "id": "f89c5511849376fd107727da9b1ceee34a33d4a2d35c1e8575d1bd4907fa3cf2",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:310)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "17",
+      "cost": 1
+    },
+    {
+      "id": "f901bc26d79df103987d930f3b14fb78c3fe23057ae363070ad011f569d5a4a1",
+      "location": "com.linuxense.javadbf.DBFWriter(DBFWriter.java:351)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "5|10|19|20",
+      "cost": 34
+    }
+  ]
+}

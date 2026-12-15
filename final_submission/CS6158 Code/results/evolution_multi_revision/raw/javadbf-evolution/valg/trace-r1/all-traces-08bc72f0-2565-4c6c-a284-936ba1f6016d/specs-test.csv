@@ -1,0 +1,8 @@
+0 {com.linuxense.javadbf.DBFMemoFileTest.testMemo83(DBFMemoFileTest.java:31)=6, com.linuxense.javadbf.DBFMemoFileTest.testMemoFPT(DBFMemoFileTest.java:105)=6, com.linuxense.javadbf.DBFMemoFileTest.testMemo8b(DBFMemoFileTest.java:59)=6, com.linuxense.javadbf.DBFMemoFileTest.testMemoBinary(DBFMemoFileTest.java:86)=6}
+1 {com.linuxense.javadbf.DBFMemoFileTest.testMemoBinary(DBFMemoFileTest.java:86)=1}
+2 {com.linuxense.javadbf.DBFMemoFileTest.testMemoFPT(DBFMemoFileTest.java:105)=1}
+3 {com.linuxense.javadbf.DBFMemoFileTest.testMemo8b(DBFMemoFileTest.java:59)=1}
+5 {com.linuxense.javadbf.DBFMemoFileTest.testMemoBinary(DBFMemoFileTest.java:86)=1}
+6 {=1}
+7 {com.linuxense.javadbf.DBFMemoFileTest.testMemoBinary(DBFMemoFileTest.java:86)=1}
+OK

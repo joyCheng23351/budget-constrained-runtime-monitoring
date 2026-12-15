@@ -1,0 +1,7 @@
+0 {Appendable_ThreadSafeMonitor=770}
+1 {Closeable_MultipleCloseMonitor=3}
+2 {System_NullArrayCopyMonitor=1}
+3 {Serializable_NoArgConstructorMonitor=1}
+4 {Map_ItselfAsKeyMonitor=1}
+5 {Map_ItselfAsValueMonitor=1}
+OK

@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "config_id": "almson-refcount__learned_value__20__0",
+  "project": "almson-refcount",
+  "algorithm": "learned_value",
+  "budget_pct": 20,
+  "trial": 0,
+  "seed": 42,
+  "history_sha256": "300351754f9c3584eed0f821bcf9cdaa6c8f4551ba01524cb39bb4ab9fa9e59c",
+  "proxy_cost": 42,
+  "proxy_total": 213,
+  "mapping_status": "unverified",
+  "selected_ids": [
+    "07b3c5022f1c5a57650f23d723b0704ba0042d161fa201d3f2920874d057a20c",
+    "089ffcece88e8ed430c58b9a2a07280210fc69b7b86508b2b707e5489559fa8d",
+    "08fc8eacdbba1f5e973534e5477eb758fc3be4726eb3994c5c692f5762ff092f",
+    "0f567db87143fcbe80f1551a495d6806cbe73faea3a0da74c976340393417049",
+    "1610ad45596f0d82728e36d5f189763ae3cf7245a81984c2a988a39fcba16596",
+    "2a5c36031f5eb568a656511fe86ef078cc9b4e9b1445a5621644b56f50c5b28f",
+    "2dc8f8bf34061def0dd5c7d58c32b4d1b5628cd7534d8504e705d4e5666a2d73",
+    "31d9e2ad7672e0a273e5d56a0d949a2a8e13f87215bf379fa1476922dbcabcde",
+    "3668bcb275f1f57216aee7e7d3545cb6c88a862e156e10083ca10a6a03d9b607",
+    "3ad6b799bd55f43d5fe98b690c225c3d8c5b25a9a16a19c3f8a64720a0b648fb",
+    "3d6b070349e4d092519fe2f81a440fdb83e744401f8f0856748fc66f24275f5d",
+    "47b3a67641a44cd7eeb258b12d675ff076bafa0d9974dad5879c212e51e5ef3c",
+    "6a336b094d189d560cc2795056546e56b41934cebe0cdfe7efd5fe2e2a434ca1",
+    "75bc369426e046460e0b9f28bd6cc82a52396f532a12f0a44f3278bb9a46de81",
+    "7fecc7dcf55e6bbaf63be7f37de534af46ade941018e41409bdf7d954f2fc2e1",
+    "82866ecaf7258e56c56cb1801a0492d87ec26964215e6351be792671a76f961d",
+    "834b744ecd9485519ffe72b23fc6b5877f188e89fa7a2e0510035a8da4aa9e96",
+    "8a6e9c61d6ed41fa4372ebddeec9c95b67b5650723d1a5a2aab414f14fedc007",
+    "9aac798555302ae52688b860c6db61a5a27f5aef71bfb5e6314a766af01b03df",
+    "9c2139577e051c46ee1c6ba58c5ebaccdf499eafb09d751b300b0bc83b860daf",
+    "a0329fbe2699b10424dd529f7091fef7617864467a2f9a98fdcabaacd3c5132d",
+    "a5780a04c658ee65c868d212c7946ba9c6527a8069899e5e47d97fe9ce81479e",
+    "a9717686d7db02c0b8ac820b276419e431a1d8b512002b42193196390d5065cd",
+    "aba01fdfbc0a75fdfd419366f8f038b4e199fbb6633fb7074258621333177f1c",
+    "bd6c69e88f913203233fbb327f747b1c00799edd34624c31be36327a9938389e",
+    "bf6a9c8658775c80807ebc77b30830d9d410620cda3fabb34c766adb7b48da04",
+    "cd6ad960a9cca3a4adb3fb341ad267e94deec442ba2358cedd77ba5fdd0fe2bf",
+    "d3157d8f498dab4a5e8491edfc6a7a12d88292d16a0d12bf317a153b0f6821a7",
+    "d5192d0c76cdfa18b63e91f1e6a5e20f3eb88e6ea75e792db1698bf627ca2cec",
+    "db0429aab594b63b0e4d100ebf3b83d7d5839f40fa6267b1f717184fc862e786",
+    "dd5a1757f0509a38951afd1ed68b57d35f0b5fa6d828c2bcb7df69179dabce9a",
+    "e6d7601a8e8d87048f1bae08c84ba3102cdf79a1a8c0c7cc88be0240000cb738",
+    "ec40005df25ca6a02e802ea1aed0929a85dfa8d5580dc877551531d5260ca848",
+    "efb94da98f91b88ff1355b71ace5d22a1f24053157eabfff2ad9e711dcea375c",
+    "f37135bda0ec4a88a879faa435c301baccb8a61cb54d7a24777db9696cc953d2",
+    "f41aacb1d356ea4e1a24d9e6297b7e24bec01897926f753d60b9918f9298f698",
+    "fc24368247ac09cc250c9e06cc6028a80783ff46f7c9596abfb49dbdf714a0d0"
+  ],
+  "selected_candidates": [
+    {
+      "id": "07b3c5022f1c5a57650f23d723b0704ba0042d161fa201d3f2920874d057a20c",
+      "location": "net.almson.object.ResourceLeakDetector(ResourceLeakDetector.java:310)",
+      "spec": "Set_ItselfAsElementMonitor",
+      "assumed_location_id": "24",
+      "cost": 1
+    },
+    {
+      "id": "089ffcece88e8ed430c58b9a2a07280210fc69b7b86508b2b707e5489559fa8d",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:278)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "28",
+      "cost": 1
+    },
+    {
+      "id": "08fc8eacdbba1f5e973534e5477eb758fc3be4726eb3994c5c692f5762ff092f",
+      "location": "net.almson.object.ResourceLeakDetectorTest(ResourceLeakDetectorTest.java:56)",
+      "spec": "Thread_StartOnceMonitor",
+      "assumed_location_id": "36",
+      "cost": 1
+    },
+    {
+      "id": "0f567db87143fcbe80f1551a495d6806cbe73faea3a0da74c976340393417049",
+      "location": "org.slf4j.LoggerFactory(LoggerFactory.java:191)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "10",
+      "cost": 2
+    },
+    {
+      "id": "1610ad45596f0d82728e36d5f189763ae3cf7245a81984c2a988a39fcba16596",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:268)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "25",
+      "cost": 1
+    },
+    {
+      "id": "2a5c36031f5eb568a656511fe86ef078cc9b4e9b1445a5621644b56f50c5b28f",
+      "location": "org.slf4j.impl.OutputChoice$OutputChoiceType(OutputChoice.java:14)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "8",
+      "cost": 1
+    },
+    {
+      "id": "2dc8f8bf34061def0dd5c7d58c32b4d1b5628cd7534d8504e705d4e5666a2d73",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:278)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "28",
+      "cost": 1
+    },
+    {
+      "id": "31d9e2ad7672e0a273e5d56a0d949a2a8e13f87215bf379fa1476922dbcabcde",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:270)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "27",
+      "cost": 1
+    },
+    {
+      "id": "3668bcb275f1f57216aee7e7d3545cb6c88a862e156e10083ca10a6a03d9b607",
+      "location": "org.slf4j.helpers.MarkerIgnoringBase(MarkerIgnoringBase.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "6",
+      "cost": 1
+    },
+    {
+      "id": "3ad6b799bd55f43d5fe98b690c225c3d8c5b25a9a16a19c3f8a64720a0b648fb",
+      "location": "org.slf4j.helpers.SubstituteLoggerFactory(SubstituteLoggerFactory.java:65)",
+      "spec": "Map_CollectionViewAddMonitor",
+      "assumed_location_id": "9",
+      "cost": 1
+    },
+    {
+      "id": "3d6b070349e4d092519fe2f81a440fdb83e744401f8f0856748fc66f24275f5d",
+      "location": "net.almson.object.ResourceLeakDetectorTest$2(ResourceLeakDetectorTest.java:46)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "37",
+      "cost": 1
+    },
+    {
+      "id": "47b3a67641a44cd7eeb258b12d675ff076bafa0d9974dad5879c212e51e5ef3c",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:293)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "31",
+      "cost": 1
+    },
+    {
+      "id": "6a336b094d189d560cc2795056546e56b41934cebe0cdfe7efd5fe2e2a434ca1",
+      "location": "net.almson.object.ResourceLeakDetector(ResourceLeakDetector.java:298)",
+      "spec": "Collection_UnsafeIteratorMonitor",
+      "assumed_location_id": "35",
+      "cost": 1
+    },
+    {
+      "id": "75bc369426e046460e0b9f28bd6cc82a52396f532a12f0a44f3278bb9a46de81",
+      "location": "org.slf4j.helpers.SubstituteLoggerFactory(SubstituteLoggerFactory.java:65)",
+      "spec": "Map_UnsafeIteratorMonitor",
+      "assumed_location_id": "9",
+      "cost": 1
+    },
+    {
+      "id": "7fecc7dcf55e6bbaf63be7f37de534af46ade941018e41409bdf7d954f2fc2e1",
+      "location": "org.slf4j.helpers.SubstituteLoggerFactory(SubstituteLoggerFactory.java:77)",
+      "spec": "Map_UnsafeIteratorMonitor",
+      "assumed_location_id": "11",
+      "cost": 1
+    },
+    {
+      "id": "82866ecaf7258e56c56cb1801a0492d87ec26964215e6351be792671a76f961d",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:147)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "7",
+      "cost": 1
+    },
+    {
+      "id": "834b744ecd9485519ffe72b23fc6b5877f188e89fa7a2e0510035a8da4aa9e96",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:281)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "29",
+      "cost": 1
+    },
+    {
+      "id": "8a6e9c61d6ed41fa4372ebddeec9c95b67b5650723d1a5a2aab414f14fedc007",
+      "location": "org.slf4j.helpers.NamedLoggerBase(NamedLoggerBase.java:0)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "5",
+      "cost": 1
+    },
+    {
+      "id": "9aac798555302ae52688b860c6db61a5a27f5aef71bfb5e6314a766af01b03df",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:281)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "29",
+      "cost": 1
+    },
+    {
+      "id": "9c2139577e051c46ee1c6ba58c5ebaccdf499eafb09d751b300b0bc83b860daf",
+      "location": "net.almson.object.ResourceLeakDetector(ResourceLeakDetector.java:296)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "33",
+      "cost": 1
+    },
+    {
+      "id": "a0329fbe2699b10424dd529f7091fef7617864467a2f9a98fdcabaacd3c5132d",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:270)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "27",
+      "cost": 1
+    },
+    {
+      "id": "a5780a04c658ee65c868d212c7946ba9c6527a8069899e5e47d97fe9ce81479e",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:269)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "26",
+      "cost": 1
+    },
+    {
+      "id": "a9717686d7db02c0b8ac820b276419e431a1d8b512002b42193196390d5065cd",
+      "location": "net.almson.object.ResourceLeakDetector$Level(ResourceLeakDetector.java:68)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "13",
+      "cost": 1
+    },
+    {
+      "id": "aba01fdfbc0a75fdfd419366f8f038b4e199fbb6633fb7074258621333177f1c",
+      "location": "net.almson.object.ResourceReference$Trace(ResourceReference.java:341)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "21",
+      "cost": 1
+    },
+    {
+      "id": "bd6c69e88f913203233fbb327f747b1c00799edd34624c31be36327a9938389e",
+      "location": "net.almson.object.ResourceLeakDetector(ResourceLeakDetector.java:286)",
+      "spec": "Iterator_RemoveOnceMonitor",
+      "assumed_location_id": "22",
+      "cost": 1
+    },
+    {
+      "id": "bf6a9c8658775c80807ebc77b30830d9d410620cda3fabb34c766adb7b48da04",
+      "location": "org.slf4j.LoggerFactory(LoggerFactory.java:312)",
+      "spec": "Set_ItselfAsElementMonitor",
+      "assumed_location_id": "4",
+      "cost": 1
+    },
+    {
+      "id": "cd6ad960a9cca3a4adb3fb341ad267e94deec442ba2358cedd77ba5fdd0fe2bf",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:293)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "31",
+      "cost": 1
+    },
+    {
+      "id": "d3157d8f498dab4a5e8491edfc6a7a12d88292d16a0d12bf317a153b0f6821a7",
+      "location": "org.slf4j.LoggerFactory(LoggerFactory.java:191)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "10",
+      "cost": 1
+    },
+    {
+      "id": "d5192d0c76cdfa18b63e91f1e6a5e20f3eb88e6ea75e792db1698bf627ca2cec",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:318)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "32",
+      "cost": 1
+    },
+    {
+      "id": "db0429aab594b63b0e4d100ebf3b83d7d5839f40fa6267b1f717184fc862e786",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:268)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "25",
+      "cost": 1
+    },
+    {
+      "id": "dd5a1757f0509a38951afd1ed68b57d35f0b5fa6d828c2bcb7df69179dabce9a",
+      "location": "net.almson.object.ResourceLeakDetector(ResourceLeakDetector.java:297)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "34",
+      "cost": 2
+    },
+    {
+      "id": "e6d7601a8e8d87048f1bae08c84ba3102cdf79a1a8c0c7cc88be0240000cb738",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:269)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "26",
+      "cost": 1
+    },
+    {
+      "id": "ec40005df25ca6a02e802ea1aed0929a85dfa8d5580dc877551531d5260ca848",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:289)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "30",
+      "cost": 2
+    },
+    {
+      "id": "efb94da98f91b88ff1355b71ace5d22a1f24053157eabfff2ad9e711dcea375c",
+      "location": "org.slf4j.impl.SimpleLogger(SimpleLogger.java:289)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "30",
+      "cost": 2
+    },
+    {
+      "id": "f37135bda0ec4a88a879faa435c301baccb8a61cb54d7a24777db9696cc953d2",
+      "location": "net.almson.object.ResourceLeakDetectorTest$4(ResourceLeakDetectorTest.java:0)",
+      "spec": "Runnable_OverrideRunMonitor",
+      "assumed_location_id": "1",
+      "cost": 1
+    },
+    {
+      "id": "f41aacb1d356ea4e1a24d9e6297b7e24bec01897926f753d60b9918f9298f698",
+      "location": "net.almson.object.ResourceLeakDetector(ResourceLeakDetector.java:297)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "34",
+      "cost": 2
+    },
+    {
+      "id": "fc24368247ac09cc250c9e06cc6028a80783ff46f7c9596abfb49dbdf714a0d0",
+      "location": "net.almson.object.ResourceReference$Trace(ResourceReference.java:341)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "21",
+      "cost": 1
+    }
+  ]
+}

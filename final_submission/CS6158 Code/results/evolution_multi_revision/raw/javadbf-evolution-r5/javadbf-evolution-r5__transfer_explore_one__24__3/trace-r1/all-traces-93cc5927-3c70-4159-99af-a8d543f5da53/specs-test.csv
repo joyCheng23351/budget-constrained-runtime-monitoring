@@ -1,0 +1,17 @@
+0 {com.linuxense.javadbf.DBFWriterStreamTest.testCheckNumericType(DBFWriterStreamTest.java:89)=1}
+1 {com.linuxense.javadbf.DBFWriterStreamTest.testAllDataTypes(DBFWriterStreamTest.java:16)=2}
+2 {com.linuxense.javadbf.DBFWriterStreamTest.testCheckDateType(DBFWriterStreamTest.java:105)=1}
+3 {com.linuxense.javadbf.DBFWriterStreamTest.testFieldsCannotSetTwice(DBFWriterStreamTest.java:29)=1}
+4 {com.linuxense.javadbf.DBFWriterStreamTest.testFieldsSetBeforeRecordData(DBFWriterStreamTest.java:58)=1}
+5 {com.linuxense.javadbf.DBFWriterStreamTest.testFieldsCannotContainNull(DBFWriterStreamTest.java:51)=1}
+6 {com.linuxense.javadbf.DBFWriterStreamTest.testFieldsValuesNotNull(DBFWriterStreamTest.java:65)=1}
+7 {com.linuxense.javadbf.DBFWriterStreamTest.testCheckCharacterType(DBFWriterStreamTest.java:81)=1}
+8 {com.linuxense.javadbf.DBFWriterStreamTest.testCheckFloatingPointType(DBFWriterStreamTest.java:97)=1}
+9 {com.linuxense.javadbf.DBFWriterStreamTest.testFieldsCannotBeEmpty(DBFWriterStreamTest.java:44)=1}
+10 {com.linuxense.javadbf.DBFWriterStreamTest.testRecordLengthMustMastFieldLength(DBFWriterStreamTest.java:73)=1}
+11 {com.linuxense.javadbf.DBFWriterStreamTest.testFieldsCannotBeNull(DBFWriterStreamTest.java:37)=1}
+12 {com.linuxense.javadbf.DBFWriterStreamTest.testCheckBooleanType(DBFWriterStreamTest.java:113)=1}
+13 {com.linuxense.javadbf.DBFWriterStreamTest.testFieldsLengthSameAsHeaders(DBFWriterStreamTest.java:121)=1}
+15 {com.linuxense.javadbf.DBFWriterStreamTest.testAllDataTypes(DBFWriterStreamTest.java:16)=1}
+16 {com.linuxense.javadbf.DBFWriterStreamTest.testFieldsCannotSetTwice(DBFWriterStreamTest.java:29)=1}
+OK

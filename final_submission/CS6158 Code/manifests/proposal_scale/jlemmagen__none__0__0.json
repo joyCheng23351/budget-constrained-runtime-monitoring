@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "config_id": "jlemmagen__none__0__0",
+  "project": "jlemmagen",
+  "algorithm": "none",
+  "budget_pct": 0,
+  "trial": 0,
+  "seed": 42,
+  "history_sha256": "300351754f9c3584eed0f821bcf9cdaa6c8f4551ba01524cb39bb4ab9fa9e59c",
+  "proxy_cost": 0,
+  "proxy_total": 8350397,
+  "mapping_status": "unverified",
+  "selected_ids": [],
+  "selected_candidates": []
+}

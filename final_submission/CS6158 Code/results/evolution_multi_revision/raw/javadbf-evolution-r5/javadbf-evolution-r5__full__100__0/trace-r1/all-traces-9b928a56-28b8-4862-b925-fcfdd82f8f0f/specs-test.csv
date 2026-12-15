@@ -1,0 +1,38 @@
+0 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testCorruptedFile(Bug33CorruptedSyncModeTest.java:21)=1}
+1 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+2 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+3 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+4 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+5 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+6 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testCorruptedFile(Bug33CorruptedSyncModeTest.java:21)=1, com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+7 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testCorruptedFile(Bug33CorruptedSyncModeTest.java:21)=1, com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+8 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testCorruptedFile(Bug33CorruptedSyncModeTest.java:21)=1}
+9 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testCorruptedFile(Bug33CorruptedSyncModeTest.java:21)=1, com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+10 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testCorruptedFile(Bug33CorruptedSyncModeTest.java:21)=1, com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=2}
+11 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testCorruptedFile(Bug33CorruptedSyncModeTest.java:21)=21, com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=21}
+12 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testCorruptedFile(Bug33CorruptedSyncModeTest.java:21)=21, com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=21}
+13 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+14 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testCorruptedFile(Bug33CorruptedSyncModeTest.java:21)=1}
+15 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+16 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+17 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+18 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+19 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=2}
+20 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+21 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+22 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=2}
+23 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=2}
+24 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+25 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+26 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=2}
+27 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+28 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+29 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+30 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+31 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+32 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+33 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testCorruptedFile(Bug33CorruptedSyncModeTest.java:21)=1}
+35 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+36 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+37 {com.linuxense.javadbf.bug33_corrupted_sync.Bug33CorruptedSyncModeTest.testBug(Bug33CorruptedSyncModeTest.java:29)=1}
+OK

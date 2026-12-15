@@ -1,0 +1,13 @@
+0 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByIndexdNotFound(FieldNotFoundTest.java:40)=1}
+1 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByNamedNotFound(FieldNotFoundTest.java:53)=1, com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByIndexdNotFound(FieldNotFoundTest.java:40)=1}
+2 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByNamedNotFound(FieldNotFoundTest.java:53)=1}
+3 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByIndexdNotFound(FieldNotFoundTest.java:40)=1}
+4 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByNamedNotFound(FieldNotFoundTest.java:53)=1}
+5 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFieldDefinitionNotFound(FieldNotFoundTest.java:27)=2, com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByNamedNotFound(FieldNotFoundTest.java:53)=2, com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByIndexdNotFound(FieldNotFoundTest.java:40)=2}
+6 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByNamedNotFound(FieldNotFoundTest.java:53)=1}
+7 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByIndexdNotFound(FieldNotFoundTest.java:40)=1}
+9 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByIndexdNotFound(FieldNotFoundTest.java:40)=1}
+10 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByIndexdNotFound(FieldNotFoundTest.java:40)=1}
+11 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByIndexdNotFound(FieldNotFoundTest.java:40)=1}
+12 {com.linuxense.javadbf.issues.FieldNotFoundTest.testFielInRowByIndexdNotFound(FieldNotFoundTest.java:40)=1}
+OK

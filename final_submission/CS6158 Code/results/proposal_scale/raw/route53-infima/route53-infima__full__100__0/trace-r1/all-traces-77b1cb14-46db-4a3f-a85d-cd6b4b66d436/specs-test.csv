@@ -1,0 +1,25 @@
+0 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=3}
+1 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=3}
+2 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=3}
+3 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=2, com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=1}
+4 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=2}
+5 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=2}
+6 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=2}
+7 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=2, com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=1}
+8 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=3}
+9 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=2}
+10 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=3}
+11 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=2, com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=1}
+12 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=2, com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=1}
+13 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=2, com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=1}
+14 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=2}
+15 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=1}
+16 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=2, com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=1}
+17 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=1}
+19 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=1}
+20 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=1}
+21 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=1}
+22 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=1}
+23 {com.amazonaws.services.route53.infima.AnswerSetTests.testSimpleRRSet(AnswerSetTests.java:41)=1}
+24 {com.amazonaws.services.route53.infima.AnswerSetTests.testHealthCheckedRRSet(AnswerSetTests.java:58)=1}
+OK

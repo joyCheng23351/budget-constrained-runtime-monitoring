@@ -1,0 +1,3 @@
+=== LOCATION MAP ===
+1 org.hamcrest.StringDescription(StringDescription.java:41)
+2 org.hamcrest.StringDescription(StringDescription.java:50)

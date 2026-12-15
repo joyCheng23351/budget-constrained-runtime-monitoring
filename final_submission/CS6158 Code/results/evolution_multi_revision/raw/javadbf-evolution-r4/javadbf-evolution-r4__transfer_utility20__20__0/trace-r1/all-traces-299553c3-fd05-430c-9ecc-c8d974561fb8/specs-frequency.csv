@@ -1,0 +1,11 @@
+0 {InputStream_MarkAfterCloseMonitor=1}
+1 {InputStream_UnmarkedResetMonitor=1}
+2 {Closeable_MultipleCloseMonitor=2}
+3 {InputStream_ManipulateAfterCloseMonitor=1}
+4 {Closeable_MultipleCloseMonitor=1}
+5 {System_NullArrayCopyMonitor=1}
+6 {Serializable_NoArgConstructorMonitor=1}
+7 {Map_ItselfAsKeyMonitor=1}
+8 {Map_ItselfAsValueMonitor=1}
+9 {File_LengthOnDirectoryMonitor=1}
+OK

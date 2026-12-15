@@ -1,0 +1,12 @@
+=== LOCATION MAP ===
+1 com.linuxense.javadbf.DBCDATASUSTest(DBCDATASUSTest.java:152)
+2 com.linuxense.javadbf.DBFDataType(DBFDataType.java:30)
+3 com.linuxense.javadbf.DBFHeader(DBFHeader.java:147)
+4 com.linuxense.javadbf.DBFHeader(DBFHeader.java:172)
+5 com.linuxense.javadbf.DBFReader(DBFReader.java:256)
+6 com.linuxense.javadbf.DBFReader(DBFReader.java:380)
+7 com.linuxense.javadbf.DBFUtils(DBFUtils.java:340)
+8 com.linuxense.javadbf.DBFRow(DBFRow.java:39)
+9 com.linuxense.javadbf.DBFUtils(DBFUtils.java:361)
+10 com.linuxense.javadbf.DBCDATASUSTest(DBCDATASUSTest.java:138)
+11 com.linuxense.javadbf.DBFExploderInputStream(DBFExploderInputStream.java:67)

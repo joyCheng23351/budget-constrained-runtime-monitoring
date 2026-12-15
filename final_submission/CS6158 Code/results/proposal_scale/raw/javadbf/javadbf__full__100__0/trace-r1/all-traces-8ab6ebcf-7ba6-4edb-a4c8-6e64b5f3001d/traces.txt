@@ -1,0 +1,3 @@
+=== END OF TRACE ===
+Total number of traces: 0
+Total number of unique traces: 0

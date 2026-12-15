@@ -1,0 +1,9 @@
+0 {com.linuxense.javadbf.bug46_zero_field_count.ZeroFieldCountTest.test(ZeroFieldCountTest.java:22)=1}
+1 {com.linuxense.javadbf.bug46_zero_field_count.ZeroFieldCountTest.test(ZeroFieldCountTest.java:22)=1}
+2 {com.linuxense.javadbf.bug46_zero_field_count.ZeroFieldCountTest.test(ZeroFieldCountTest.java:22)=1}
+3 {com.linuxense.javadbf.bug46_zero_field_count.ZeroFieldCountTest.test(ZeroFieldCountTest.java:22)=3}
+4 {com.linuxense.javadbf.bug46_zero_field_count.ZeroFieldCountTest.test(ZeroFieldCountTest.java:22)=1}
+6 {=1}
+7 {com.linuxense.javadbf.bug46_zero_field_count.ZeroFieldCountTest.test(ZeroFieldCountTest.java:22)=1}
+8 {com.linuxense.javadbf.bug46_zero_field_count.ZeroFieldCountTest.test(ZeroFieldCountTest.java:22)=1}
+OK

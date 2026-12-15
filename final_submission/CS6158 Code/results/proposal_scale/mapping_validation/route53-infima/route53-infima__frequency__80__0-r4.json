@@ -1,0 +1,15 @@
+{
+  "policy_runtime_keys": 46,
+  "allow_all": false,
+  "full_observed_runtime_keys": 217,
+  "run_observed_runtime_keys": 217,
+  "selected_keys_exercised": 44,
+  "selected_keys_not_exercised": [
+    "Collections_SortBeforeBinarySearch\tcom.amazonaws.services.route53.infima.StatefulSearchingShuffleSharderTests$MockFragmentStore(StatefulSearchingShuffleSharderTests.java:35)",
+    "Serializable_NoArgConstructor\tcom.amazonaws.services.route53.infima.Lattice$Coordinate(Lattice.java:0)"
+  ],
+  "observed_keys_outside_full_reference": [],
+  "incorrect_creates": [],
+  "incorrect_skips": [],
+  "decision_semantics_valid": true
+}

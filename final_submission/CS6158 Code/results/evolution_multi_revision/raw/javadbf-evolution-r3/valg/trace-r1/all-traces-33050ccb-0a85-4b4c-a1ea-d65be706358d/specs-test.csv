@@ -1,0 +1,13 @@
+0 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=1}
+1 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=3}
+2 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=10}
+3 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=10}
+4 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=1}
+5 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=1}
+6 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=1}
+7 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=1}
+9 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=1}
+10 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=1}
+11 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=1}
+12 {com.linuxense.javadbf.BufferedInputStreamTest.testBuffered(BufferedInputStreamTest.java:37)=1}
+OK

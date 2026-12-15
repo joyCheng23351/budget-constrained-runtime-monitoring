@@ -1,0 +1,15 @@
+0 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.providedExample(Bug94ErrorF5Test.java:42)=1}
+1 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testWrite(Bug94ErrorF5Test.java:33)=1}
+2 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.providedExample(Bug94ErrorF5Test.java:42)=1}
+3 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testSimpleRead(Bug94ErrorF5Test.java:27)=83, com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testWrite(Bug94ErrorF5Test.java:33)=42}
+4 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testWrite(Bug94ErrorF5Test.java:33)=1}
+5 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testWrite(Bug94ErrorF5Test.java:33)=5, com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testSimpleRead(Bug94ErrorF5Test.java:27)=2}
+6 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testSimpleRead(Bug94ErrorF5Test.java:27)=1, com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testWrite(Bug94ErrorF5Test.java:33)=1}
+7 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.providedExample(Bug94ErrorF5Test.java:42)=1}
+8 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testSimpleRead(Bug94ErrorF5Test.java:27)=1, com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testWrite(Bug94ErrorF5Test.java:33)=2}
+10 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testSimpleRead(Bug94ErrorF5Test.java:27)=1}
+11 {=1}
+12 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testSimpleRead(Bug94ErrorF5Test.java:27)=1}
+13 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testSimpleRead(Bug94ErrorF5Test.java:27)=1}
+14 {com.linuxense.javadbf.bug94_error_f5.Bug94ErrorF5Test.testWrite(Bug94ErrorF5Test.java:33)=1}
+OK

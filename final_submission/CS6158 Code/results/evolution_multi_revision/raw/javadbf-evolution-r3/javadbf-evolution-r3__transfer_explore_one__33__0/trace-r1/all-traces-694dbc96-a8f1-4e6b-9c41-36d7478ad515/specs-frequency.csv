@@ -1,0 +1,9 @@
+0 {StringBuilder_ThreadSafeMonitor=1005}
+1 {InputStream_UnmarkedResetMonitor=1}
+2 {Closeable_MultipleCloseMonitor=3}
+3 {System_NullArrayCopyMonitor=1}
+4 {Serializable_NoArgConstructorMonitor=1}
+5 {Map_ItselfAsKeyMonitor=1}
+6 {Map_ItselfAsValueMonitor=1}
+7 {File_LengthOnDirectoryMonitor=1}
+OK

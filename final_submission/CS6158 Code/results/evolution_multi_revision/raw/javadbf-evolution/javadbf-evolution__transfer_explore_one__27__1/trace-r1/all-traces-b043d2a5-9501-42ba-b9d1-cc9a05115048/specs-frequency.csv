@@ -1,0 +1,20 @@
+0 {Collection_UnsafeIteratorMonitor=1}
+1 {Collections_SortBeforeBinarySearchMonitor=1}
+2 {Appendable_ThreadSafeMonitor=10}
+3 {Closeable_MultipleCloseMonitor=2}
+4 {Appendable_ThreadSafeMonitor=1}
+5 {Appendable_ThreadSafeMonitor=3}
+6 {StringBuilder_ThreadSafeMonitor=3}
+7 {Iterator_RemoveOnceMonitor=1}
+8 {StringBuilder_ThreadSafeMonitor=10}
+9 {Appendable_ThreadSafeMonitor=2}
+10 {Iterator_HasNextMonitor=1}
+11 {StringBuilder_ThreadSafeMonitor=1}
+12 {Collections_SortBeforeBinarySearchMonitor=1}
+13 {StringBuilder_ThreadSafeMonitor=2}
+14 {Collections_SortBeforeBinarySearchMonitor=1}
+15 {System_NullArrayCopyMonitor=1}
+16 {Serializable_NoArgConstructorMonitor=1}
+17 {Map_ItselfAsKeyMonitor=1}
+18 {Map_ItselfAsValueMonitor=1}
+OK

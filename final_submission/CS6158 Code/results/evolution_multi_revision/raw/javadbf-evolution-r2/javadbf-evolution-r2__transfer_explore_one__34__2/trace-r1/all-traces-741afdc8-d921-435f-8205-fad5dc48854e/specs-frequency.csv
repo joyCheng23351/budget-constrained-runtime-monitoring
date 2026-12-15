@@ -1,0 +1,14 @@
+0 {Iterator_RemoveOnceMonitor=1}
+1 {Closeable_MultipleCloseMonitor=1}
+2 {Iterator_HasNextMonitor=1}
+3 {Collections_SortBeforeBinarySearchMonitor=1}
+4 {Closeable_MultipleCloseMonitor=2}
+5 {Closeable_MultipleCloseMonitor=1}
+6 {Collections_SortBeforeBinarySearchMonitor=1}
+7 {Collections_SortBeforeBinarySearchMonitor=1}
+8 {Collection_UnsafeIteratorMonitor=1}
+9 {System_NullArrayCopyMonitor=1}
+10 {Serializable_NoArgConstructorMonitor=1}
+11 {Map_ItselfAsKeyMonitor=1}
+12 {Map_ItselfAsValueMonitor=1}
+OK
