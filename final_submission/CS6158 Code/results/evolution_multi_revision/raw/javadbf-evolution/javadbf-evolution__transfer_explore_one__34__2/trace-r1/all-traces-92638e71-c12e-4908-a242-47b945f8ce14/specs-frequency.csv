@@ -1,0 +1,11 @@
+0 {InputStream_UnmarkedResetMonitor=1}
+1 {Closeable_MultipleCloseMonitor=7}
+2 {Collections_SortBeforeBinarySearchMonitor=1}
+3 {Collections_SortBeforeBinarySearchMonitor=1}
+4 {System_NullArrayCopyMonitor=1}
+5 {Closeable_MeaninglessCloseMonitor=1}
+6 {Serializable_NoArgConstructorMonitor=1}
+7 {Map_ItselfAsKeyMonitor=1}
+8 {Map_ItselfAsValueMonitor=1}
+9 {File_LengthOnDirectoryMonitor=1}
+OK

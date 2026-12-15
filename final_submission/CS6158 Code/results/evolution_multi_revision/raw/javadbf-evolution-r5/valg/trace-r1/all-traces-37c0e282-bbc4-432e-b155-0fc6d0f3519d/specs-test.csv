@@ -1,0 +1,27 @@
+0 {com.linuxense.javadbf.DBFReaderTest.testFailStream(DBFReaderTest.java:118)=1}
+1 {com.linuxense.javadbf.DBFReaderTest.testReadReservedFields(DBFReaderTest.java:54)=1}
+2 {com.linuxense.javadbf.DBFReaderTest.testReadBooks(DBFReaderTest.java:24)=10}
+3 {com.linuxense.javadbf.DBFReaderTest.testToString(DBFReaderTest.java:84)=1}
+4 {com.linuxense.javadbf.DBFReaderTest.testToString(DBFReaderTest.java:84)=1}
+5 {com.linuxense.javadbf.DBFReaderTest.testToString(DBFReaderTest.java:84)=1}
+6 {com.linuxense.javadbf.DBFReaderTest.testFailStream(DBFReaderTest.java:118)=1}
+7 {com.linuxense.javadbf.DBFReaderTest.testReadProvinciasES(DBFReaderTest.java:49)=1, com.linuxense.javadbf.DBFReaderTest.testReadBirthDays(DBFReaderTest.java:34)=1, com.linuxense.javadbf.DBFReaderTest.testReadCountries(DBFReaderTest.java:29)=1, com.linuxense.javadbf.DBFReaderTest.testReadJavaDbf(DBFReaderTest.java:44)=1, com.linuxense.javadbf.DBFReaderTest.testReadContinents(DBFReaderTest.java:19)=1, com.linuxense.javadbf.DBFReaderTest.testReadBooks(DBFReaderTest.java:24)=1}
+8 {com.linuxense.javadbf.DBFReaderTest.testReadBooks(DBFReaderTest.java:24)=10}
+9 {com.linuxense.javadbf.DBFReaderTest.testFailStream(DBFReaderTest.java:118)=1}
+10 {com.linuxense.javadbf.DBFReaderTest.testReadContinents(DBFReaderTest.java:19)=1}
+11 {com.linuxense.javadbf.DBFReaderTest.testReadBirthDays(DBFReaderTest.java:34)=1, com.linuxense.javadbf.DBFReaderTest.testReadJavaDbf(DBFReaderTest.java:44)=1}
+12 {com.linuxense.javadbf.DBFReaderTest.testReadProvinciasES(DBFReaderTest.java:49)=1}
+13 {com.linuxense.javadbf.DBFReaderTest.testToString(DBFReaderTest.java:84)=1, com.linuxense.javadbf.DBFReaderTest.testReadReservedFields(DBFReaderTest.java:54)=1, com.linuxense.javadbf.DBFReaderTest.testReadBooks(DBFReaderTest.java:24)=1}
+14 {com.linuxense.javadbf.DBFReaderTest.testReadCountries(DBFReaderTest.java:29)=1}
+15 {com.linuxense.javadbf.DBFReaderTest.testReadProvinciasES(DBFReaderTest.java:49)=1, com.linuxense.javadbf.DBFReaderTest.testReadBirthDays(DBFReaderTest.java:34)=1, com.linuxense.javadbf.DBFReaderTest.testReadCountries(DBFReaderTest.java:29)=1, com.linuxense.javadbf.DBFReaderTest.testReadJavaDbf(DBFReaderTest.java:44)=1, com.linuxense.javadbf.DBFReaderTest.testReadContinents(DBFReaderTest.java:19)=1, com.linuxense.javadbf.DBFReaderTest.testReadBooks(DBFReaderTest.java:24)=1}
+16 {com.linuxense.javadbf.DBFReaderTest.testReadReservedFields(DBFReaderTest.java:54)=1}
+17 {com.linuxense.javadbf.DBFReaderTest.testToString(DBFReaderTest.java:84)=1}
+18 {com.linuxense.javadbf.DBFReaderTest.testToString(DBFReaderTest.java:84)=1}
+19 {com.linuxense.javadbf.DBFReaderTest.testFailStream(DBFReaderTest.java:118)=1}
+20 {com.linuxense.javadbf.DBFReaderTest.testReadBirthDays(DBFReaderTest.java:34)=1, com.linuxense.javadbf.DBFReaderTest.testReadProvinciasES(DBFReaderTest.java:49)=1, com.linuxense.javadbf.DBFReaderTest.testReadCountries(DBFReaderTest.java:29)=1, com.linuxense.javadbf.DBFReaderTest.testReadJavaDbf(DBFReaderTest.java:44)=1, com.linuxense.javadbf.DBFReaderTest.testReadContinents(DBFReaderTest.java:19)=1, com.linuxense.javadbf.DBFReaderTest.testReadBooks(DBFReaderTest.java:24)=1}
+21 {com.linuxense.javadbf.DBFReaderTest.testReadProvinciasES(DBFReaderTest.java:49)=1, com.linuxense.javadbf.DBFReaderTest.testReadBirthDays(DBFReaderTest.java:34)=1, com.linuxense.javadbf.DBFReaderTest.testReadCountries(DBFReaderTest.java:29)=1, com.linuxense.javadbf.DBFReaderTest.testReadJavaDbf(DBFReaderTest.java:44)=1, com.linuxense.javadbf.DBFReaderTest.testReadContinents(DBFReaderTest.java:19)=1, com.linuxense.javadbf.DBFReaderTest.testReadBooks(DBFReaderTest.java:24)=1}
+22 {com.linuxense.javadbf.DBFReaderTest.testFailStream(DBFReaderTest.java:118)=1}
+23 {com.linuxense.javadbf.DBFReaderTest.testReadReservedFields(DBFReaderTest.java:54)=1}
+24 {com.linuxense.javadbf.DBFReaderTest.testReadBirthDays(DBFReaderTest.java:34)=1, com.linuxense.javadbf.DBFReaderTest.testReadJavaDbf(DBFReaderTest.java:44)=1, com.linuxense.javadbf.DBFReaderTest.testReadContinents(DBFReaderTest.java:19)=1, com.linuxense.javadbf.DBFReaderTest.testReadBooks(DBFReaderTest.java:24)=1}
+26 {com.linuxense.javadbf.DBFReaderTest.testReadBirthDays(DBFReaderTest.java:34)=1}
+OK

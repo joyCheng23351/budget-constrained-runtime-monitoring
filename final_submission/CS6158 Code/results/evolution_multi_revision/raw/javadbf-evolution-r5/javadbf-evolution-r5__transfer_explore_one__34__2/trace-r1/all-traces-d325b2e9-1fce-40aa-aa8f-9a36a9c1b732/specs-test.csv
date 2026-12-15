@@ -1,0 +1,7 @@
+0 {com.linuxense.javadbf.EncodingTest.testSetEncoding(EncodingTest.java:148)=1}
+1 {com.linuxense.javadbf.EncodingTest.testRead(EncodingTest.java:27)=1}
+2 {com.linuxense.javadbf.EncodingTest.testUtf8(EncodingTest.java:111)=1}
+3 {com.linuxense.javadbf.EncodingTest.testSetEncodingCP866(EncodingTest.java:160)=1}
+5 {com.linuxense.javadbf.EncodingTest.testUtf8(EncodingTest.java:111)=1}
+6 {com.linuxense.javadbf.EncodingTest.testRead(EncodingTest.java:27)=1}
+OK

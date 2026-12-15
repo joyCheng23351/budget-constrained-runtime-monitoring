@@ -1,0 +1,2 @@
+=== LOCATION MAP ===
+1 org.apiguardian.api.API$Status(API.java:87)

@@ -1,0 +1,23 @@
+0 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=2}
+1 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=1}
+2 {com.linuxense.javadbf.DBFUtilsTest.testDoublesDouble(DBFUtilsTest.java:205)=1}
+3 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=10}
+4 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=8}
+5 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=1}
+6 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=1}
+7 {com.linuxense.javadbf.DBFUtilsTest.doubleFormating(DBFUtilsTest.java:79)=3}
+8 {com.linuxense.javadbf.DBFUtilsTest.doubleFormating(DBFUtilsTest.java:79)=3}
+9 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=10}
+10 {com.linuxense.javadbf.DBFUtilsTest.testConvertDoubleBinary_valueOne(DBFUtilsTest.java:171)=1, com.linuxense.javadbf.DBFUtilsTest.testConvertDoubleDouble_valueOne(DBFUtilsTest.java:181)=1}
+11 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=8}
+12 {com.linuxense.javadbf.DBFUtilsTest.testDoublesDouble(DBFUtilsTest.java:205)=1}
+13 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=1}
+14 {com.linuxense.javadbf.DBFUtilsTest.testDoublesDouble(DBFUtilsTest.java:205)=1}
+15 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=8}
+16 {com.linuxense.javadbf.DBFUtilsTest.testConvertDoubleBinary_valueOne(DBFUtilsTest.java:171)=1, com.linuxense.javadbf.DBFUtilsTest.testConvertDoubleDouble_valueOne(DBFUtilsTest.java:181)=1}
+17 {com.linuxense.javadbf.DBFUtilsTest.testDoublesDouble(DBFUtilsTest.java:205)=1}
+19 {com.linuxense.javadbf.DBFUtilsTest.testTrimRightSpaces(DBFUtilsTest.java:156)=1}
+20 {=1}
+21 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=1}
+22 {com.linuxense.javadbf.DBFUtilsTest.testPrintNumbers(DBFUtilsTest.java:253)=1}
+OK

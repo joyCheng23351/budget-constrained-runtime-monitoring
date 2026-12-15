@@ -1,0 +1,6 @@
+=== LOCATION MAP ===
+1 org.apiguardian.api.API$Status(API.java:87)
+2 com.linuxense.javadbf.DBFFileFormat(DBFFileFormat.java:4)
+3 com.linuxense.javadbf.DBFDataType(DBFDataType.java:30)
+4 com.linuxense.javadbf.DBFDataType(DBFDataType.java:201)
+5 com.linuxense.javadbf.DBFDataType(DBFDataType.java:26)

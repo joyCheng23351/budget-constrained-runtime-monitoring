@@ -1,0 +1,13 @@
+0 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testCreatingFile(DBFWriterRandomAccesTest.java:66)=3}
+1 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testAppendingToExistingFile(DBFWriterRandomAccesTest.java:37)=3, com.linuxense.javadbf.DBFWriterRandomAccesTest.testCreatingFile(DBFWriterRandomAccesTest.java:66)=1}
+2 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testAppendingToExistingFile(DBFWriterRandomAccesTest.java:37)=1}
+3 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testAppendingToExistingFile(DBFWriterRandomAccesTest.java:37)=3, com.linuxense.javadbf.DBFWriterRandomAccesTest.testCreatingFile(DBFWriterRandomAccesTest.java:66)=3}
+4 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testAppendingToExistingFile(DBFWriterRandomAccesTest.java:37)=3, com.linuxense.javadbf.DBFWriterRandomAccesTest.testCreatingFile(DBFWriterRandomAccesTest.java:66)=3}
+5 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testCreatingFile(DBFWriterRandomAccesTest.java:66)=3}
+6 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testCreatingFile(DBFWriterRandomAccesTest.java:66)=1}
+7 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testAppendingToExistingFile(DBFWriterRandomAccesTest.java:37)=3}
+8 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testAppendingToExistingFile(DBFWriterRandomAccesTest.java:37)=3}
+10 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testCreatingFile(DBFWriterRandomAccesTest.java:66)=1}
+11 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testCreatingFile(DBFWriterRandomAccesTest.java:66)=1}
+12 {com.linuxense.javadbf.DBFWriterRandomAccesTest.testCreatingFile(DBFWriterRandomAccesTest.java:66)=1}
+OK

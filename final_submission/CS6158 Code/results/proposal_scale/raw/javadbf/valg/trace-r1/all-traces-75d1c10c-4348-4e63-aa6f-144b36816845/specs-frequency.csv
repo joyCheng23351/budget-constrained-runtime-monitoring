@@ -1,0 +1,20 @@
+0 {Closeable_MultipleCloseMonitor=1}
+1 {Collection_UnsafeIteratorMonitor=1}
+2 {Closeable_MultipleCloseMonitor=4}
+3 {Closeable_MultipleCloseMonitor=1}
+4 {Appendable_ThreadSafeMonitor=6}
+5 {Appendable_ThreadSafeMonitor=3}
+6 {Appendable_ThreadSafeMonitor=1}
+7 {StringBuilder_ThreadSafeMonitor=3}
+8 {StringBuilder_ThreadSafeMonitor=6}
+9 {StringBuilder_ThreadSafeMonitor=1}
+10 {Throwable_InitCauseOnceMonitor=1}
+11 {Appendable_ThreadSafeMonitor=3}
+12 {StringBuilder_ThreadSafeMonitor=2}
+13 {Collections_SortBeforeBinarySearchMonitor=1}
+14 {Iterator_HasNextMonitor=1}
+15 {Collections_SortBeforeBinarySearchMonitor=1}
+16 {System_NullArrayCopyMonitor=1}
+17 {Serializable_NoArgConstructorMonitor=1}
+18 {File_LengthOnDirectoryMonitor=1}
+OK

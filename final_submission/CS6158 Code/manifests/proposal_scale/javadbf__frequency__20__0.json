@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "config_id": "javadbf__frequency__20__0",
+  "project": "javadbf",
+  "algorithm": "frequency",
+  "budget_pct": 20,
+  "trial": 0,
+  "seed": 42,
+  "history_sha256": "300351754f9c3584eed0f821bcf9cdaa6c8f4551ba01524cb39bb4ab9fa9e59c",
+  "proxy_cost": 142798,
+  "proxy_total": 713993,
+  "mapping_status": "unverified",
+  "selected_ids": [
+    "06d120523e82baa5fc5f6f17e268c117576f712b205c0aa278dcc8723322a104",
+    "09646e868d140cf74bc58f37888fea46af9a0d52391ec4b2884a15dd70377ba8",
+    "27ab955a2b661d138f5a335fb874f59cb4bc275312ae12d382f115b886b65156",
+    "35c07e5daeaf569fd5c4ec05339c8f56ef5527b0b91f8be5f73f4b3d9ac159e6",
+    "3af83258897e3a23da696915aa157394c14eb9373e1683337b4b6221ade89fba",
+    "3d4b74fbf8c5061342f44dfc497baf2ac331ab478e0cd15e5be810919565e45e",
+    "40d6900568aba3d747e7a652fac62c5bf5dea4b6bb0fc9c67d1f29fdcbd159ef",
+    "43c593ccdb0e8b5b9103d9d11d3ee16052c9c61aa610d9dab44eeadff77dbcb1",
+    "52ba9d81937c2cc79511631266c07a9bad30c1738ec0759ff3e6bd1c961f451e",
+    "54330950e40e9a65a3194ecf5bdc51f1373299546371184d93f9a28156841c16",
+    "56c9bce0c8289553578debfc06d90a3ae6dc29837c49f4c142ef9f8baf403db8",
+    "5aeee79d1bb3fdac62e8a959cd0e1cae3f4a2bd331343eca6b080737e91b667f",
+    "60a18f71e756e5ce6a7487e53380dc3ddca9f36e8ed3d95dc8b2e8dba23117ae",
+    "8814bb8909faee3457529910718ccf54d3fb662d945b0431afb18875e47fb29e",
+    "8b0c28b9acfee846e1e5484f96390356fab146764dc7f5252c13bec151e05a15",
+    "8fac475335b5e90cfe937fa4a6742b3d44ef6f24c256c4b215bea39df4cc1ca5",
+    "9bd0a5ddb2c744ba359aefc6039f20b7cc6491ad0d5aca0f7f6af624e6bdd2e8",
+    "aa447545e56b2a1050845722f638a7c94a86e6597a02ef39be0fdbdbc6343101",
+    "bf94f09c37aeba36e6355ccd498b2ae48b7a1783270aff322c037f571f5b96e2",
+    "ccdffe29d8c83ce297d9ef1bc3024b03e7d80f2f4aea3457ffe322af54e52748",
+    "d00ffd4091398ec10f4732aba594e2a0055bcd7c3ae85cdbf74b91f4f3675ed0",
+    "d19f3721acd27ce57fdc4aa4f2dd38442bdfa03bad0a0458d929b106165818f3",
+    "d8c3e7513df48fc10b7507637b27e4be7caa9d12a68479278d1f0a8cb26701d4",
+    "e578f82d25b137ce08ab9091e80809c728e2bb11d36238f9fdf35e258ff186b6"
+  ],
+  "selected_candidates": [
+    {
+      "id": "06d120523e82baa5fc5f6f17e268c117576f712b205c0aa278dcc8723322a104",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:261)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "11|12|15|16|17|21|23",
+      "cost": 56
+    },
+    {
+      "id": "09646e868d140cf74bc58f37888fea46af9a0d52391ec4b2884a15dd70377ba8",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:251)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "10|11|12|13|14|15|18|22",
+      "cost": 56
+    },
+    {
+      "id": "27ab955a2b661d138f5a335fb874f59cb4bc275312ae12d382f115b886b65156",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:477)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "8|9|10|12|13",
+      "cost": 900
+    },
+    {
+      "id": "35c07e5daeaf569fd5c4ec05339c8f56ef5527b0b91f8be5f73f4b3d9ac159e6",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:361)",
+      "spec": "Closeable_MultipleCloseMonitor",
+      "assumed_location_id": "2|3|6|7|8|9|10|11|12|13|15|17|19",
+      "cost": 292
+    },
+    {
+      "id": "3af83258897e3a23da696915aa157394c14eb9373e1683337b4b6221ade89fba",
+      "location": "com.linuxense.javadbf.DBFAlignment(DBFAlignment.java:30)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "2|8|9|10|12|15|17|22|24",
+      "cost": 14
+    },
+    {
+      "id": "3d4b74fbf8c5061342f44dfc497baf2ac331ab478e0cd15e5be810919565e45e",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:251)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "10|11|12|13|14|15|18|22",
+      "cost": 56
+    },
+    {
+      "id": "40d6900568aba3d747e7a652fac62c5bf5dea4b6bb0fc9c67d1f29fdcbd159ef",
+      "location": "com.linuxense.javadbf.DBFField(DBFField.java:445)",
+      "spec": "Throwable_InitCauseOnceMonitor",
+      "assumed_location_id": "7",
+      "cost": 2
+    },
+    {
+      "id": "43c593ccdb0e8b5b9103d9d11d3ee16052c9c61aa610d9dab44eeadff77dbcb1",
+      "location": "com.linuxense.javadbf.DBFDataType(DBFDataType.java:30)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "3|4|5|6",
+      "cost": 48
+    },
+    {
+      "id": "52ba9d81937c2cc79511631266c07a9bad30c1738ec0759ff3e6bd1c961f451e",
+      "location": "org.apiguardian.api.API$Status(API.java:87)",
+      "spec": "Serializable_NoArgConstructorMonitor",
+      "assumed_location_id": "1",
+      "cost": 54
+    },
+    {
+      "id": "54330950e40e9a65a3194ecf5bdc51f1373299546371184d93f9a28156841c16",
+      "location": "com.linuxense.javadbf.bug64_excel_dbf.Bug64ExcelDBFTest(Bug64ExcelDBFTest.java:36)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "12",
+      "cost": 480
+    },
+    {
+      "id": "56c9bce0c8289553578debfc06d90a3ae6dc29837c49f4c142ef9f8baf403db8",
+      "location": "com.linuxense.javadbf.testutils.DbfToTxtTest(DbfToTxtTest.java:82)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "8|11|18|20",
+      "cost": 840
+    },
+    {
+      "id": "5aeee79d1bb3fdac62e8a959cd0e1cae3f4a2bd331343eca6b080737e91b667f",
+      "location": "com.linuxense.javadbf.testutils.DbfToTxtTest(DbfToTxtTest.java:82)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "8|11|18|20",
+      "cost": 1008
+    },
+    {
+      "id": "60a18f71e756e5ce6a7487e53380dc3ddca9f36e8ed3d95dc8b2e8dba23117ae",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:652)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "13|19",
+      "cost": 2
+    },
+    {
+      "id": "8814bb8909faee3457529910718ccf54d3fb662d945b0431afb18875e47fb29e",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:248)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "8|10|11|12|13|16|20",
+      "cost": 387
+    },
+    {
+      "id": "8b0c28b9acfee846e1e5484f96390356fab146764dc7f5252c13bec151e05a15",
+      "location": "com.linuxense.javadbf.bug102.Bug102Test(Bug102Test.java:94)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "16",
+      "cost": 1584
+    },
+    {
+      "id": "8fac475335b5e90cfe937fa4a6742b3d44ef6f24c256c4b215bea39df4cc1ca5",
+      "location": "com.linuxense.javadbf.DBFHeader(DBFHeader.java:182)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "5|6|7|8|13|17|21|22",
+      "cost": 1353
+    },
+    {
+      "id": "9bd0a5ddb2c744ba359aefc6039f20b7cc6491ad0d5aca0f7f6af624e6bdd2e8",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:477)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "8|9|10|12|13",
+      "cost": 675
+    },
+    {
+      "id": "aa447545e56b2a1050845722f638a7c94a86e6597a02ef39be0fdbdbc6343101",
+      "location": "com.linuxense.javadbf.testutils.DbfToTxtTest(DbfToTxtTest.java:47)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "9|10|11|14",
+      "cost": 129920
+    },
+    {
+      "id": "bf94f09c37aeba36e6355ccd498b2ae48b7a1783270aff322c037f571f5b96e2",
+      "location": "com.linuxense.javadbf.bug102.Bug102Test(Bug102Test.java:94)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "16",
+      "cost": 1188
+    },
+    {
+      "id": "ccdffe29d8c83ce297d9ef1bc3024b03e7d80f2f4aea3457ffe322af54e52748",
+      "location": "com.linuxense.javadbf.DBFHeader(DBFHeader.java:159)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "4|5|6|7|12|16|20|21",
+      "cost": 1037
+    },
+    {
+      "id": "d00ffd4091398ec10f4732aba594e2a0055bcd7c3ae85cdbf74b91f4f3675ed0",
+      "location": "com.linuxense.javadbf.DBFReader(DBFReader.java:349)",
+      "spec": "Collections_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "8|9|24",
+      "cost": 1969
+    },
+    {
+      "id": "d19f3721acd27ce57fdc4aa4f2dd38442bdfa03bad0a0458d929b106165818f3",
+      "location": "com.linuxense.javadbf.DBFRow(DBFRow.java:39)",
+      "spec": "Arrays_SortBeforeBinarySearchMonitor",
+      "assumed_location_id": "9|10|11|13|14|15",
+      "cost": 501
+    },
+    {
+      "id": "d8c3e7513df48fc10b7507637b27e4be7caa9d12a68479278d1f0a8cb26701d4",
+      "location": "com.linuxense.javadbf.DBFUtils(DBFUtils.java:250)",
+      "spec": "StringBuilder_ThreadSafeMonitor",
+      "assumed_location_id": "9|10|11|12|13|14|17|21",
+      "cost": 56
+    },
+    {
+      "id": "e578f82d25b137ce08ab9091e80809c728e2bb11d36238f9fdf35e258ff186b6",
+      "location": "com.linuxense.javadbf.bug64_excel_dbf.Bug64ExcelDBFTest(Bug64ExcelDBFTest.java:36)",
+      "spec": "Appendable_ThreadSafeMonitor",
+      "assumed_location_id": "12",
+      "cost": 320
+    }
+  ]
+}

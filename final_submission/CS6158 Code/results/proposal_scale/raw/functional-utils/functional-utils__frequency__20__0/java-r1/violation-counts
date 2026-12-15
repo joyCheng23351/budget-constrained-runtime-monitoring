@@ -1,0 +1,2 @@
+12 Specification Iterator_HasNext has been violated on line fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable@Iterables.java:676. Documentation for this property can be found at https://github.com/SoftEngResearch/tracemop/tree/master/scripts/props/Iterator_HasNext.mop
+23 Specification Iterator_HasNext has been violated on line fi.solita.utils.functional.Iterables$MemoizingCharSequenceIterable$1@Iterables.java:740. Documentation for this property can be found at https://github.com/SoftEngResearch/tracemop/tree/master/scripts/props/Iterator_HasNext.mop

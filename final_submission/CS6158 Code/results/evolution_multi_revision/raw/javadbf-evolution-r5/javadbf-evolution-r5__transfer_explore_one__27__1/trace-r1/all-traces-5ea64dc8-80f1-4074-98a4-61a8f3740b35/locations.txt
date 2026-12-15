@@ -1,0 +1,3 @@
+=== LOCATION MAP ===
+1 com.linuxense.javadbf.DBFDataType(DBFDataType.java:29)
+2 com.linuxense.javadbf.TimestampTest(TimestampTest.java:56)

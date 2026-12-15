@@ -1,0 +1,313 @@
+0 {fi.solita.utils.functional.FunctionalTest.testForeach_applyVoid(FunctionalTest.java:364)=1}
+1 {fi.solita.utils.functional.FunctionalTest.testForeach_apply(FunctionalTest.java:355)=1}
+2 {fi.solita.utils.functional.FunctionalTest.padRight(FunctionalTest.java:410)=2, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=2}
+3 {fi.solita.utils.functional.FunctionalTest.padRight(FunctionalTest.java:410)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=6, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=1}
+4 {fi.solita.utils.functional.FunctionalTest.padRight(FunctionalTest.java:410)=4, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=3, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=4}
+5 {fi.solita.utils.functional.FunctionalTest.padRight(FunctionalTest.java:410)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=1}
+6 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=6}
+7 {fi.solita.utils.functional.FunctionalTest.testName(FunctionalTest.java:152)=1}
+8 {fi.solita.utils.functional.FunctionalTest.testName(FunctionalTest.java:152)=1}
+9 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=6}
+10 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=6}
+11 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=4, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=2, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=4, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=2, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=4}
+12 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=2}
+13 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=3}
+14 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=1, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=2}
+15 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1}
+16 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=1}
+17 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=1}
+18 {fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=10, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1}
+19 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=1}
+20 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=2, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+21 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+22 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1}
+23 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+24 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+25 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+26 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+27 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+28 {fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=1}
+29 {fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=1}
+30 {fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=1}
+31 {fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1}
+32 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+33 {fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1}
+34 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=1}
+35 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=2}
+36 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=2}
+37 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+38 {fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1}
+39 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=2, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=2, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1, fi.solita.utils.functional.FunctionalTest.testRangify2(FunctionalTest.java:330)=1, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=2, fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=2}
+40 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=2, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+41 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=1, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=5}
+42 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1}
+43 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=3}
+44 {fi.solita.utils.functional.FunctionalTest.padRight(FunctionalTest.java:410)=2, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=2}
+45 {fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+46 {fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1}
+47 {fi.solita.utils.functional.FunctionalTest.testSpan(FunctionalTest.java:315)=2, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1}
+48 {fi.solita.utils.functional.FunctionalTest.testRangify2(FunctionalTest.java:330)=1}
+49 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+50 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+51 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=2, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=2}
+52 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=2, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+53 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=2, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+54 {fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1}
+55 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+56 {fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1}
+57 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+58 {fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=2}
+59 {fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=1}
+60 {fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1}
+61 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+62 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+63 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+64 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+65 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+66 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1}
+67 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=2}
+68 {fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=1, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1}
+69 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=32, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=3, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1, fi.solita.utils.functional.FunctionalTest.traversalFusionByComposingMonoids(FunctionalTest.java:223)=1}
+70 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=6}
+71 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=3}
+72 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+73 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=42, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1}
+74 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+75 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+76 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+77 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+78 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+79 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+80 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+81 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+82 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+83 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+84 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+85 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+86 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+87 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+88 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+89 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+90 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+91 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+92 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+93 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+94 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+95 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+96 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+97 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+98 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+99 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+100 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+101 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+102 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+103 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+104 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+105 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+106 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+107 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+108 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+109 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+110 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+111 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+112 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+113 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+114 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+115 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+116 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+117 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+118 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+119 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+120 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+121 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+122 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+123 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+124 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+125 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+126 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+127 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+128 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+129 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+130 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+131 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+132 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+133 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+134 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+135 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+136 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+137 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+138 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+139 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+140 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+141 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+142 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+143 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+144 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+145 {fi.solita.utils.functional.FunctionalTest.testDistinct(FunctionalTest.java:210)=1, fi.solita.utils.functional.FunctionalTest.distinctWorksTwice(FunctionalTest.java:215)=2}
+146 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+147 {fi.solita.utils.functional.FunctionalTest.testReverse(FunctionalTest.java:70)=1}
+148 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+149 {fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=2}
+150 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=6}
+151 {fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=1}
+152 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=3}
+153 {fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=1}
+154 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+155 {fi.solita.utils.functional.FunctionalTest.distinctWorksTwice(FunctionalTest.java:215)=2, fi.solita.utils.functional.FunctionalTest.testDistinct(FunctionalTest.java:210)=1}
+156 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=1, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=2}
+157 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1}
+158 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=2}
+159 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=1}
+160 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1}
+161 {fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=1}
+162 {fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=1}
+163 {fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1}
+164 {fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1}
+165 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=2}
+166 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=2}
+167 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=1}
+168 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+169 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=2, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+170 {fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1}
+171 {fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=2}
+172 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=29, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1}
+173 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=4, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5}
+174 {fi.solita.utils.functional.FunctionalTest.padRight(FunctionalTest.java:410)=1, fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=8, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=10, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=1, fi.solita.utils.functional.FunctionalTest.traversalFusionByComposingMonoids(FunctionalTest.java:223)=1}
+175 {fi.solita.utils.functional.FunctionalTest.padRight(FunctionalTest.java:410)=1}
+176 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=5}
+177 {fi.solita.utils.functional.FunctionalTest.testName(FunctionalTest.java:152)=2}
+178 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=10}
+179 {fi.solita.utils.functional.FunctionalTest.testSpan(FunctionalTest.java:315)=2}
+180 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1}
+181 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=60}
+182 {fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1}
+183 {fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1}
+184 {fi.solita.utils.functional.FunctionalTest.testSpan(FunctionalTest.java:315)=2, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1}
+185 {fi.solita.utils.functional.FunctionalTest.testRangify2(FunctionalTest.java:330)=1}
+186 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+187 {fi.solita.utils.functional.FunctionalTest.testSpan(FunctionalTest.java:315)=2}
+188 {fi.solita.utils.functional.FunctionalTest.distinctWorksTwice(FunctionalTest.java:215)=1, fi.solita.utils.functional.FunctionalTest.testDistinct(FunctionalTest.java:210)=1}
+189 {fi.solita.utils.functional.FunctionalTest.testSpan(FunctionalTest.java:315)=2}
+190 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+191 {fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+192 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1, fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1}
+193 {fi.solita.utils.functional.FunctionalTest.testSpan(FunctionalTest.java:315)=1, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1, fi.solita.utils.functional.FunctionalTest.testRangify2(FunctionalTest.java:330)=1}
+194 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1}
+195 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=2, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=2, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=4, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1, fi.solita.utils.functional.FunctionalTest.testRangify2(FunctionalTest.java:330)=1}
+196 {fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=2, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=3, fi.solita.utils.functional.FunctionalTest.testName(FunctionalTest.java:152)=1, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1, fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1}
+197 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1}
+198 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1}
+199 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=4}
+200 {fi.solita.utils.functional.FunctionalTest.traversalFusionByComposingMonoids(FunctionalTest.java:223)=1}
+201 {fi.solita.utils.functional.FunctionalTest.testName(FunctionalTest.java:152)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=4}
+202 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=4, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=10, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=3, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=7, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=4, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=10, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=3, fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1}
+203 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1}
+204 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=2}
+205 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+206 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=6, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=1}
+207 {fi.solita.utils.functional.FunctionalTest.padRight(FunctionalTest.java:410)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=3, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=4}
+208 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=1}
+209 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+210 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=1, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=3, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=2, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1}
+211 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=2}
+212 {fi.solita.utils.functional.FunctionalTest.distinctWorksTwice(FunctionalTest.java:215)=1}
+213 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=7}
+214 {fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+215 {fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=4}
+216 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1}
+217 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=2, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=4, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=2}
+218 {fi.solita.utils.functional.FunctionalTest.testReverse(FunctionalTest.java:70)=1}
+219 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=6, fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=10, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=3, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=2, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=15, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1, fi.solita.utils.functional.FunctionalTest.traversalFusionByComposingMonoids(FunctionalTest.java:223)=1}
+220 {fi.solita.utils.functional.FunctionalTest.testName(FunctionalTest.java:152)=2}
+221 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=4, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5}
+222 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+223 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+224 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+225 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+226 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=6, fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=2, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5}
+227 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=1, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=4, fi.solita.utils.functional.FunctionalTest.testName(FunctionalTest.java:152)=1, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=4}
+228 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=5, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=3, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=5, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=6, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=5, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=3, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+229 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=3, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=2, fi.solita.utils.functional.FunctionalTest.testReverse(FunctionalTest.java:70)=1}
+230 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+231 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=5}
+232 {fi.solita.utils.functional.FunctionalTest.testName(FunctionalTest.java:152)=1}
+233 {fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=9, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=10, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=10, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+234 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1}
+235 {fi.solita.utils.functional.FunctionalTest.testRange(FunctionalTest.java:147)=1}
+236 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=2}
+237 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=2, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=2}
+238 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=2, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+239 {fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2}
+240 {fi.solita.utils.functional.FunctionalTest.testForeach_apply(FunctionalTest.java:355)=1}
+241 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=6}
+242 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=6}
+243 {fi.solita.utils.functional.FunctionalTest.testForeach_applyVoid(FunctionalTest.java:364)=1}
+244 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=9, fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=8, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5}
+245 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+246 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+247 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+248 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+249 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+250 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+251 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+252 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+253 {fi.solita.utils.functional.FunctionalTest.testForeach_apply(FunctionalTest.java:355)=1}
+254 {fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+255 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1}
+256 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=1, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=2, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=4, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1}
+257 {fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=4}
+258 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+259 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=3}
+260 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=6}
+261 {fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1}
+262 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=1, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=1}
+263 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=1, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+264 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1}
+265 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=1, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=1, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+266 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=7, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=2, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=9, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2, fi.solita.utils.functional.FunctionalTest.testReverse(FunctionalTest.java:70)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+267 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=6}
+268 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=3, fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=2}
+269 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1}
+270 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=2}
+271 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=1, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=7, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=7, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1}
+272 {fi.solita.utils.functional.FunctionalTest.testRange(FunctionalTest.java:147)=1}
+273 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1}
+274 {fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=6, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1}
+275 {fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+276 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2}
+277 {fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+278 {fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+279 {fi.solita.utils.functional.FunctionalTest.padRight(FunctionalTest.java:410)=1, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=1}
+280 {fi.solita.utils.functional.FunctionalTest.testForeach_applyVoid(FunctionalTest.java:364)=1}
+281 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+282 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=1}
+283 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=7, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=2, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1, fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1, fi.solita.utils.functional.FunctionalTest.traversalFusionByComposingMonoids(FunctionalTest.java:223)=1}
+284 {fi.solita.utils.functional.FunctionalTest.testName(FunctionalTest.java:152)=2}
+285 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=14, fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1, fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=2, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=2, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=2, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5}
+286 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+287 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+288 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+289 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+290 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+291 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+292 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=1}
+293 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=6}
+294 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=6, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1}
+295 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=4, fi.solita.utils.functional.FunctionalTest.testName(FunctionalTest.java:152)=2, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5}
+296 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=3, fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=3, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=8, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+297 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=13, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=1, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5, fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1, fi.solita.utils.functional.FunctionalTest.traversalFusionByComposingMonoids(FunctionalTest.java:223)=1}
+298 {fi.solita.utils.functional.FunctionalTest.testConcatPerformance(FunctionalTest.java:306)=3}
+299 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=3, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=2, fi.solita.utils.functional.FunctionalTest.testReverse(FunctionalTest.java:70)=1}
+300 {fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=3, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=5, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=2, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=1}
+301 {fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=1, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=1, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=4}
+302 {fi.solita.utils.functional.FunctionalTest.testConcat(FunctionalTest.java:295)=2}
+303 {fi.solita.utils.functional.FunctionalTest.testRangify4(FunctionalTest.java:340)=1, fi.solita.utils.functional.FunctionalTest.testTake(FunctionalTest.java:44)=5, fi.solita.utils.functional.FunctionalTest.testGrouped(FunctionalTest.java:172)=7, fi.solita.utils.functional.FunctionalTest.testDrop(FunctionalTest.java:57)=5}
+304 {fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=3}
+305 {fi.solita.utils.functional.FunctionalTest.testTranspose5(FunctionalTest.java:128)=2, fi.solita.utils.functional.FunctionalTest.testTranspose3(FunctionalTest.java:103)=2, fi.solita.utils.functional.FunctionalTest.testTranspose(FunctionalTest.java:79)=2, fi.solita.utils.functional.FunctionalTest.testSplit(FunctionalTest.java:373)=3, fi.solita.utils.functional.FunctionalTest.testRangify1(FunctionalTest.java:325)=1, fi.solita.utils.functional.FunctionalTest.testRangify2(FunctionalTest.java:330)=1, fi.solita.utils.functional.FunctionalTest.testTranspose4(FunctionalTest.java:115)=2, fi.solita.utils.functional.FunctionalTest.testRangify5(FunctionalTest.java:345)=1, fi.solita.utils.functional.FunctionalTest.testTranspose2(FunctionalTest.java:91)=2}
+306 {fi.solita.utils.functional.FunctionalTest.traversalFusionByComposingMonoids(FunctionalTest.java:223)=2}
+307 {fi.solita.utils.functional.FunctionalTest.traversalFusionByComposingMonoids(FunctionalTest.java:223)=2}
+308 {fi.solita.utils.functional.FunctionalTest.padRight(FunctionalTest.java:410)=1, fi.solita.utils.functional.FunctionalTest.padLeft(FunctionalTest.java:402)=1}
+310 {=1}
+311 {fi.solita.utils.functional.FunctionalTest.testDistinct(FunctionalTest.java:210)=1}
+312 {fi.solita.utils.functional.FunctionalTest.traversalFusionByComposingMonoids(FunctionalTest.java:223)=1}
+OK

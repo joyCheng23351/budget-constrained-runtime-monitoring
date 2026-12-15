@@ -1,0 +1,15 @@
+0 {Collections_SortBeforeBinarySearchMonitor=33}
+1 {Collections_SortBeforeBinarySearchMonitor=11}
+2 {Closeable_MultipleCloseMonitor=9}
+3 {Collections_SortBeforeBinarySearchMonitor=2}
+4 {Collections_SortBeforeBinarySearchMonitor=1}
+5 {Collections_SortBeforeBinarySearchMonitor=2}
+6 {Collections_SortBeforeBinarySearchMonitor=2}
+7 {Collections_SortBeforeBinarySearchMonitor=1}
+8 {Collections_SortBeforeBinarySearchMonitor=1}
+9 {Arrays_SortBeforeBinarySearchMonitor=32}
+10 {System_NullArrayCopyMonitor=1}
+11 {Serializable_NoArgConstructorMonitor=1}
+12 {Map_ItselfAsKeyMonitor=1}
+13 {Map_ItselfAsValueMonitor=1}
+OK

@@ -1,0 +1,13 @@
+0 {Arrays_SortBeforeBinarySearchMonitor=10}
+1 {InputStream_UnmarkedResetMonitor=1}
+2 {Closeable_MultipleCloseMonitor=6}
+3 {Collections_SortBeforeBinarySearchMonitor=1}
+4 {Collections_SortBeforeBinarySearchMonitor=1}
+5 {System_NullArrayCopyMonitor=1}
+6 {Closeable_MeaninglessCloseMonitor=1}
+7 {Serializable_NoArgConstructorMonitor=1}
+8 {Map_ItselfAsKeyMonitor=1}
+9 {Set_ItselfAsElementMonitor=1}
+10 {Map_ItselfAsValueMonitor=1}
+11 {File_LengthOnDirectoryMonitor=1}
+OK

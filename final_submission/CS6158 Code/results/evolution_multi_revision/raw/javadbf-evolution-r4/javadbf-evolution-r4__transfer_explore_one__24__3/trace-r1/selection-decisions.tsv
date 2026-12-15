@@ -1,0 +1,15 @@
+specification	location	created	skipped
+Appendable_ThreadSafe	com.linuxense.javadbf.DBFUtils(DBFUtils.java:248)	6	0
+Appendable_ThreadSafe	com.linuxense.javadbf.DBFWriter(DBFWriter.java:168)	0	1
+Appendable_ThreadSafe	com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:56)	3	0
+Appendable_ThreadSafe	com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:75)	3	0
+Collection_UnsafeIterator	com.linuxense.javadbf.DBFWriter(DBFWriter.java:322)	0	1
+Collections_SortBeforeBinarySearch	com.linuxense.javadbf.DBFHeader(DBFHeader.java:147)	0	1
+Collections_SortBeforeBinarySearch	com.linuxense.javadbf.DBFHeader(DBFHeader.java:172)	0	1
+Iterator_HasNext	com.linuxense.javadbf.DBFWriter(DBFWriter.java:322)	0	1
+StringBuilder_ThreadSafe	com.linuxense.javadbf.DBFUtils(DBFUtils.java:248)	6	0
+StringBuilder_ThreadSafe	com.linuxense.javadbf.DBFWriter(DBFWriter.java:168)	0	1
+StringBuilder_ThreadSafe	com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:56)	3	0
+StringBuilder_ThreadSafe	com.linuxense.javadbf.DBFWriterRandomAccesTest(DBFWriterRandomAccesTest.java:75)	3	0
+Throwable_InitCauseOnce	com.linuxense.javadbf.DBFWriter(DBFWriter.java:168)	0	1
+__TOTAL__		24	7

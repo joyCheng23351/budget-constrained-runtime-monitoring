@@ -1,0 +1,2 @@
+10 Specification Closeable_MultipleClose has been violated on line com.linuxense.javadbf.DBFUtils@DBFUtils.java:361. Documentation for this property can be found at https://github.com/SoftEngResearch/tracemop/tree/master/scripts/props/Closeable_MultipleClose.mop
+1 Specification Closeable_MeaninglessClose has been violated on line com.linuxense.javadbf.DBFUtils@DBFUtils.java:361. Documentation for this property can be found at https://github.com/SoftEngResearch/tracemop/tree/master/scripts/props/Closeable_MeaninglessClose.mop

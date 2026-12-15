@@ -1,0 +1,10 @@
+=== LOCATION MAP ===
+1 com.linuxense.javadbf.DBFUtils(DBFUtils.java:340)
+2 com.linuxense.javadbf.DBFUtils(DBFUtils.java:248)
+3 com.linuxense.javadbf.DBFUtils(DBFUtils.java:250)
+4 com.linuxense.javadbf.DBFUtils(DBFUtils.java:251)
+5 com.linuxense.javadbf.DBFUtils(DBFUtils.java:254)
+6 com.linuxense.javadbf.DBFUtils(DBFUtils.java:256)
+7 com.linuxense.javadbf.DBFUtils(DBFUtils.java:261)
+8 com.linuxense.javadbf.DBFAlignment(DBFAlignment.java:30)
+9 com.linuxense.javadbf.DBFUtils(DBFUtils.java:229)

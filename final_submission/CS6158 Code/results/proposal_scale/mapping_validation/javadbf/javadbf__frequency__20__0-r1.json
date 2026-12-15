@@ -1,0 +1,20 @@
+{
+  "policy_runtime_keys": 24,
+  "allow_all": false,
+  "full_observed_runtime_keys": 137,
+  "run_observed_runtime_keys": 137,
+  "selected_keys_exercised": 17,
+  "selected_keys_not_exercised": [
+    "Closeable_MultipleClose\tcom.linuxense.javadbf.DBFUtils(DBFUtils.java:361)",
+    "Serializable_NoArgConstructor\tcom.linuxense.javadbf.DBFAlignment(DBFAlignment.java:30)",
+    "Serializable_NoArgConstructor\tcom.linuxense.javadbf.DBFDataType(DBFDataType.java:30)",
+    "Serializable_NoArgConstructor\torg.apiguardian.api.API$Status(API.java:87)",
+    "StringBuilder_ThreadSafe\tcom.linuxense.javadbf.DBFReader(DBFReader.java:652)",
+    "StringBuilder_ThreadSafe\tcom.linuxense.javadbf.DBFUtils(DBFUtils.java:251)",
+    "StringBuilder_ThreadSafe\tcom.linuxense.javadbf.DBFUtils(DBFUtils.java:261)"
+  ],
+  "observed_keys_outside_full_reference": [],
+  "incorrect_creates": [],
+  "incorrect_skips": [],
+  "decision_semantics_valid": true
+}

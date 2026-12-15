@@ -1,0 +1,12 @@
+{
+  "config_id": "javadbf__utility_cost__80__0",
+  "project": "javadbf",
+  "requested_candidate_count": 243,
+  "emitted_runtime_key_count": 243,
+  "missing_candidate_ids": [],
+  "unexpected_candidate_ids": [],
+  "runtime_key_collisions": [],
+  "exact_candidate_set": true,
+  "one_to_one_mapping": true,
+  "policy_file": "results/final_experiments/proposal_scale/policies/javadbf__utility_cost__80__0.tsv"
+}

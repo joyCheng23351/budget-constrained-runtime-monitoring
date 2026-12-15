@@ -1,0 +1,17 @@
+{
+  "policy_runtime_keys": 21,
+  "allow_all": false,
+  "full_observed_runtime_keys": 57,
+  "run_observed_runtime_keys": 57,
+  "selected_keys_exercised": 17,
+  "selected_keys_not_exercised": [
+    "Closeable_MultipleClose\teu.hlavki.text.lemmagen.LemmatizerFactory(LemmatizerFactory.java:72)",
+    "Collections_SortBeforeBinarySearch\teu.hlavki.text.lemmagen.impl.LemmaTreeNode(LemmaTreeNode.java:184)",
+    "InputStream_ManipulateAfterClose\teu.hlavki.text.lemmagen.LemmatizerFactory(LemmatizerFactory.java:90)",
+    "Map_CollectionViewAdd\teu.hlavki.text.lemmagen.impl.LemmaTreeNode(LemmaTreeNode.java:321)"
+  ],
+  "observed_keys_outside_full_reference": [],
+  "incorrect_creates": [],
+  "incorrect_skips": [],
+  "decision_semantics_valid": true
+}

@@ -1,0 +1,22 @@
+0 {StringBuilder_ThreadSafeMonitor=46}
+1 {Appendable_ThreadSafeMonitor=6}
+2 {Appendable_ThreadSafeMonitor=11}
+3 {InputStream_UnmarkedResetMonitor=1}
+4 {StringBuilder_ThreadSafeMonitor=19}
+5 {Closeable_MultipleCloseMonitor=13}
+6 {Collections_SortBeforeBinarySearchMonitor=5}
+7 {Collections_SortBeforeBinarySearchMonitor=7}
+8 {Collections_SortBeforeBinarySearchMonitor=5}
+9 {Collections_SortBeforeBinarySearchMonitor=1}
+10 {Collections_SortBeforeBinarySearchMonitor=1}
+11 {Collections_SortBeforeBinarySearchMonitor=1}
+12 {Collections_SortBeforeBinarySearchMonitor=1}
+13 {Collections_SortBeforeBinarySearchMonitor=1}
+14 {Collections_SortBeforeBinarySearchMonitor=1}
+15 {System_NullArrayCopyMonitor=1}
+16 {Closeable_MeaninglessCloseMonitor=1}
+17 {Serializable_NoArgConstructorMonitor=1}
+18 {Map_ItselfAsKeyMonitor=1}
+19 {Map_ItselfAsValueMonitor=1}
+20 {File_LengthOnDirectoryMonitor=1}
+OK

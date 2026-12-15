@@ -1,0 +1,4 @@
+0 {Closeable_MultipleCloseMonitor=1}
+1 {System_NullArrayCopyMonitor=1}
+2 {Serializable_NoArgConstructorMonitor=1}
+OK

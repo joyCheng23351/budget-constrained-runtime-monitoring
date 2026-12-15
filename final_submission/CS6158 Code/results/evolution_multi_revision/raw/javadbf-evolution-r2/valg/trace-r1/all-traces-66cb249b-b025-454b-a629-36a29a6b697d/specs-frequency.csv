@@ -1,0 +1,13 @@
+0 {StringBuilder_ThreadSafeMonitor=52}
+1 {StringBuilder_ThreadSafeMonitor=34}
+2 {Appendable_ThreadSafeMonitor=25}
+3 {Collections_SortBeforeBinarySearchMonitor=47}
+4 {Closeable_MultipleCloseMonitor=3}
+5 {Appendable_ThreadSafeMonitor=65}
+6 {Collections_SortBeforeBinarySearchMonitor=1}
+7 {Collections_SortBeforeBinarySearchMonitor=1}
+8 {System_NullArrayCopyMonitor=1}
+9 {Serializable_NoArgConstructorMonitor=1}
+10 {Map_ItselfAsKeyMonitor=1}
+11 {Map_ItselfAsValueMonitor=1}
+OK

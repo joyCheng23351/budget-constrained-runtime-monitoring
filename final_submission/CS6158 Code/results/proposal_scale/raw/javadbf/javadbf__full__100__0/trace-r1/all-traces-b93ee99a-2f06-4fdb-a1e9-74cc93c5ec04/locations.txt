@@ -1,0 +1,4 @@
+=== LOCATION MAP ===
+1 org.apiguardian.api.API$Status(API.java:87)
+2 com.linuxense.javadbf.DBFAlignment(DBFAlignment.java:30)
+3 com.linuxense.javadbf.DBFAlignment(DBFAlignment.java:26)

@@ -1,0 +1,6 @@
+=== LOCATION MAP ===
+1 fi.solita.utils.functional.Tuple(Tuple.java:0)
+2 fi.solita.utils.functional.Tuple4(Tuple4.java:0)
+3 fi.solita.utils.functional.Tuple2(Tuple2.java:0)
+4 fi.solita.utils.functional.Pair(Pair.java:0)
+5 fi.solita.utils.functional.Tuple3(Tuple3.java:0)

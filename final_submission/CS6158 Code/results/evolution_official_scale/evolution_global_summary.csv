@@ -1,0 +1,5 @@
+configuration,projects,revisions,preservation_observations,time_reduction_mean,time_reduction_median,time_reduction_q1,time_reduction_q3,outcome_preservation_mean,outcome_preservation_median,outcome_preservation_q1,outcome_preservation_q3
+ValgJ default,46,1472,981,0.272214,0.272794,0.052695,0.526273,0.999490,1.000000,1.000000,1.000000
+ValgJ tuned,46,1472,981,0.278333,0.255651,0.100582,0.506288,0.999354,1.000000,1.000000,1.000000
+ValgT default,46,1472,1472,0.419385,0.444386,0.224202,0.620408,0.761505,0.881950,0.680000,0.966500
+ValgT tuned,46,1472,1472,0.395874,0.432880,0.193933,0.568017,0.887562,0.961500,0.898850,0.993400

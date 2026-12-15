@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "config_id": "almson-refcount__frequency__50__0",
+  "project": "almson-refcount",
+  "algorithm": "frequency",
+  "budget_pct": 50,
+  "trial": 0,
+  "seed": 42,
+  "history_sha256": "300351754f9c3584eed0f821bcf9cdaa6c8f4551ba01524cb39bb4ab9fa9e59c",
+  "proxy_cost": 106,
+  "proxy_total": 213,
+  "mapping_status": "unverified",
+  "selected_ids": [
+    "5fe0ab04c12088ff0af53cb618e0d7cc1b091ac4237a16d37772227b02ad47b9",
+    "601b537a3595773b765e1ec12ed77a5a86f9e22121701277ac2aeaa138ea7945",
+    "98a9c56891abf1af1a6021edad2109e30d23514064712ab4987e220ecb2faab4"
+  ],
+  "selected_candidates": [
+    {
+      "id": "5fe0ab04c12088ff0af53cb618e0d7cc1b091ac4237a16d37772227b02ad47b9",
+      "location": "net.almson.object.ResourceLeakDetector(ResourceLeakDetector.java:286)",
+      "spec": "Iterator_HasNextMonitor",
+      "assumed_location_id": "22",
+      "cost": 6
+    },
+    {
+      "id": "601b537a3595773b765e1ec12ed77a5a86f9e22121701277ac2aeaa138ea7945",
+      "location": "net.almson.object.ResourceLeakDetectorTest(ResourceLeakDetectorTest.java:126)",
+      "spec": "Thread_StartOnceMonitor",
+      "assumed_location_id": "2",
+      "cost": 50
+    },
+    {
+      "id": "98a9c56891abf1af1a6021edad2109e30d23514064712ab4987e220ecb2faab4",
+      "location": "net.almson.object.ResourceLeakDetectorTest$4(ResourceLeakDetectorTest.java:81)",
+      "spec": "Thread_SetDaemonBeforeStartMonitor",
+      "assumed_location_id": "3",
+      "cost": 50
+    }
+  ]
+}

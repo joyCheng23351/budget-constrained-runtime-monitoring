@@ -1,0 +1,12 @@
+0 {InputStream_ManipulateAfterCloseMonitor=1}
+1 {StringBuilder_ThreadSafeMonitor=57525}
+2 {Closeable_MultipleCloseMonitor=1}
+3 {InputStream_UnmarkedResetMonitor=1}
+4 {Closeable_MultipleCloseMonitor=2}
+5 {InputStream_MarkAfterCloseMonitor=1}
+6 {System_NullArrayCopyMonitor=1}
+7 {Serializable_NoArgConstructorMonitor=1}
+8 {Map_ItselfAsKeyMonitor=1}
+9 {Map_ItselfAsValueMonitor=1}
+10 {File_LengthOnDirectoryMonitor=1}
+OK

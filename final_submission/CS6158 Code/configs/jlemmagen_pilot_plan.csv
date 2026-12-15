@@ -1,0 +1,6 @@
+project,repository,revision,workload,config_id,measurement,repeats
+jlemmagen,hlavki/jlemmagen,43f7c636811a1f7fea7ae7db403ec6f3ec60e9b7,full-test-suite,jlemmagen__none__0__0,java,1
+jlemmagen,hlavki/jlemmagen,43f7c636811a1f7fea7ae7db403ec6f3ec60e9b7,full-test-suite,jlemmagen__full__100__0,java,1
+jlemmagen,hlavki/jlemmagen,43f7c636811a1f7fea7ae7db403ec6f3ec60e9b7,full-test-suite,jlemmagen__full__100__0,trace,1
+jlemmagen,hlavki/jlemmagen,43f7c636811a1f7fea7ae7db403ec6f3ec60e9b7,full-test-suite,jlemmagen__utility_cost__20__0,java,1
+jlemmagen,hlavki/jlemmagen,43f7c636811a1f7fea7ae7db403ec6f3ec60e9b7,full-test-suite,jlemmagen__utility_cost__20__0,trace,1

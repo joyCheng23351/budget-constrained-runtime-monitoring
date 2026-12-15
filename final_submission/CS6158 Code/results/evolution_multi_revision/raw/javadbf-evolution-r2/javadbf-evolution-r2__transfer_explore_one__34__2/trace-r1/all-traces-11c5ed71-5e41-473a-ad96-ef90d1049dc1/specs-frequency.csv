@@ -1,0 +1,8 @@
+0 {Collections_SortBeforeBinarySearchMonitor=2}
+1 {Collections_SortBeforeBinarySearchMonitor=2}
+2 {Closeable_MultipleCloseMonitor=4}
+3 {System_NullArrayCopyMonitor=1}
+4 {Serializable_NoArgConstructorMonitor=1}
+5 {Map_ItselfAsKeyMonitor=1}
+6 {Map_ItselfAsValueMonitor=1}
+OK

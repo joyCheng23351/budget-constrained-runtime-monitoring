@@ -1,0 +1,10 @@
+0 {Appendable_ThreadSafeMonitor=66}
+1 {InputStream_UnmarkedResetMonitor=1}
+2 {Closeable_MultipleCloseMonitor=7}
+3 {System_NullArrayCopyMonitor=1}
+4 {Closeable_MeaninglessCloseMonitor=1}
+5 {Serializable_NoArgConstructorMonitor=1}
+6 {Map_ItselfAsKeyMonitor=1}
+7 {Map_ItselfAsValueMonitor=1}
+8 {File_LengthOnDirectoryMonitor=1}
+OK

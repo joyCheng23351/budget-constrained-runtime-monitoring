@@ -1,0 +1,2 @@
+=== LOCATION MAP ===
+1 com.linuxense.javadbf.DBFCharsetHelperTest(DBFCharsetHelperTest.java:81)

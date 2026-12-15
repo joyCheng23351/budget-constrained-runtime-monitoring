@@ -1,0 +1,4 @@
+# specification	stable_creation_location
+Iterator_HasNextMonitor	net.almson.object.ResourceLeakDetector(ResourceLeakDetector.java:286)
+Thread_SetDaemonBeforeStartMonitor	net.almson.object.ResourceLeakDetectorTest$4(ResourceLeakDetectorTest.java:81)
+Thread_StartOnceMonitor	net.almson.object.ResourceLeakDetectorTest(ResourceLeakDetectorTest.java:126)

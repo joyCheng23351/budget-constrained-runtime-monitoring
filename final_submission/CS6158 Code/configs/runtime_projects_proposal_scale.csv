@@ -1,0 +1,6 @@
+project,repository,revision,workload
+javadbf,albfernandez/javadbf,395265f33bcf9080b02f2102c4b6284921cefae2,full-test-suite
+jlemmagen,hlavki/jlemmagen,43f7c636811a1f7fea7ae7db403ec6f3ec60e9b7,full-test-suite
+almson-refcount,almson/almson-refcount,ded7fe38d1e84f2af98f1d845d30fcc46aad197b,tests:net.almson.object.ResourceLeakDetectorTest#testConcurrentUsage+testDisabledLeakDetector+testLeak+testThrowException
+route53-infima,awslabs/route53-infima,cabce497698e41d610a949e8a5e4a0528170382b,full-test-suite
+functional-utils,solita/functional-utils,bf42b0192232c06ae6c50725c352cecca844b3f4,full-test-suite

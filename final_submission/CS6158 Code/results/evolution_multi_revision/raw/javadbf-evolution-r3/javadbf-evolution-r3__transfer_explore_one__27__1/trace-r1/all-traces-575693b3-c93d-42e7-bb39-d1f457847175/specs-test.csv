@@ -1,0 +1,7 @@
+0 {com.linuxense.javadbf.bug99deleteresult.Bug99WrongDeleteResultTest.testDelete2(Bug99WrongDeleteResultTest.java:38)=3, com.linuxense.javadbf.bug99deleteresult.Bug99WrongDeleteResultTest.testDelete1(Bug99WrongDeleteResultTest.java:22)=3}
+1 {com.linuxense.javadbf.bug99deleteresult.Bug99WrongDeleteResultTest.testDelete2(Bug99WrongDeleteResultTest.java:38)=2, com.linuxense.javadbf.bug99deleteresult.Bug99WrongDeleteResultTest.testDelete1(Bug99WrongDeleteResultTest.java:22)=2}
+3 {com.linuxense.javadbf.bug99deleteresult.Bug99WrongDeleteResultTest.testDelete1(Bug99WrongDeleteResultTest.java:22)=1}
+4 {com.linuxense.javadbf.bug99deleteresult.Bug99WrongDeleteResultTest.testDelete1(Bug99WrongDeleteResultTest.java:22)=1}
+5 {com.linuxense.javadbf.bug99deleteresult.Bug99WrongDeleteResultTest.testDelete1(Bug99WrongDeleteResultTest.java:22)=1}
+6 {com.linuxense.javadbf.bug99deleteresult.Bug99WrongDeleteResultTest.testDelete1(Bug99WrongDeleteResultTest.java:22)=1}
+OK

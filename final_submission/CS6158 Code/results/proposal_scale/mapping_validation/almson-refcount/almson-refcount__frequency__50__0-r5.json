@@ -1,0 +1,12 @@
+{
+  "policy_runtime_keys": 3,
+  "allow_all": false,
+  "full_observed_runtime_keys": 21,
+  "run_observed_runtime_keys": 21,
+  "selected_keys_exercised": 3,
+  "selected_keys_not_exercised": [],
+  "observed_keys_outside_full_reference": [],
+  "incorrect_creates": [],
+  "incorrect_skips": [],
+  "decision_semantics_valid": true
+}

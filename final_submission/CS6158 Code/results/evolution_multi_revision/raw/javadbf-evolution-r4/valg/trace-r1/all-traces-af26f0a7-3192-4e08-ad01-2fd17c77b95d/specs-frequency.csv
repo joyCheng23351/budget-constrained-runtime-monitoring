@@ -1,0 +1,9 @@
+0 {Iterator_RemoveOnceMonitor=1}
+1 {Iterator_HasNextMonitor=1}
+2 {Appendable_ThreadSafeMonitor=3}
+3 {Collections_SortBeforeBinarySearchMonitor=1}
+4 {Collection_UnsafeIteratorMonitor=1}
+5 {StringBuilder_ThreadSafeMonitor=2}
+6 {System_NullArrayCopyMonitor=1}
+7 {Serializable_NoArgConstructorMonitor=1}
+OK

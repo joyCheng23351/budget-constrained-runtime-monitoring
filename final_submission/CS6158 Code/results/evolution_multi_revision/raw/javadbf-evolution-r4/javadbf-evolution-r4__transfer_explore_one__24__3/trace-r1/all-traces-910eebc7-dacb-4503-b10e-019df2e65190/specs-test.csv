@@ -1,0 +1,10 @@
+0 {com.linuxense.javadbf.NullFlagsTest.testNullFlagsEmployees(NullFlagsTest.java:73)=75, com.linuxense.javadbf.NullFlagsTest.testNullFlagsPayments(NullFlagsTest.java:139)=45}
+1 {com.linuxense.javadbf.NullFlagsTest.testNullFlagsEmployees(NullFlagsTest.java:73)=7, com.linuxense.javadbf.NullFlagsTest.testNullFlags(NullFlagsTest.java:18)=3, com.linuxense.javadbf.NullFlagsTest.testNullFlagsPayments(NullFlagsTest.java:139)=3}
+2 {com.linuxense.javadbf.NullFlagsTest.testNullFlagsEmployees(NullFlagsTest.java:73)=1}
+4 {com.linuxense.javadbf.NullFlagsTest.testNullFlagsPayments(NullFlagsTest.java:139)=1}
+5 {com.linuxense.javadbf.NullFlagsTest.testNullFlagsEmployees(NullFlagsTest.java:73)=1}
+6 {com.linuxense.javadbf.NullFlagsTest.testNullFlagsPayments(NullFlagsTest.java:139)=1}
+7 {com.linuxense.javadbf.NullFlagsTest.testNullFlagsPayments(NullFlagsTest.java:139)=1}
+8 {com.linuxense.javadbf.NullFlagsTest.testNullFlagsPayments(NullFlagsTest.java:139)=1}
+9 {com.linuxense.javadbf.NullFlagsTest.testNullFlagsEmployees(NullFlagsTest.java:73)=1}
+OK

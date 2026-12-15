@@ -1,0 +1,10 @@
+=== LOCATION MAP ===
+1 com.amazonaws.services.route53.infima.Lattice(Lattice.java:176)
+2 com.amazonaws.services.route53.infima.Lattice(Lattice.java:177)
+3 com.amazonaws.services.route53.infima.Lattice$Coordinate(Lattice.java:0)
+4 com.amazonaws.services.route53.infima.Lattice(Lattice.java:199)
+5 com.amazonaws.services.route53.infima.Lattice(Lattice.java:203)
+6 com.amazonaws.services.route53.infima.Lattice(Lattice.java:229)
+7 com.amazonaws.services.route53.infima.Lattice(Lattice.java:230)
+8 com.amazonaws.services.route53.infima.Lattice(Lattice.java:326)
+9 com.amazonaws.services.route53.infima.Lattice(Lattice.java:197)

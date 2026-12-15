@@ -1,0 +1,27 @@
+0 {Thread_SetDaemonBeforeStartMonitor=50}
+1 {Thread_StartOnceMonitor=50}
+2 {Appendable_ThreadSafeMonitor=1}
+3 {Appendable_ThreadSafeMonitor=1}
+4 {Appendable_ThreadSafeMonitor=4}
+5 {Iterator_HasNextMonitor=1}
+6 {Appendable_ThreadSafeMonitor=1}
+7 {StringBuilder_ThreadSafeMonitor=1}
+8 {Iterator_HasNextMonitor=1}
+9 {Iterator_HasNextMonitor=1}
+10 {Iterator_HasNextMonitor=3}
+11 {Collection_UnsafeIteratorMonitor=1}
+12 {Collection_UnsafeIteratorMonitor=1}
+13 {Throwable_InitCauseOnceMonitor=1}
+14 {StringBuilder_ThreadSafeMonitor=1}
+15 {StringBuilder_ThreadSafeMonitor=1}
+16 {StringBuilder_ThreadSafeMonitor=4}
+17 {Map_CollectionViewAddMonitor=1}
+18 {Iterator_RemoveOnceMonitor=1}
+19 {Iterator_RemoveOnceMonitor=1}
+20 {Map_UnsafeIteratorMonitor=1}
+21 {Throwable_InitCauseOnceMonitor=1}
+22 {Thread_StartOnceMonitor=1}
+23 {Serializable_NoArgConstructorMonitor=1}
+24 {Set_ItselfAsElementMonitor=1}
+25 {Runnable_OverrideRunMonitor=1}
+OK

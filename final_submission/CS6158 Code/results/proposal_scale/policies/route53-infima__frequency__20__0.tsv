@@ -1,0 +1,13 @@
+# specification	stable_creation_location
+Appendable_ThreadSafeMonitor	com.amazonaws.services.route53.model.ResourceRecord(ResourceRecord.java:115)
+Collection_UnsynchronizedAddAllMonitor	com.amazonaws.services.route53.infima.Lattice(Lattice.java:230)
+Collections_SortBeforeBinarySearchMonitor	com.amazonaws.services.route53.infima.Lattice(Lattice.java:230)
+Collections_SortBeforeBinarySearchMonitor	com.amazonaws.services.route53.infima.StatefulSearchingShuffleSharderTests$MockFragmentStore(StatefulSearchingShuffleSharderTests.java:35)
+Collections_SortBeforeBinarySearchMonitor	com.amazonaws.services.route53.infima.util.AnswerSet(AnswerSet.java:88)
+Iterator_HasNextMonitor	com.amazonaws.services.route53.infima.Lattice(Lattice.java:258)
+Iterator_RemoveOnceMonitor	com.amazonaws.services.route53.infima.Lattice(Lattice.java:258)
+Iterator_RemoveOnceMonitor	com.amazonaws.services.route53.infima.StatefulSearchingShuffleSharderTests(StatefulSearchingShuffleSharderTests.java:203)
+Map_CollectionViewAddMonitor	com.amazonaws.services.route53.infima.Lattice(Lattice.java:243)
+Map_UnsafeIteratorMonitor	com.amazonaws.services.route53.infima.Lattice(Lattice.java:229)
+Serializable_NoArgConstructorMonitor	com.amazonaws.services.route53.infima.Lattice$Coordinate(Lattice.java:0)
+StringBuilder_ThreadSafeMonitor	com.amazonaws.services.route53.model.ResourceRecord(ResourceRecord.java:114)

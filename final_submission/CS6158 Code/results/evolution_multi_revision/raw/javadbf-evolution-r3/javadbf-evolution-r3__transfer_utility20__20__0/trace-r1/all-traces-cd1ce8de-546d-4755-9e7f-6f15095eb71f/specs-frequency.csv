@@ -1,0 +1,7 @@
+0 {Closeable_MultipleCloseMonitor=6}
+1 {System_NullArrayCopyMonitor=1}
+2 {Closeable_MeaninglessCloseMonitor=1}
+3 {Serializable_NoArgConstructorMonitor=1}
+4 {Map_ItselfAsKeyMonitor=1}
+5 {Map_ItselfAsValueMonitor=1}
+OK
